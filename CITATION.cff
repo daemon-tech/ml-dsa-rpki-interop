@@ -7,6 +7,7 @@ authors:
     orcid: "https://orcid.org/0009-0006-0674-5945"
 title: "Cross-validator interoperability of pure ML-DSA-65 in RPKI"
 version: 1.0.0
+doi: "10.5281/zenodo.24960459"
 license: MIT
 repository-code: "https://github.com/daemon-tech/ml-dsa-rpki-interop"
 keywords:
@@ -26,6 +27,7 @@ preferred-citation:
   year: 2026
   month: 12
   version: "1.0.0"
+  doi: "10.5281/zenodo.24960459"
   url: "https://github.com/daemon-tech/ml-dsa-rpki-interop"
 references:
   - type: report

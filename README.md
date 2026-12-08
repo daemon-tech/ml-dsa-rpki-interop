@@ -55,7 +55,7 @@ The frozen RIPE NCC and APNIC snapshot of 4 December 2026 and the original snaps
 
 ## How to cite
 
-Sam Moes. *Cross-validator interoperability of pure ML-DSA-65 in RPKI.* December 2026. Zenodo, DOI: [to be assigned]. Code: https://github.com/daemon-tech/ml-dsa-rpki-interop, tag v1.0.0.
+Sam Moes. *Cross-validator interoperability of pure ML-DSA-65 in RPKI.* December 2026. Zenodo, DOI: [10.5281/zenodo.24960459](https://doi.org/10.5281/zenodo.24960459). Code: https://github.com/daemon-tech/ml-dsa-rpki-interop, tag v1.0.0.
 
 This work continues: Sam Moes, technical report, Zenodo, DOI [10.5281/zenodo.24843475](https://doi.org/10.5281/zenodo.24843475).
 
