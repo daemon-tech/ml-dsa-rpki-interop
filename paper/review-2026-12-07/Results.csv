@@ -1,0 +1,44 @@
+table,item,metric,value,source
+1,case 01 RIPE,VRPs / ASPAs,1 / 1,evidence/cohort/cohort-audit-v3.json
+1,case 02 APNIC,VRPs / ASPAs,4 / 1,evidence/cohort/cohort-audit-v3.json
+1,case 03 APNIC,VRPs / ASPAs,3 / 1,evidence/cohort/cohort-audit-v3.json
+1,case 04 APNIC,VRPs / ASPAs,3 / 1,evidence/cohort/cohort-audit-v3.json
+1,case 05 APNIC,VRPs / ASPAs,31 / 1,evidence/cohort/cohort-audit-v3.json
+1,case 06 APNIC,VRPs / ASPAs,395 / 3,evidence/cohort/cohort-audit-v3.json
+1,case 07 APNIC,VRPs / ASPAs,17324 / 84,evidence/cohort/cohort-audit-v3.json
+1,case 08 APNIC,VRPs / ASPAs,264 / 3,evidence/cohort/cohort-audit-v3.json
+2,mutations (a)-(k) x 2 fixtures x 2 validators,cells rejected,44 of 44,evidence/negative-tests
+2,positive controls (2 fixtures x 2 validators x 2 sets),exact,8 of 8,evidence/negative-tests
+3,reference (unmodified snapshot),VRPs,505889,evidence/full-corpus/RESULTS.json
+3,reference (unmodified snapshot),ASPAs,3092,evidence/full-corpus/RESULTS.json
+3,reference,VRP canonical SHA-256,52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69,evidence/full-corpus/RESULTS.json
+3,reference,ASPA canonical SHA-256,e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0,evidence/full-corpus/RESULTS.json
+3,all 8 runs (RSA-2048 and ML-DSA-65 x rpki-client and Routinator x 2),set differences vs reference,0,evidence/full-corpus/RESULTS.json
+3,RSA-2048 tree,tree.tar SHA-256,3e9044b2110ddbd1751cb863d43a4cfbaa184513030a8ae12470443beeace994,evidence/full-corpus/RESULTS.json
+3,ML-DSA-65 tree,tree.tar SHA-256,a7ec122cfc0929efa58dbf8733356bd983f80167fde64bc84a16bfaa1d0aff49,evidence/full-corpus/RESULTS.json
+4,original,object bytes,287037145,evidence/full-corpus/sizes-original.json
+4,original,snapshot.xml bytes,406479986,evidence/full-corpus/sizes-original.json
+4,original,gzip-6 bytes,176059743,evidence/full-corpus/sizes-original.json
+4,RSA-2048,object bytes,287255095,evidence/full-corpus/sizes-rsa.json
+4,RSA-2048,snapshot.xml bytes,406812690,evidence/full-corpus/sizes-rsa.json
+4,RSA-2048,gzip-6 bytes,177264320,evidence/full-corpus/sizes-rsa.json
+4,ML-DSA-65,object bytes,1398608065,evidence/full-corpus/sizes-mldsa65.json
+4,ML-DSA-65,snapshot.xml bytes,1888673186,evidence/full-corpus/sizes-mldsa65.json
+4,ML-DSA-65,gzip-6 bytes,1320237435,evidence/full-corpus/sizes-mldsa65.json
+4,ML-DSA-65 (earlier report),object bytes,1396447081,Earlier report (reference [1])
+4,ML-DSA-65 (earlier report),snapshot.xml bytes,1885768114,Earlier report (reference [1])
+4,ML-DSA-65 (earlier report),gzip-6 bytes,1317181435,Earlier report (reference [1])
+4,reconstruction (full-corpus.sh from a fresh clone),checks passed,31 of 31,evidence/full-corpus/reconstruction/20261207T204952Z/report.json
+4,reconstruction,VRPs / ASPAs per run (4 runs),505889 / 3092,evidence/full-corpus/reconstruction/20261207T204952Z/report.json
+4,reconstruction,VRP / ASPA canonical SHA-256,equal to table 3 reference,evidence/full-corpus/reconstruction/20261207T204952Z/report.json
+5,RSA-2048 rpki-client,wall s median (IQR) / range / CPU s median / peak MiB median,32.5 (3.5) / 29.3-36.8 / 64.7 / 640,evidence/full-corpus/timing/summary.json
+5,ML-DSA-65 rpki-client,wall s median (IQR) / range / CPU s median / peak MiB median,70.0 (4.4) / 65.6-78.4 / 139.7 / 1125,evidence/full-corpus/timing/summary.json
+5,RSA-2048 Routinator,wall s median (IQR) / range / CPU s median / peak MiB median,293.2 (17.2) / 279.2-315.6 / 317.6 / 270,evidence/full-corpus/timing/summary.json
+5,ML-DSA-65 Routinator,wall s median (IQR) / range / CPU s median / peak MiB median,344.9 (18.6) / 333.5-396.5 / 386.4 / 414,evidence/full-corpus/timing/summary.json
+5,all 40 timed runs,exit 0 with 505889 VRPs / 3092 ASPAs,40 of 40,evidence/full-corpus/timing/summary.json
+6,synthetic fixture,objects / checks / not checkable / failed,5 / 14 / 0 / 0,evidence/stage4/STAGE4.json
+6,cohort cases 01-08,not checkable / failed,0 / 0,evidence/stage4/STAGE4.json
+6,full ML-DSA-65 tree,objects / checks / not checkable (issuer key absent) / failed,176112 / 536049 / 3004 / 0,evidence/stage4/STAGE4.json
+6,negative tests (a)-(f),cases as expected / validator cells in agreement,14 of 14 / 28 of 28,evidence/stage4/STAGE4.json
+6,ASPA negative tests (g)-(k),failed checks,one each for (g)-(i); none for (j) and (k),evidence/stage4-aspa
+6,RSA synthetic fixture (sanity),objects rejected,5 of 5,evidence/stage4/STAGE4.json

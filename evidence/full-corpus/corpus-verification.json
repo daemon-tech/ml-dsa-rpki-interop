@@ -1,0 +1,68 @@
+{
+ "archive": "ripe-apnic-original.tar.gz",
+ "archive_sha256": "5a939fddf681c9dbf4438e76a62699066cf11866e5688e6cf46ffc9b998ed7c6",
+ "saved_archive_sha256": "5a939fddf681c9dbf4438e76a62699066cf11866e5688e6cf46ffc9b998ed7c6",
+ "archive_hash_ok": true,
+ "manifest_entries": 176111,
+ "archive_files": 176111,
+ "hash_mismatches": 0,
+ "missing_from_archive": 0,
+ "extra_in_archive": 0,
+ "examples": {
+  "mismatch": [],
+  "missing": [],
+  "extra": []
+ },
+ "files_by_dir_and_type": {
+  "apnic.cer": {
+   "files": 9524,
+   "bytes": 15317923
+  },
+  "apnic.crl": {
+   "files": 7,
+   "bytes": 36177
+  },
+  "apnic.mft": {
+   "files": 7,
+   "bytes": 680257
+  },
+  "apnic-member.asa": {
+   "files": 764,
+   "bytes": 1416666
+  },
+  "apnic-member.crl": {
+   "files": 10923,
+   "bytes": 6654507
+  },
+  "apnic-member.mft": {
+   "files": 10923,
+   "bytes": 23166835
+  },
+  "apnic-member.roa": {
+   "files": 19088,
+   "bytes": 37320823
+  },
+  "ripe.asa": {
+   "files": 2328,
+   "bytes": 4187185
+  },
+  "ripe.cer": {
+   "files": 23489,
+   "bytes": 34103312
+  },
+  "ripe.crl": {
+   "files": 23193,
+   "bytes": 15502191
+  },
+  "ripe.mft": {
+   "files": 23193,
+   "bytes": 50229914
+  },
+  "ripe.roa": {
+   "files": 52672,
+   "bytes": 98421355
+  }
+ },
+ "total_bytes": 287037145,
+ "verified": true
+}

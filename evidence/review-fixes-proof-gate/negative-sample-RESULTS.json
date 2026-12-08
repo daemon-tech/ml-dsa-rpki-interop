@@ -1,0 +1,360 @@
+{
+  "label": "synthetic",
+  "validation_clock_utc": "2026-12-06 21:00:00",
+  "expected": {
+    "schema": 1,
+    "vrps": [
+      {
+        "prefix": "192.0.2.0/24",
+        "max_length": 24,
+        "asn": 64496
+      },
+      {
+        "prefix": "2001:db8::/32",
+        "max_length": 48,
+        "asn": 64496
+      }
+    ],
+    "aspas": [
+      {
+        "customer_asn": 64496,
+        "providers": [
+          64497
+        ]
+      }
+    ]
+  },
+  "versions": {
+    "rpki-client": "rpki-client-portable 9.8",
+    "routinator": "Routinator 0.15.2"
+  },
+  "binary_sha256": {
+    "rpki-client": "ed3cddb55ed303312731b5869b33093c6797926f757513f2c13ba44db41761ef",
+    "routinator": "289008553f977755e22500873a643e398d313900aa6ef9473f4c344570bee80f"
+  },
+  "results": [
+    {
+      "case": "a-roa-signature-byte",
+      "mutation": {
+        "field": "SignerInfo.signature",
+        "byte_index": 1654,
+        "xor": "0x01",
+        "target": "route.roa",
+        "sha256_before": "d0425180e482ec2d74eb999c2ac26d10c7e7b2e11db4ac9aec13642b9e08a339",
+        "sha256_after": "e7809f1f6f32718db507eaad774fa5feed2d7ca24e734ba9aca1def07d679c25",
+        "check_before": {
+          "signature_valid": true,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "b86c9611a4d9d108e8864989aafc9ca29e1f4c0ac8302c55a72ef5cbed73655a",
+          "signed_attrs_sha256": "06edc9526c84662573105f018c512e74967d60c372e450a7191bf49710444527"
+        },
+        "check_after": {
+          "signature_valid": false,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "b86c9611a4d9d108e8864989aafc9ca29e1f4c0ac8302c55a72ef5cbed73655a",
+          "signed_attrs_sha256": "06edc9526c84662573105f018c512e74967d60c372e450a7191bf49710444527"
+        }
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "117af00b18093a9f13ef41f0001dd4d3625c8ad164f3cedbb0509e2cdb16df80",
+        "repository/ca.crl": "992ff03c9f6fd180b174bc91423446b89c3564220cdb686d4806ca8fb5682a62",
+        "repository/manifest.mft": "bdf28cd7d1cfbbb394117c15f0cba257c6a71f86ee653dae70fa15433aa4d25b",
+        "repository/providers.asa": "f5d5e46490dc7eec6e3018137ee51834f1e62ae8924c20cc9d6544c0b9d0c93d",
+        "repository/route.roa": "e7809f1f6f32718db507eaad774fa5feed2d7ca24e734ba9aca1def07d679c25",
+        "test.tal": "e4bb02f5c174f508d7ba931fbfb136654db9e92703f8d190adf1db7754f93243"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/a-roa-signature-byte/rpki-client/cache",
+          "-t",
+          "/cases/a-roa-signature-byte/test.tal",
+          "-j",
+          "-vv",
+          "/out/a-roa-signature-byte/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/ca.crl: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/route.roa: CMS verification error",
+          "rpki-client: example.invalid:8873/repository/providers.asa: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/providers.asa: RFC 6487 section 4.5: issuer commonName is not PrintableString"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[WARN] Using config file /out/a-roa-signature-byte/routinator/ml-dsa-65-experimental/routinator.conf.",
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/a-roa-signature-byte/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/a-roa-signature-byte/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/: ROA rsync://example.invalid:8873/repository/route.roa: signature verification failed."
+        ]
+      }
+    },
+    {
+      "case": "e-econtent-byte",
+      "mutation": {
+        "field": "eContent (ROA payload)",
+        "byte_index": 44,
+        "xor": "0x01",
+        "resigned": false,
+        "target": "route.roa",
+        "sha256_before": "257becb2d45aa9309aa4d45278d6b958b0276d1042e9a0501769f91d82df6662",
+        "sha256_after": "4c8df6d0f6dcf91608244e5d5429c4bc336ddf8ffd9526e940bf750de6f36354",
+        "check_before": {
+          "signature_valid": true,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "b86c9611a4d9d108e8864989aafc9ca29e1f4c0ac8302c55a72ef5cbed73655a",
+          "signed_attrs_sha256": "06edc9526c84662573105f018c512e74967d60c372e450a7191bf49710444527"
+        },
+        "check_after": {
+          "signature_valid": true,
+          "digest_matches": false,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "7f0d132054891c281eb191b27324acdb34ec6efc79d38b58794511d76ba42635",
+          "signed_attrs_sha256": "06edc9526c84662573105f018c512e74967d60c372e450a7191bf49710444527"
+        }
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "99081448498e4def40b64404d6acb130e284fd4d2aabdd9d6a4861abeee335c5",
+        "repository/ca.crl": "6a1b45c2659aa0ed3661d93317ecf911a2c5340b44c5e228a4fef463cd6604f3",
+        "repository/manifest.mft": "a15ccbac61d897371f1b92e952f2ce400ff80e8ab2d46230a05d70f795411150",
+        "repository/providers.asa": "a5cd4eab76159adc1479c71ce0568899ba6806958ccb3bc533cf9934e9a7824a",
+        "repository/route.roa": "4c8df6d0f6dcf91608244e5d5429c4bc336ddf8ffd9526e940bf750de6f36354",
+        "test.tal": "8e261c355b144076831df7de1f0ddd71b6c9d2e7f0d2340c192a88dd45dfa467"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/e-econtent-byte/rpki-client/cache",
+          "-t",
+          "/cases/e-econtent-byte/test.tal",
+          "-j",
+          "-vv",
+          "/out/e-econtent-byte/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/ca.crl: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/route.roa: CMS verification error",
+          "rpki-client: example.invalid:8873/repository/providers.asa: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/providers.asa: RFC 6487 section 4.5: issuer commonName is not PrintableString"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/e-econtent-byte/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/e-econtent-byte/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/: ROA rsync://example.invalid:8873/repository/route.roa: message digest mismatch in signed object."
+        ]
+      }
+    },
+    {
+      "case": "f-manifest-hash-mismatch",
+      "mutation": {
+        "target": "manifest.mft",
+        "field": "fileList entry route.roa",
+        "byte_index": 0,
+        "xor": "0x01",
+        "listed_hash": "a57ed7b89eb595dd8e65631d9c0b573c9c29edd0283fdef1076a860740ede412",
+        "actual_hash": "a47ed7b89eb595dd8e65631d9c0b573c9c29edd0283fdef1076a860740ede412",
+        "manifest_resigned_correctly": true
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "30bcb64cc15339da2c2f8c5d6ea1165d11dd996f4de37e57df8a0c1bb098699e",
+        "repository/ca.crl": "4e76200adfd37265a99891e62426c9dea96bb8cadc697e4cd11bd3008d293054",
+        "repository/manifest.mft": "dd2ded3fd847fb6b4df5ef56a7f2da7a9b6fb2247b2eaa29cde0f0f0b6bf7a3a",
+        "repository/providers.asa": "0b4bd123851460da43be3000bd737d3a322e4e28b95d74a3e4725e33c7846de4",
+        "repository/route.roa": "a47ed7b89eb595dd8e65631d9c0b573c9c29edd0283fdef1076a860740ede412",
+        "test.tal": "a638c86e9a122858fdb21d1eb93f9b5fed604ee32eb3dd375b212f37095c3c91"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/f-manifest-hash-mismatch/rpki-client/cache",
+          "-t",
+          "/cases/f-manifest-hash-mismatch/test.tal",
+          "-j",
+          "-vv",
+          "/out/f-manifest-hash-mismatch/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 0,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 0,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/ca.crl: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/manifest.mft#01: bad message digest for route.roa",
+          "rpki-client: example.invalid:8873/repository/manifest.mft: no valid manifest available"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 0,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 0,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[WARN] Using config file /out/f-manifest-hash-mismatch/routinator/ml-dsa-65-experimental/routinator.conf.",
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/f-manifest-hash-mismatch/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/f-manifest-hash-mismatch/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/: rsync://example.invalid:8873/repository/route.roa: file has wrong manifest hash.",
+          "[INFO] rsync://example.invalid:8873/repository/: no valid manifest rsync://example.invalid:8873/repository/manifest.mft found."
+        ]
+      }
+    },
+    {
+      "case": "positive",
+      "mutation": null,
+      "fixture_files_sha256": {
+        "repository/ca.cer": "79ba5e7441c3dea2d84937b865c6bfcb2273fc07d29a77e9122ff8a4ca24eb09",
+        "repository/ca.crl": "9d5ee794e1990809c6c872312630e145cece267dc77586e927aeb3246a4a5d5f",
+        "repository/manifest.mft": "d7251f60a135d790cc42dbc5bff8911e9ee84b689c8de13112c0be337d87bcc9",
+        "repository/providers.asa": "907ac96a060aeff1888b57d9a4f681ba7e783bc5b82d27742da6a81df3ac478c",
+        "repository/route.roa": "83b0e6cd30c97fc6e180594fd63762e02f1b75560540667fe714881f83e03c1c",
+        "test.tal": "a8307447db236dac932e281cd279ed663513cc376afec714bea076d1e47746b5"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/positive/rpki-client/cache",
+          "-t",
+          "/cases/positive/test.tal",
+          "-j",
+          "-vv",
+          "/out/positive/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 2,
+          "aspas_total": 1,
+          "expected_vrps_present": 2,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/ca.crl: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/providers.asa: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/providers.asa: RFC 6487 section 4.5: issuer commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/route.roa: RFC 6487 section 4.5: subject commonName is not PrintableString",
+          "rpki-client: example.invalid:8873/repository/route.roa: RFC 6487 section 4.5: issuer commonName is not PrintableString"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 2,
+          "aspas_total": 1,
+          "expected_vrps_present": 2,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/positive/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/positive/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing."
+        ]
+      }
+    }
+  ]
+}

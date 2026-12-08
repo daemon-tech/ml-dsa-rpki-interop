@@ -1,0 +1,14 @@
+test_conflicting_customer_fails_even_when_equal (__main__.ComparatorTests.test_conflicting_customer_fails_even_when_equal) ... ok
+test_duplicate_same_record_fails_even_when_equal (__main__.ComparatorTests.test_duplicate_same_record_fails_even_when_equal) ... ok
+test_empty_positive_fixture_fails_even_when_equal (__main__.ComparatorTests.test_empty_positive_fixture_fails_even_when_equal) ... ok
+test_missing_is_unmeasurable (__main__.ComparatorTests.test_missing_is_unmeasurable) ... ok
+test_normalizes_order_and_address_text (__main__.ComparatorTests.test_normalizes_order_and_address_text) ... ok
+test_same_count_different_aspa (__main__.ComparatorTests.test_same_count_different_aspa) ... ok
+test_same_count_different_vrp (__main__.ComparatorTests.test_same_count_different_vrp) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 7 tests in 0.382s
+System.Management.Automation.RemoteException
+OK
+Routinator adapter contract: integer normalization and absent stream check passed
+8 AS0 semantic checks passed

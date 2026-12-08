@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "left_input_sha256": "357ba4e175d3a27c64db50207a69dab9adc7945184d5aef77eb360cb62fa2ee3",
+  "right_input_sha256": "eceba07929b0ddf630ad192ed8d59aed6eaa9b40a3ab52ae669632bcacf7b941",
+  "checks": {
+    "vrps": {
+      "pass": true,
+      "left_count": 2,
+      "right_count": 2,
+      "left_canonical_sha256": "54a28b9d237315d455e0b643d5ab33a425d6a6067bceb88d5a1919e2b471b2f9",
+      "right_canonical_sha256": "54a28b9d237315d455e0b643d5ab33a425d6a6067bceb88d5a1919e2b471b2f9",
+      "left_only": [],
+      "right_only": [],
+      "left_duplicates": [],
+      "right_duplicates": [],
+      "left_conflicting_customers": [],
+      "right_conflicting_customers": []
+    },
+    "aspas": {
+      "pass": true,
+      "left_count": 1,
+      "right_count": 1,
+      "left_canonical_sha256": "fdcd75722219ea3778d489ee43fa1883d64bc7d9b1e4c865e4bede5fbc5c7dde",
+      "right_canonical_sha256": "fdcd75722219ea3778d489ee43fa1883d64bc7d9b1e4c865e4bede5fbc5c7dde",
+      "left_only": [],
+      "right_only": [],
+      "left_duplicates": [],
+      "right_duplicates": [],
+      "left_conflicting_customers": [],
+      "right_conflicting_customers": []
+    }
+  }
+}

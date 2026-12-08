@@ -1,0 +1,32 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "C9055058C9ED2C31F27784780FDB29D7798314CDD3DAFAE64AE5D8F96FDE380C",
+    "Path": "paper-2-ml-dsa-rpki\\PROTOCOL.md"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "FE89958E56CFFE51E43D7DC12A0C8636307285BFA42A2F2CB55A37FA3F1E431B",
+    "Path": "paper-2-ml-dsa-rpki\\Dockerfile"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "DFEE33571F43911A1C36A8EB8B9DB95E3CFBD2C7AAA1C30F9F70976B86D12BBB",
+    "Path": "paper-2-ml-dsa-rpki\\stage0.sh"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "F76653A318FD7F5E94BF47D5E51EE0D1FBC47FC54BB9E48EB37CDD97883F6B4F",
+    "Path": "paper-2-ml-dsa-rpki\\lab.tar"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "42A12F5F92CF692E2B69454A47A9EF700FB2BC6BFA312CBB0BFCE9B89C8B9AA2",
+    "Path": "paper-2-ml-dsa-rpki\\check-stage0.ps1"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "F22BF4FC04E84366ACE241FECF5E9D596BB79BCF5EC171EC5A319804CDE3BA16",
+    "Path": "paper-2-ml-dsa-rpki\\collect-stage0.ps1"
+  }
+]

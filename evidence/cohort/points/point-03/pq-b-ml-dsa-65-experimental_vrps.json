@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "generated": 1796385600,
+    "generatedTime": "2026-12-04T12:00:00Z"
+  },
+  "roas": [
+    { "asn": "AS139861", "prefix": "103.141.44.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS139861", "prefix": "103.141.45.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS134359", "prefix": "103.141.44.0/23", "maxLength": 23, "ta": "test" }
+  ],
+  "aspas": [
+    { "customer": "AS139861", "providers": ["AS49915", "AS55850", "AS134359"], "ta": "test" }
+  ]
+}

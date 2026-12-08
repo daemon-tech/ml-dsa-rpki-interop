@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "generated": 1796385600,
+    "generatedTime": "2026-12-04T12:00:00Z"
+  },
+  "roas": [
+    { "asn": "AS9937", "prefix": "103.255.148.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "103.255.149.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "103.255.150.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS138985", "prefix": "103.255.151.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "103.255.148.0/22", "maxLength": 22, "ta": "test" },
+    { "asn": "AS9937", "prefix": "180.149.208.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "180.149.209.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "180.149.210.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "180.149.211.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "180.149.212.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "180.149.213.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "180.149.214.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "180.149.215.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "180.149.216.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "180.149.217.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "180.149.218.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS147302", "prefix": "180.149.219.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "180.149.220.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "180.149.221.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS136030", "prefix": "180.149.222.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "180.149.223.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "180.149.208.0/20", "maxLength": 20, "ta": "test" },
+    { "asn": "AS141342", "prefix": "182.255.48.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS147302", "prefix": "182.255.48.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS141342", "prefix": "182.255.49.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS147302", "prefix": "182.255.49.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS141342", "prefix": "182.255.50.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS147302", "prefix": "182.255.50.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS141342", "prefix": "182.255.51.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS147302", "prefix": "182.255.51.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS9937", "prefix": "2402:7c00::/32", "maxLength": 32, "ta": "test" }
+  ],
+  "aspas": [
+    { "customer": "AS9937", "providers": ["AS132165"], "ta": "test" }
+  ]
+}

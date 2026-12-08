@@ -1,0 +1,2 @@
+# Evidence repository: store and check out every file byte-for-byte (no newline conversion), so checksums stay valid on any platform.
+* -text

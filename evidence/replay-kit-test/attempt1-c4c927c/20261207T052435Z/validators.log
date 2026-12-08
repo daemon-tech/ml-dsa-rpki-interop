@@ -1,0 +1,6 @@
+synthetic fixture checksums OK
+{"input_sha256": "200bbba815ec08ccdd79d81e6fe00eb8c1d816caae8a6cbe142795fa1897c4ea", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"input_sha256": "f209248d1e1ce2b8c63a958596294f1a88eaaa1fe655821a948f487016638b59", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"errors": [["compare-rpki-client-rsa", 1], ["compare-routinator-rsa", 1], ["compare-rpki-client-ml-dsa-65", 1], ["compare-routinator-ml-dsa-65", 1]], "validator_clock_utc": "2026-12-06 21:00:00", "scope": "synthetic fixture only"}

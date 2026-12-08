@@ -1,0 +1,13 @@
+synthetic fixture checksums OK
+{"input_sha256": "ebec20200b44fcdf5030428ed18c18cfab64c01f65dc4a357ea31d8766b7938d", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"input_sha256": "537306458aef74430502ac866bf1cf1b6ce0d862b161ee1e15b2447e08be7f5b", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"errors": [], "validator_clock_utc": "2026-12-06 21:00:00", "scope": "synthetic fixture only"}
+a-roa-signature-byte {'rpki-client': (0, (0, 1)), 'routinator': (0, (0, 1))}
+b-ca-signature-byte {'rpki-client': (0, (0, 0)), 'routinator': (0, (0, 0))}
+c-oid-ml-dsa-44 {'rpki-client': (0, (0, 1)), 'routinator': (0, (0, 1))}
+d-parameters-null {'rpki-client': (0, (0, 1)), 'routinator': (0, (0, 1))}
+e-econtent-byte {'rpki-client': (0, (0, 1)), 'routinator': (0, (0, 1))}
+f-manifest-hash-mismatch {'rpki-client': (0, (0, 0)), 'routinator': (0, (0, 0))}
+positive {'rpki-client': (0, (2, 1)), 'routinator': (0, (2, 1))}

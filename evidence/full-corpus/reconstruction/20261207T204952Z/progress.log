@@ -1,0 +1,12 @@
+2026-12-07T20:49:52Z [1/7] building the signer and validator images (pinned sources; the validator build takes several minutes)
+2026-12-07T20:54:41Z [2/7] loading the archive and the kit scripts into Docker volume mldsa-rpki-fullkit-20261207t204952z
+2026-12-07T20:55:01Z [3/7] verifying the archive SHA-256 and all 176,111 file hashes against the dataset manifest
+2026-12-07T20:55:18Z [4/7] re-signing the corpus: rsa, 8 workers, keys in memory only
+2026-12-07T21:41:16Z [4/7] re-signing the corpus: mldsa65, 8 workers, keys in memory only
+2026-12-07T21:48:20Z [5/7] measuring repository sizes (method of the earlier report)
+2026-12-07T21:51:43Z [6/7] validating rsa with rpki-client (no network, clock 2026-12-04 03:00 UTC)
+2026-12-07T21:52:40Z [6/7] validating rsa with routinator (no network, clock 2026-12-04 03:00 UTC)
+2026-12-07T21:58:19Z [6/7] validating mldsa65 with rpki-client (no network, clock 2026-12-04 03:00 UTC)
+2026-12-07T22:00:06Z [6/7] validating mldsa65 with routinator (no network, clock 2026-12-04 03:00 UTC)
+2026-12-07T22:06:59Z [7/7] checking archive, counts, canonical hashes and size ratios
+2026-12-07T22:07:19Z FULL-CORPUS PASS (replay-kit/results-full/20261207T204952Z/report.json)

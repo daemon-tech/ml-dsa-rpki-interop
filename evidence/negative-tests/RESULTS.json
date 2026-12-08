@@ -1,0 +1,471 @@
+{
+    "schema":  1,
+    "generated_local":  "2026-12-07T03:29:56+01:00",
+    "method":  "Each case re-sealed with fresh ML-DSA-65 study keys (reseal-mutate.py) so the mutated object is listed with its correct hash on a correctly signed manifest (except case f, where the listed hash is deliberately wrong and the manifest is correctly signed). Pass criterion for a mutation: the targeted payload is absent from validated output on that validator; positive control: exact expected VRP and ASPA sets.",
+    "runs":  [
+                 {
+                     "fixture":  "synthetic",
+                     "clock_utc":  "2026-12-06 21:00:00",
+                     "versions":  {
+                                      "rpki-client":  "rpki-client-portable 9.8",
+                                      "routinator":  "Routinator 0.15.2"
+                                  },
+                     "binary_sha256":  {
+                                           "rpki-client":  "ed3cddb55ed303312731b5869b33093c6797926f757513f2c13ba44db41761ef",
+                                           "routinator":  "289008553f977755e22500873a643e398d313900aa6ef9473f4c344570bee80f"
+                                       },
+                     "cells":  [
+                                   {
+                                       "case":  "a-roa-signature-byte",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "route.roa",
+                                       "field":  "SignerInfo.signature",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/route.roa: CMS verification error"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "a-roa-signature-byte",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "route.roa",
+                                       "field":  "SignerInfo.signature",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/: ROA rsync://example.invalid:8873/repository/route.roa: signature verification failed."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "b-ca-signature-byte",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  0,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  0,
+                                       "target":  "ca.cer",
+                                       "field":  "Certificate.signatureValue",
+                                       "log_lines":  [
+                                                         "rpki-client: ta/test/ca.cer: failed to verify signature"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "b-ca-signature-byte",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  0,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  0,
+                                       "target":  "ca.cer",
+                                       "field":  "Certificate.signatureValue",
+                                       "log_lines":  [
+                                                         "[WARN] Trust anchor rsync://example.invalid:8873/repository/ca.cer: signature verification failed."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "c-oid-ml-dsa-44",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "route.roa",
+                                       "field":  "SignerInfo.signatureAlgorithm",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/route.roa: CMS verification error"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "c-oid-ml-dsa-44",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "route.roa",
+                                       "field":  "SignerInfo.signatureAlgorithm",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/: ROA rsync://example.invalid:8873/repository/route.roa: failed to decode."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "d-parameters-null",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "route.roa",
+                                       "field":  "SignerInfo.signatureAlgorithm.parameters",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/route.roa: ML-DSA-65 CMS signature parameters MUST be absent"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "d-parameters-null",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "route.roa",
+                                       "field":  "SignerInfo.signatureAlgorithm.parameters",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/: ROA rsync://example.invalid:8873/repository/route.roa: failed to decode."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "e-econtent-byte",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "route.roa",
+                                       "field":  "eContent (ROA payload)",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/route.roa: CMS verification error"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "e-econtent-byte",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "route.roa",
+                                       "field":  "eContent (ROA payload)",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/: ROA rsync://example.invalid:8873/repository/route.roa: message digest mismatch in signed object."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "f-manifest-hash-mismatch",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  0,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  0,
+                                       "target":  "manifest.mft",
+                                       "field":  "fileList entry route.roa",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/manifest.mft#01: bad message digest for route.roa",
+                                                         "rpki-client: example.invalid:8873/repository/manifest.mft: no valid manifest available"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "f-manifest-hash-mismatch",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  0,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  0,
+                                       "target":  "manifest.mft",
+                                       "field":  "fileList entry route.roa",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/: rsync://example.invalid:8873/repository/route.roa: file has wrong manifest hash.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/: no valid manifest rsync://example.invalid:8873/repository/manifest.mft found."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "positive",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "PASS_EXACT",
+                                       "exit":  0,
+                                       "vrps_total":  2,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  2,
+                                       "expected_aspas_present":  1,
+                                       "target":  null,
+                                       "field":  null,
+                                       "log_lines":  [
+
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "positive",
+                                       "validator":  "routinator",
+                                       "verdict":  "PASS_EXACT",
+                                       "exit":  0,
+                                       "vrps_total":  2,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  2,
+                                       "expected_aspas_present":  1,
+                                       "target":  null,
+                                       "field":  null,
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing."
+                                                     ]
+                                   }
+                               ]
+                 },
+                 {
+                     "fixture":  "cohort02",
+                     "clock_utc":  "2026-12-04 12:00:00",
+                     "versions":  {
+                                      "rpki-client":  "rpki-client-portable 9.8",
+                                      "routinator":  "Routinator 0.15.2"
+                                  },
+                     "binary_sha256":  {
+                                           "rpki-client":  "ed3cddb55ed303312731b5869b33093c6797926f757513f2c13ba44db41761ef",
+                                           "routinator":  "289008553f977755e22500873a643e398d313900aa6ef9473f4c344570bee80f"
+                                       },
+                     "cells":  [
+                                   {
+                                       "case":  "a-roa-signature-byte",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "field":  "SignerInfo.signature",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: CMS verification error"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "a-roa-signature-byte",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "field":  "SignerInfo.signature",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/l3/: ROA rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: signature verification failed."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "b-ca-signature-byte",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  0,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  0,
+                                       "target":  "l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer",
+                                       "field":  "Certificate.signatureValue",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer: certificate signature failure"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "b-ca-signature-byte",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  0,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  0,
+                                       "target":  "l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer",
+                                       "field":  "Certificate.signatureValue",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/l2/: CA certificagte rsync://example.invalid:8873/repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer: signature verification failed."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "c-oid-ml-dsa-44",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "field":  "SignerInfo.signatureAlgorithm",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: CMS verification error"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "c-oid-ml-dsa-44",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "field":  "SignerInfo.signatureAlgorithm",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/l3/: ROA rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: failed to decode."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "d-parameters-null",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "field":  "SignerInfo.signatureAlgorithm.parameters",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: ML-DSA-65 CMS signature parameters MUST be absent"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "d-parameters-null",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "field":  "SignerInfo.signatureAlgorithm.parameters",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/l3/: ROA rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: failed to decode."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "e-econtent-byte",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "field":  "eContent (ROA payload)",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: CMS verification error"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "e-econtent-byte",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  1,
+                                       "target":  "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "field":  "eContent (ROA payload)",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/l3/: ROA rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: message digest mismatch in signed object."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "f-manifest-hash-mismatch",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  0,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  0,
+                                       "target":  "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+                                       "field":  "fileList entry 0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "log_lines":  [
+                                                         "rpki-client: example.invalid:8873/repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft#40: bad message digest for 0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                                         "rpki-client: example.invalid:8873/repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft: no valid manifest available"
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "f-manifest-hash-mismatch",
+                                       "validator":  "routinator",
+                                       "verdict":  "REJECTED",
+                                       "exit":  0,
+                                       "vrps_total":  0,
+                                       "aspas_total":  0,
+                                       "expected_vrps_present":  0,
+                                       "expected_aspas_present":  0,
+                                       "target":  "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+                                       "field":  "fileList entry 0EB7317299AA11F1BAD0E41A7111F970.roa",
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/l3/: rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: file has wrong manifest hash.",
+                                                         "[INFO] rsync://example.invalid:8873/repository/l3/: no valid manifest rsync://example.invalid:8873/repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft found."
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "positive",
+                                       "validator":  "rpki-client",
+                                       "verdict":  "PASS_EXACT",
+                                       "exit":  0,
+                                       "vrps_total":  4,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  4,
+                                       "expected_aspas_present":  1,
+                                       "target":  null,
+                                       "field":  null,
+                                       "log_lines":  [
+
+                                                     ]
+                                   },
+                                   {
+                                       "case":  "positive",
+                                       "validator":  "routinator",
+                                       "verdict":  "PASS_EXACT",
+                                       "exit":  0,
+                                       "vrps_total":  4,
+                                       "aspas_total":  1,
+                                       "expected_vrps_present":  4,
+                                       "expected_aspas_present":  1,
+                                       "target":  null,
+                                       "field":  null,
+                                       "log_lines":  [
+                                                         "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing."
+                                                     ]
+                                   }
+                               ]
+                 }
+             ],
+    "all_cells_as_expected":  true
+}

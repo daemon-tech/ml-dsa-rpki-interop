@@ -1,0 +1,6 @@
+﻿{"input_sha256": "c69448ecbdc6aff9b16a4f3938fe99857a90b2fc0d494151c668412c679eec27", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"input_sha256": "cafd08a3eafd038c318453649adcf99a21816394674fde5007a4781399ec4710", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"errors": [], "validator_clock_utc": "2026-12-06 21:00:00", "scope": "synthetic fixture only"}
+PAPER2_SYNTHETIC_REPLAY_PASS

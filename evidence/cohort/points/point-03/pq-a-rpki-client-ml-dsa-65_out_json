@@ -1,0 +1,66 @@
+{
+	"metadata": {
+		"buildmachine": "25603a41ab2e",
+		"buildtime": "2026-12-04T12:00:00Z",
+		"elapsedtime": 0,
+		"usertime": 0,
+		"systemtime": 0,
+		"ccr_mfts_hash": "K6DqPi/15TF8Pl/zxC+ssWoUfUG4xEFk0qMzp3WhZxs=",
+		"ccr_vrps_hash": "pijdxj5PVtP0YgBoSXpVcZh6S9fxP176ptiWO6jGSSQ=",
+		"ccr_vaps_hash": "n2Qw29a7hSQYaOaMih6WhbcqpYRD7NPseoVSzVPn/P8=",
+		"ccr_brks_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_tas_hash": "ZLVtAym1tPVXGNxm8wiYWdpkcAA4RXLfbsh8sB+Ts/c=",
+		"roas": 2,
+		"failedroas": 0,
+		"invalidroas": 0,
+		"spls": 0,
+		"failedspls": 0,
+		"invalidspls": 0,
+		"aspas": 1,
+		"failedaspas": 0,
+		"invalidaspas": 0,
+		"bgpsec_pubkeys": 0,
+		"certificates": 4,
+		"invalidcertificates": 0,
+		"nonfunctionalcas": 0,
+		"deferredcas": 0,
+		"taks": 0,
+		"tals": 1,
+		"invalidtals": 0,
+		"talfiles": [
+			"/fixtures/ml-dsa-65/test.tal"
+		],
+		"manifests": 4,
+		"failedmanifests": 0,
+		"crls": 4,
+		"repositories": 2,
+		"vrps": 3,
+		"uniquevrps": 3,
+		"vsps": 0,
+		"uniquevsps": 0,
+		"vaps": 1,
+		"uniquevaps": 1,
+		"cachedir_new_files": 0,
+		"cachedir_del_files": 0,
+		"cachedir_del_dirs": 0,
+		"cachedir_superfluous_files": 0,
+		"cachedir_del_superfluous_files": 0
+	},
+	"roas": [
+		{ "asn": 139861, "prefix": "103.141.44.0/24", "maxLength": 24, "ta": "test", "expires": 1796871030 },
+		{ "asn": 134359, "prefix": "103.141.44.0/23", "maxLength": 23, "ta": "test", "expires": 1796871030 },
+		{ "asn": 139861, "prefix": "103.141.45.0/24", "maxLength": 24, "ta": "test", "expires": 1796871030 }
+	],
+	"bgpsec_keys": [
+
+	],
+	"nonfunc_cas": [
+
+	],
+	"aspas": [
+		{ "customer_asid": 139861, "expires": 1796871030, "providers": [ 49915, 55850, 134359 ] }
+	],
+	"signedprefixlists": [
+
+	]
+}

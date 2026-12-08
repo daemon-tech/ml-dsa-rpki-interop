@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "generated": 1796385600,
+    "generatedTime": "2026-12-04T12:00:00Z"
+  },
+  "roas": [
+    { "asn": "AS64076", "prefix": "103.38.220.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS64076", "prefix": "103.205.38.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS64076", "prefix": "2001:df2:4bc0::/48", "maxLength": 48, "ta": "test" }
+  ],
+  "aspas": [
+    { "customer": "AS64076", "providers": ["AS9790"], "ta": "test" }
+  ]
+}

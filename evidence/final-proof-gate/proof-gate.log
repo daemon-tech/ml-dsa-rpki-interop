@@ -1,0 +1,24 @@
+2026-12-07 06:56:48 start root=<repo>
+2026-12-07 06:56:50 synthetic replay exit=0
+2026-12-07 06:56:51 cell rpki-client/rsa: status=pass vrp_hash_present=True aspa_hash_present=True
+2026-12-07 06:56:51 cell rpki-client/ml-dsa-65: status=pass vrp_hash_present=True aspa_hash_present=True
+2026-12-07 06:56:51 cell routinator/rsa: status=pass vrp_hash_present=True aspa_hash_present=True
+2026-12-07 06:56:51 cell routinator/ml-dsa-65: status=pass vrp_hash_present=True aspa_hash_present=True
+2026-12-07 06:56:51 synthetic cells passing: 4 of 4
+2026-12-07 06:56:53 negative reseal exit=0; cases: a-roa-signature-byte,b-ca-signature-byte,c-oid-ml-dsa-44,d-parameters-null,e-econtent-byte,f-manifest-hash-mismatch,positive
+2026-12-07 06:56:53 negative selection: a-roa-signature-byte,e-econtent-byte,f-manifest-hash-mismatch,positive
+2026-12-07 06:56:59 negative run exit=0
+2026-12-07 06:56:59 negative sample results written; reference file all_cells_as_expected=True
+2026-12-07 06:56:59 negative a-roa-signature-byte rpki-client: vrps=0 aspas=1 recorded verdict=REJECTED matches recorded totals=True
+2026-12-07 06:56:59 negative a-roa-signature-byte routinator: vrps=0 aspas=1 recorded verdict=REJECTED matches recorded totals=True
+2026-12-07 06:56:59 negative e-econtent-byte rpki-client: vrps=0 aspas=1 recorded verdict=REJECTED matches recorded totals=True
+2026-12-07 06:56:59 negative e-econtent-byte routinator: vrps=0 aspas=1 recorded verdict=REJECTED matches recorded totals=True
+2026-12-07 06:56:59 negative f-manifest-hash-mismatch rpki-client: vrps=0 aspas=0 recorded verdict=REJECTED matches recorded totals=True
+2026-12-07 06:56:59 negative f-manifest-hash-mismatch routinator: vrps=0 aspas=0 recorded verdict=REJECTED matches recorded totals=True
+2026-12-07 06:56:59 negative positive rpki-client: vrps=2 aspas=1 recorded verdict=PASS_EXACT matches recorded totals=True
+2026-12-07 06:56:59 negative positive routinator: vrps=2 aspas=1 recorded verdict=PASS_EXACT matches recorded totals=True
+2026-12-07 06:56:59 negative cells matching the recorded results: 8 of 8
+2026-12-07 06:57:02 audit v3 exit=0
+2026-12-07 06:57:02 audit v3 recorded sha256=D701778968E9A118EB90D78915B065C4B21823852AE89C5456D7F12B75C28EB8 ; re-run sha256=D701778968E9A118EB90D78915B065C4B21823852AE89C5456D7F12B75C28EB8 ; byte-identical: True
+2026-12-07 06:57:03 unit tests exit=0
+2026-12-07 06:57:03 PROOF GATE PASS

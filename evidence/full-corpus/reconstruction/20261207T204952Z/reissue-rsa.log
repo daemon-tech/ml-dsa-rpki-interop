@@ -1,0 +1,24 @@
+{"phase": "loaded", "source_files": 176111, "template": "ta/ripe-ncc-ta.cer", "t": 12.1}
+{"phase": "ca_keys", "ca_key_ids": 33011, "placeholder_key_ids": 1502, "unresolved_objects": 3004, "t": 333.5}
+{"phase": "ordinary", "done": 10000, "of": 141989, "t": 467.9}
+{"phase": "ordinary", "done": 20000, "of": 141989, "t": 602.6}
+{"phase": "ordinary", "done": 30000, "of": 141989, "t": 721.2}
+{"phase": "ordinary", "done": 40000, "of": 141989, "t": 784.6}
+{"phase": "ordinary", "done": 50000, "of": 141989, "t": 910.6}
+{"phase": "ordinary", "done": 60000, "of": 141989, "t": 1036.6}
+{"phase": "ordinary", "done": 70000, "of": 141989, "t": 1157.9}
+{"phase": "ordinary", "done": 80000, "of": 141989, "t": 1286.7}
+{"phase": "ordinary", "done": 90000, "of": 141989, "t": 1416.7}
+{"phase": "ordinary", "done": 100000, "of": 141989, "t": 1503.0}
+{"phase": "ordinary", "done": 110000, "of": 141989, "t": 1600.1}
+{"phase": "ordinary", "done": 120000, "of": 141989, "t": 1723.1}
+{"phase": "ordinary", "done": 130000, "of": 141989, "t": 1846.5}
+{"phase": "ordinary", "done": 140000, "of": 141989, "t": 1932.1}
+{"phase": "ordinary_done", "objects": 141989, "t": 1942.7}
+{"phase": "manifest", "done": 5000, "of": 34123, "t": 2054.3}
+{"phase": "manifest", "done": 10000, "of": 34123, "t": 2172.6}
+{"phase": "manifest", "done": 15000, "of": 34123, "t": 2294.7}
+{"phase": "manifest", "done": 20000, "of": 34123, "t": 2415.9}
+{"phase": "manifest", "done": 25000, "of": 34123, "t": 2538.3}
+{"phase": "manifest", "done": 30000, "of": 34123, "t": 2659.2}
+{"phase": "done", "objects_written": 176112, "seconds": 2757.2, "t": 2757.2}

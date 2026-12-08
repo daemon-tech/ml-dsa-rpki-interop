@@ -1,0 +1,3 @@
+﻿# Final replay kit test (2026-12-07 06:45 Europe/Berlin)
+
+Fresh clone of commit c76e67f into %TEMP%\paper2-clone-final (git status clean), then `sh replay-kit/replay.sh` from Git Bash with Docker Desktop. Output: REPLAY PASS, exit 0; report.json pass=true, 0 problems, 4 synthetic cells, 6 mutations x 2 validators rejected, positive control exact, AWS-LC 5 objects and one failed check per mutation. The kit images had been rebuilt with `--no-cache` in the first test (../attempt1-c4c927c); this run reused those layers. validators.json and report.json are byte-identical to the passing run 20261207T053619Z of the first test.

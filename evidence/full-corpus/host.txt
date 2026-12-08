@@ -1,0 +1,4 @@
+﻿Host of the full-corpus timing runs (recorded 2026-12-07 at resume; same machine and Docker install as the runs)
+CPU=Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz cores=8 logical=8
+HostOS=Microsoft Windows 11 Home 10.0.26300 RAM_bytes=34290835456
+Docker: NCPU=8 MemTotal=16737001472 ServerVersion=29.10.1 KernelVersion=6.18.58.1-microsoft-standard-WSL2 OperatingSystem=Docker Desktop

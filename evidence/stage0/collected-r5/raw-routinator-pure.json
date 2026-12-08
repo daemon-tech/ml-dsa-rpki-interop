@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "generated": 1796589474,
+    "generatedTime": "2026-12-06T20:37:54Z"
+  },
+  "roas": [
+    { "asn": "AS64496", "prefix": "192.0.2.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS64496", "prefix": "2001:db8::/32", "maxLength": 48, "ta": "test" }
+  ]
+}

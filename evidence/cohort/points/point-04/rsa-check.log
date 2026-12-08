@@ -1,0 +1,3 @@
+﻿{"input_sha256": "d422d0c78db3b532d9c2a22ec7064deb5c8e5706a6274ab7c02ed453889aa54a", "vrps": 3, "aspas": 1}
+{"input_sha256": "ce9f5fdc3bc80f85a912041796048793c9c6419ed66449d18965950e719ea4a8", "vrps": 3, "aspas": 1}
+{"errors": [], "validator_clock_utc": "2026-12-04 12:00:00", "scope": "locked production-derived local fixture; pruned study hierarchy"}

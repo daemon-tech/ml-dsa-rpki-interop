@@ -1,0 +1,20 @@
+{
+ "exit": 0,
+ "wall_seconds": 312.8,
+ "peak_tree_rss_mib": 298.4,
+ "max_single_process_rss_mib": 299.5,
+ "user_cpu_seconds": 321.4,
+ "system_cpu_seconds": 17.2,
+ "log": "routinator.log.gz",
+ "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+ "offline_rsync_refusals": 50,
+ "validator": "routinator",
+ "clock_utc": "2026-12-04 03:00:00",
+ "tree_files": 176114,
+ "extract_seconds": 17.4,
+ "adapter_exit": 0,
+ "adapter_stderr": "",
+ "network": "none (container) + offline rsync wrapper",
+ "vrps": 505889,
+ "aspas": 3092
+}

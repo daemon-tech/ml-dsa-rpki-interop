@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "generated": 1796385600,
+    "generatedTime": "2026-12-04T12:00:00Z"
+  },
+  "roas": [
+    { "asn": "AS17644", "prefix": "2001:df4:8440::/48", "maxLength": 48, "ta": "test" },
+    { "asn": "AS139921", "prefix": "2001:df4:8440::/48", "maxLength": 48, "ta": "test" },
+    { "asn": "AS17644", "prefix": "2001:df4:8441::/48", "maxLength": 48, "ta": "test" }
+  ],
+  "aspas": [
+    { "customer": "AS139921", "providers": ["AS17644", "AS197537"], "ta": "test" }
+  ]
+}

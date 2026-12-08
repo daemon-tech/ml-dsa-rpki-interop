@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "generated": 1796385600,
+    "generatedTime": "2026-12-04T12:00:00Z"
+  },
+  "roas": [
+
+  ],
+  "aspas": [
+    { "customer": "AS38319", "providers": ["AS38022"], "ta": "test" }
+  ]
+}

@@ -1,0 +1,1 @@
+{"aspas":[{"customer_asn":64076,"providers":[9790]}],"schema":1,"vrps":[{"asn":64076,"max_length":24,"prefix":"103.38.220.0/24"},{"asn":64076,"max_length":24,"prefix":"103.205.38.0/24"},{"asn":64076,"max_length":48,"prefix":"2001:df2:4bc0::/48"}]}

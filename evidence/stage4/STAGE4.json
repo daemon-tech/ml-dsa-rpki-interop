@@ -1,0 +1,394 @@
+{
+ "verifier": "aws-lc-rs (AWS-LC ML-DSA), no OpenSSL",
+ "sets": {
+  "synthetic": {
+   "objects": 5,
+   "all_checks_pass": 5,
+   "checks": 14,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "cohort-01-ripe-fix": {
+   "objects": 11,
+   "all_checks_pass": 11,
+   "checks": 28,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "cohort-02": {
+   "objects": 14,
+   "all_checks_pass": 14,
+   "checks": 35,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "cohort-03": {
+   "objects": 15,
+   "all_checks_pass": 15,
+   "checks": 39,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "cohort-04": {
+   "objects": 15,
+   "all_checks_pass": 15,
+   "checks": 39,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "cohort-05": {
+   "objects": 18,
+   "all_checks_pass": 18,
+   "checks": 51,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "cohort-06": {
+   "objects": 21,
+   "all_checks_pass": 21,
+   "checks": 63,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "cohort-07": {
+   "objects": 2726,
+   "all_checks_pass": 2726,
+   "checks": 10883,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "cohort-08": {
+   "objects": 29,
+   "all_checks_pass": 29,
+   "checks": 95,
+   "failed_checks": 0,
+   "expected": "all pass",
+   "as_expected": true
+  },
+  "sanity-rsa-synthetic": {
+   "objects": 5,
+   "objects_with_a_failed_check": 5,
+   "signature_and_digest_checks_failed": 11,
+   "checks": {
+    "certificate:signature": {
+     "pass": 0,
+     "fail": 1
+    },
+    "cms:message-digest": {
+     "pass": 0,
+     "fail": 3
+    },
+    "cms:signature": {
+     "pass": 0,
+     "fail": 3
+    },
+    "crl:signature": {
+     "pass": 0,
+     "fail": 1
+    },
+    "ee-certificate:signature": {
+     "pass": 0,
+     "fail": 3
+    },
+    "manifest:file-hash": {
+     "pass": 3,
+     "fail": 0
+    }
+   },
+   "expected": "every RSA object rejected by the ML-DSA-65 policy (SHA-256 manifest file hashes still match)",
+   "as_expected": true
+  },
+  "full-corpus": {
+   "objects": 176112,
+   "all_checks_pass": 173108,
+   "objects_with_a_failed_check": 3004,
+   "checks": 536049,
+   "per_check": {
+    "certificate:signature": {
+     "pass": 33014,
+     "fail": 0
+    },
+    "cms:message-digest": {
+     "pass": 108975,
+     "fail": 0
+    },
+    "cms:signature": {
+     "pass": 108975,
+     "fail": 0
+    },
+    "crl:issuer-key": {
+     "pass": 0,
+     "fail": 1502
+    },
+    "crl:signature": {
+     "pass": 32621,
+     "fail": 0
+    },
+    "ee-certificate:issuer-key": {
+     "pass": 0,
+     "fail": 1502
+    },
+    "ee-certificate:signature": {
+     "pass": 107473,
+     "fail": 0
+    },
+    "manifest:file-hash": {
+     "pass": 141987,
+     "fail": 0
+    }
+   },
+   "failed_check_kinds": [
+    "crl:issuer-key",
+    "ee-certificate:issuer-key"
+   ],
+   "placeholder_issuer_objects_in_ledger": 3004,
+   "failed_objects_equal_placeholder_set": true,
+   "expected": "all checks pass except the missing issuer key of the 3,004 objects whose issuer is not in the snapshot",
+   "as_expected": true
+  }
+ },
+ "negative": [
+  {
+   "fixture": "synthetic",
+   "case": "a-roa-signature-byte",
+   "mutation_target": "route.roa",
+   "awslc_failures": [
+    [
+     "route.roa",
+     "cms:signature",
+     "ML-DSA-65 signature does not verify"
+    ]
+   ],
+   "expected_check": "cms:signature",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "synthetic",
+   "case": "b-ca-signature-byte",
+   "mutation_target": "ca.cer",
+   "awslc_failures": [
+    [
+     "ca.cer",
+     "certificate:signature",
+     "ML-DSA-65 signature does not verify"
+    ]
+   ],
+   "expected_check": "certificate:signature",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "synthetic",
+   "case": "c-oid-ml-dsa-44",
+   "mutation_target": "route.roa",
+   "awslc_failures": [
+    [
+     "route.roa",
+     "cms:signature",
+     "signature algorithm is not ML-DSA-65 with absent parameters"
+    ]
+   ],
+   "expected_check": "cms:signature",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "synthetic",
+   "case": "d-parameters-null",
+   "mutation_target": "route.roa",
+   "awslc_failures": [
+    [
+     "route.roa",
+     "cms:signature",
+     "signature algorithm is not ML-DSA-65 with absent parameters"
+    ]
+   ],
+   "expected_check": "cms:signature",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "synthetic",
+   "case": "e-econtent-byte",
+   "mutation_target": "route.roa",
+   "awslc_failures": [
+    [
+     "route.roa",
+     "cms:message-digest",
+     "message digest mismatch"
+    ]
+   ],
+   "expected_check": "cms:message-digest",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "synthetic",
+   "case": "f-manifest-hash-mismatch",
+   "mutation_target": "manifest.mft",
+   "awslc_failures": [
+    [
+     "manifest.mft",
+     "manifest:file-hash",
+     "manifest file hash mismatch"
+    ]
+   ],
+   "expected_check": "manifest:file-hash",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "synthetic",
+   "case": "positive",
+   "mutation_target": null,
+   "awslc_failures": [],
+   "expected_check": null,
+   "awslc_verdict": "ACCEPTED",
+   "as_expected": true,
+   "rpki-client": "PASS_EXACT",
+   "routinator": "PASS_EXACT"
+  },
+  {
+   "fixture": "cohort02",
+   "case": "a-roa-signature-byte",
+   "mutation_target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+   "awslc_failures": [
+    [
+     "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+     "cms:signature",
+     "ML-DSA-65 signature does not verify"
+    ]
+   ],
+   "expected_check": "cms:signature",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "cohort02",
+   "case": "b-ca-signature-byte",
+   "mutation_target": "l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer",
+   "awslc_failures": [
+    [
+     "l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer",
+     "certificate:signature",
+     "ML-DSA-65 signature does not verify"
+    ]
+   ],
+   "expected_check": "certificate:signature",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "cohort02",
+   "case": "c-oid-ml-dsa-44",
+   "mutation_target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+   "awslc_failures": [
+    [
+     "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+     "cms:signature",
+     "signature algorithm is not ML-DSA-65 with absent parameters"
+    ]
+   ],
+   "expected_check": "cms:signature",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "cohort02",
+   "case": "d-parameters-null",
+   "mutation_target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+   "awslc_failures": [
+    [
+     "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+     "cms:signature",
+     "signature algorithm is not ML-DSA-65 with absent parameters"
+    ]
+   ],
+   "expected_check": "cms:signature",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "cohort02",
+   "case": "e-econtent-byte",
+   "mutation_target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+   "awslc_failures": [
+    [
+     "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+     "cms:message-digest",
+     "message digest mismatch"
+    ]
+   ],
+   "expected_check": "cms:message-digest",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "cohort02",
+   "case": "f-manifest-hash-mismatch",
+   "mutation_target": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+   "awslc_failures": [
+    [
+     "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+     "manifest:file-hash",
+     "manifest file hash mismatch"
+    ]
+   ],
+   "expected_check": "manifest:file-hash",
+   "awslc_verdict": "REJECTED",
+   "as_expected": true,
+   "rpki-client": "REJECTED",
+   "routinator": "REJECTED"
+  },
+  {
+   "fixture": "cohort02",
+   "case": "positive",
+   "mutation_target": null,
+   "awslc_failures": [],
+   "expected_check": null,
+   "awslc_verdict": "ACCEPTED",
+   "as_expected": true,
+   "rpki-client": "PASS_EXACT",
+   "routinator": "PASS_EXACT"
+  }
+ ],
+ "agreement": {
+  "validator_cells": 28,
+  "agree": 28,
+  "negative_cases_as_expected": 14,
+  "negative_cases": 14,
+  "sets_as_expected": 11,
+  "sets": 11
+ }
+}

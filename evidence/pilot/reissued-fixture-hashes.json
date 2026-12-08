@@ -1,0 +1,152 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "DEB786CAF76E73D786728C8057C0BBEE36CF0410162179830D21B09EF7BFFA7C",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\test.tal"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "C1A19618840DFDE717CAE953B80DBCD91897856B765E94AB2983D50D4E8C9615",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\ca.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "A2FA5CBF0112E1F34D932D2950DC066CB7AB627B8F449C40415770676617ED73",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l0\\C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "642B4F465F8B8EB168A71D4A0F293EAFBD5172DAAC738D1572E32D46BA6B5F3D",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l0\\C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "5A3DBE293D2EE38B9E4C8D49D100387ADEA0460681D7F4EA65C9B639D7168AA9",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l0\\mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "17AAEBABEC0A9793977226C291FDC36AD2EC4696DEFCB13221CC61A392C6F10B",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l1\\DmWk9f02tb1o6zySNAiXjJB6p58.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "656A2110A54AC69E35785E4CE6319D0DFF0C9504BA48CE11C6CD09253AE4AE31",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l1\\mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "5F3D5DAC8D0D31DCFF1B54EA5AE9305D3643B215A33200B83248C2EC0CCB7172",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l1\\mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "0857A51C21A9A8DD35159A5B5D7F3E0E907CB7CB00F72056D5ABBF4C27AFEE8E",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l2\\DmWk9f02tb1o6zySNAiXjJB6p58.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "6C54530767D65BA667DBFDC7BE2AAF39B6EAFDF7189A4D319216CA1F81134457",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l2\\DmWk9f02tb1o6zySNAiXjJB6p58.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "DB90DC75C50D8056469EB0C947866EC4D932B96CCC697D347FB2E883F9E6FAA8",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l2\\OdHVlVQYkTUwlFg2GNbMB5yDDOE.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "89046BE69944D7DB37DBE83631281C54537E7CF9EFA42CD71C28BAD676E61CE0",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l3\\AZwPPFclPQwWCVKdi8qTz6Z6DFI.asa"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "676ECF8C20C5D315188DD5B6503442E669DDD0C77147D6B80DFE2A2E7633F898",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l3\\BFF7726E6EF711E69FBC340BC4F9AE02.roa"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "FBF9748C699A5EB425BA90E2F52A976A37A35DD6D8128400AF7A98F47D39ADFC",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l3\\OdHVlVQYkTUwlFg2GNbMB5yDDOE.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "0A6789E4317A989F0704029117F07A585CB5E6F84B127BF3E1458457253B9A37",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-rsa-local\\repository\\l3\\OdHVlVQYkTUwlFg2GNbMB5yDDOE.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "CAFD39A299E253B8286FB255EB80B669A734646552DC8C9482017CD08A516B76",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\test.tal"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "E4668E75342A8068B4F0333BDF1C7B3C4F998554D4A6ED75C34A456898ABDB5B",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\ca.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "A16C0999009A58EF6416D716707B0CFAA8227BD3A2ACC60D92BC8B3A68C9A3AB",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l0\\C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "7E54E6025009D6669197702FCF6623F9F955B6C08EAC8AC80E2C4D7A7F131F7F",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l0\\C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "4B645DB087A58633E00B41A7D17956E87F231BB08888DFAAC0B330F25D8E7659",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l0\\mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "5DFE2B162AE25FACD77FC0332BC0210452EE335B48C3B7D5884F7828465CE84E",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l1\\DmWk9f02tb1o6zySNAiXjJB6p58.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "5BEC9F7557BB0745AF905D7DB3B97FADA68FD88FA95F3B6C44664C221300386F",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l1\\mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "C639BFE328967EE1BB6AA7C85692D5F33449B295C3A18C8550184D2971792105",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l1\\mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "3E4BD625676C4F30A693B028BCA547B58C87B69AC6A1328D5C29C8DCDEEC2CE7",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l2\\DmWk9f02tb1o6zySNAiXjJB6p58.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "42405B662ACB4BF8F7545FDCB228122C0DBB2824D992917D5FD4FC26880484C3",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l2\\DmWk9f02tb1o6zySNAiXjJB6p58.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "65924D75CEDBDA1230E619AB959986175684646C7327AB1D46220CBCA2ECDD99",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l2\\OdHVlVQYkTUwlFg2GNbMB5yDDOE.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "B4A30D748BD21EE83148FC70C8B5733F0F768CF1D1C87168AE507E6322F3C2A7",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l3\\AZwPPFclPQwWCVKdi8qTz6Z6DFI.asa"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "F482D99D7C26F01BB92E8F6A889188E94B7E066EA6081052C926271C0DC38BB4",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l3\\BFF7726E6EF711E69FBC340BC4F9AE02.roa"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "BBCB381BDB73967165359E5E6C21CBE33562624289B52E59BD0DE980EE48443C",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l3\\OdHVlVQYkTUwlFg2GNbMB5yDDOE.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "D9347F33FB299F47EE201C4CE3BEC00CB00217B93EE022D7758DDA030F745047",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-pq-local\\repository\\l3\\OdHVlVQYkTUwlFg2GNbMB5yDDOE.mft"
+  }
+]

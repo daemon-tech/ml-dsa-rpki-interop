@@ -1,0 +1,25 @@
+rpki-client: ta/test: using cache
+rpki-client: ta/test/ca.cer: pure ML-DSA-65 support is experimental
+rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: subject commonName is not PrintableString
+rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: issuer commonName is not PrintableString
+rpki-client: ta/test/ca.cer: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository: using cache
+rpki-client: example.invalid:8873/repository/manifest.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/manifest.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: subject commonName is not PrintableString
+rpki-client: example.invalid:8873/repository/manifest.mft: RFC 6487 section 4.5: issuer commonName is not PrintableString
+rpki-client: example.invalid:8873/repository/manifest.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/ca.crl: RFC 6487 section 4.5: issuer commonName is not PrintableString
+rpki-client: example.invalid:8873/repository/ca.crl: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/route.roa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/route.roa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/route.roa: RFC 6487 section 4.5: subject commonName is not PrintableString
+rpki-client: example.invalid:8873/repository/route.roa: RFC 6487 section 4.5: issuer commonName is not PrintableString
+rpki-client: example.invalid:8873/repository/route.roa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/providers.asa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/providers.asa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/providers.asa: RFC 6487 section 4.5: subject commonName is not PrintableString
+rpki-client: example.invalid:8873/repository/providers.asa: RFC 6487 section 4.5: issuer commonName is not PrintableString
+rpki-client: example.invalid:8873/repository/providers.asa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/providers.asa: ASPA: duplicate ProviderAS
+rpki-client: all files parsed: generating output

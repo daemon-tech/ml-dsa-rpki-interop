@@ -1,0 +1,61 @@
+{
+  "case": "f-manifest-hash-mismatch",
+  "algorithm": "ML-DSA-65",
+  "mutation": {
+    "target": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+    "field": "fileList entry 0EB7317299AA11F1BAD0E41A7111F970.roa",
+    "byte_index": 0,
+    "xor": "0x01",
+    "listed_hash": "ab64670e24437b225e004890cd96c71c14beed5e1eb0384b46e64915ac05453a",
+    "actual_hash": "aa64670e24437b225e004890cd96c71c14beed5e1eb0384b46e64915ac05453a",
+    "manifest_resigned_correctly": true
+  },
+  "manifests": [
+    {
+      "manifest": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+      "ok": 2,
+      "bad": [
+        "0EB7317299AA11F1BAD0E41A7111F970.roa"
+      ],
+      "missing": []
+    },
+    {
+      "manifest": "l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+      "ok": 2,
+      "bad": [],
+      "missing": []
+    },
+    {
+      "manifest": "l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+      "ok": 2,
+      "bad": [],
+      "missing": []
+    },
+    {
+      "manifest": "l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+      "ok": 2,
+      "bad": [],
+      "missing": []
+    }
+  ],
+  "target_roa": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+  "ca_holding_roa": "l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer",
+  "input_tree": "/in",
+  "files": {
+    "repository/ca.cer": "76ec8a8b2036ba501ccaa5505ff3f3060bacd9d9b7d35d92a23b6fe9c65f2671",
+    "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "4f96e29cc19322b1bef83657a23a03808716af4d73a555d569245e2f4a94c738",
+    "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "72e03bfefa3f7ba901921aa19e498708b136cac705a02c07a600ea7dbc157c96",
+    "repository/l0/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "c01ff35544a01f7bf4907d075270a25be353d1b79524ee268641023474729a29",
+    "repository/l1/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "dbcb3aa7a2ce8c027d20bccfd854eaf5c27dbbf5acfb6c0970d0a89d50032257",
+    "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "4e5fe60d237302d4e68f2423a249d3643bf49c2a46c086ba38694528e8c3c615",
+    "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "0fba1bec0129dacb8dfd5f8a4d4a6399dbeebe451b56247ea2f8bdcf41363405",
+    "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "e4090ee6a07b2e55eea41282dc289b5511a9b00c42ce159b5c15368e124af09b",
+    "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "e46d7944977e32c3c157177cb7d29728a25f02cf5b3c6cf30287ad22612207ac",
+    "repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer": "63b5c68c3a9b4b03c6bb62ea6059a338e036526ce87b1c4eaf13425e93467ba6",
+    "repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa": "aa64670e24437b225e004890cd96c71c14beed5e1eb0384b46e64915ac05453a",
+    "repository/l3/QuZ9RYGCB3-yFC_l3eiq8enSqsc.asa": "449ca857c00cef4f178c7aca93b7989c4146c9d1a19ab2d2a1ebf8066d688c43",
+    "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.crl": "537aa7be6794a9d80595794e75be771314012f3e648d886e503d97bf5e55f609",
+    "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft": "d355699ef43cecacabff5c096436f6f5d2efc8013b648795e0a1e85d793662e7",
+    "test.tal": "dd6e9b901f2b85627512f572c9c733d235f9051d7cdd3b316671a15c3aebd548"
+  }
+}

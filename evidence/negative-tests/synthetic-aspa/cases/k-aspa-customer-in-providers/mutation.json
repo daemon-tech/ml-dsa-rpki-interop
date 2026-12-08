@@ -1,0 +1,46 @@
+{
+  "case": "k-aspa-customer-in-providers",
+  "algorithm": "ML-DSA-65",
+  "mutation": {
+    "field": "ASPA eContent providers",
+    "customer": 64496,
+    "version": 1,
+    "providers_before": [
+      64497
+    ],
+    "providers_after": [
+      64496,
+      64497
+    ],
+    "resigned": true,
+    "target": "providers.asa",
+    "check_after": {
+      "signature_valid": true,
+      "digest_matches": true,
+      "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+      "params_absent": true,
+      "econtent_sha256": "3c432d0053bed4efa985b919e637e49be4f50549e1b9ac8177e13ac6979bf67c",
+      "signed_attrs_sha256": "78020a6023bf32f60903e2fd1db584780adf943b42c8990b41f0de70c1f8dea1"
+    }
+  },
+  "manifests": [
+    {
+      "manifest": "manifest.mft",
+      "ok": 3,
+      "bad": [],
+      "missing": []
+    }
+  ],
+  "target_roa": "route.roa",
+  "target_aspa": "providers.asa",
+  "ca_holding_roa": "ca.cer",
+  "input_tree": "/in",
+  "files": {
+    "repository/ca.cer": "17aa09190b45627d2b68e83a8a94113a395d66238ed9d45139286e0f95d57367",
+    "repository/ca.crl": "8fc88d6d406995e1ef0aa503db751e2e6e82cd3d2a0fe288240a3e7b8d6b3eb1",
+    "repository/manifest.mft": "59258cdae8b27ca5d51291113bfade68a90c8dac9196eab4d853a168cb23771b",
+    "repository/providers.asa": "29faeab57cc07dca388e3cdcc4795b8ddfdd42e35a20b28a2f8144f508c909c4",
+    "repository/route.roa": "095c4d603b2b82bcb65859a83f967bb62dcbdc3d700211c63219f1c6f1f4f584",
+    "test.tal": "523c9f9b2bbbe2751d902ae73d66286cd774277df1ebf496e882c7c08adcc693"
+  }
+}

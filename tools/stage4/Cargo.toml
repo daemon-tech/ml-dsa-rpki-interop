@@ -1,0 +1,10 @@
+[package]
+name = "mldsa-awslc-verify"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aws-lc-rs = { version = "1", features = ["unstable"] }
+
+[profile.release]
+opt-level = 3

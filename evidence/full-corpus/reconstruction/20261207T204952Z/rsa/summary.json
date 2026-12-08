@@ -1,0 +1,24 @@
+{
+ "mode": "rsa",
+ "algorithm": "RSA-2048",
+ "signature_oid": "1.2.840.113549.1.1.11",
+ "cms_digest": "SHA-256",
+ "manifest_file_hash": "SHA-256",
+ "source_files": 176111,
+ "extra_trust_anchor_template": "ta/ripe-ncc-ta.cer",
+ "objects_written": 176112,
+ "ca_key_ids": 33011,
+ "placeholder_key_ids": 1502,
+ "objects_with_issuer_not_in_snapshot": 3004,
+ "unreachable_by_type": {
+  ".mft": 1502,
+  ".crl": 1502
+ },
+ "tals": {
+  "ripe": "rsync://rpki.ripe.net/ta/ripe-ncc-ta.cer",
+  "apnic": "rsync://rpki.apnic.net/repository/apnic-rpki-root-iana-origin.cer"
+ },
+ "uris": "unchanged",
+ "keys_written_to_disk": false,
+ "seconds": 2757.2
+}

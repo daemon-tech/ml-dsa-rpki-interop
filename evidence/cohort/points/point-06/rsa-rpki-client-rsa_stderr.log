@@ -1,0 +1,3 @@
+rpki-client: ta/test: using cache
+rpki-client: example.invalid:8873/repository: using cache
+rpki-client: all files parsed: generating output

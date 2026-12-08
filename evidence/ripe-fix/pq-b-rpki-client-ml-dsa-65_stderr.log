@@ -1,0 +1,27 @@
+rpki-client: ta/test: using cache
+rpki-client: ta/test/ca.cer: pure ML-DSA-65 support is experimental
+rpki-client: ta/test/ca.cer: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository: using cache
+rpki-client: example.invalid:8873/repository/l0/7DNNDzoYvgAht7joQih2Qayxcxo.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l0/7DNNDzoYvgAht7joQih2Qayxcxo.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l0/7DNNDzoYvgAht7joQih2Qayxcxo.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l0/7DNNDzoYvgAht7joQih2Qayxcxo.crl: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l0/KpSo3VVK5wEHIJnHC2QHVV3d5mk.cer: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l0/KpSo3VVK5wEHIJnHC2QHVV3d5mk.cer: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l1/KpSo3VVK5wEHIJnHC2QHVV3d5mk.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l1/KpSo3VVK5wEHIJnHC2QHVV3d5mk.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l1/KpSo3VVK5wEHIJnHC2QHVV3d5mk.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l1/KpSo3VVK5wEHIJnHC2QHVV3d5mk.crl: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l1/U4LANwL31t1s72Zs4gUxU8mv6Us.cer: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l1/U4LANwL31t1s72Zs4gUxU8mv6Us.cer: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/U4LANwL31t1s72Zs4gUxU8mv6Us.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/U4LANwL31t1s72Zs4gUxU8mv6Us.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/U4LANwL31t1s72Zs4gUxU8mv6Us.mft: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/U4LANwL31t1s72Zs4gUxU8mv6Us.crl: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/m_nKiCuVzTi2TKccGiONJSKEB70.roa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/m_nKiCuVzTi2TKccGiONJSKEB70.roa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/m_nKiCuVzTi2TKccGiONJSKEB70.roa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/xNohHyHNAtZbFs1TNTPBi4HGfmM.asa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/xNohHyHNAtZbFs1TNTPBi4HGfmM.asa: pure ML-DSA-65 support is experimental
+rpki-client: example.invalid:8873/repository/l2/xNohHyHNAtZbFs1TNTPBi4HGfmM.asa: pure ML-DSA-65 support is experimental
+rpki-client: all files parsed: generating output

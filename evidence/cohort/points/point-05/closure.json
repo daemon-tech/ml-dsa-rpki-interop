@@ -1,0 +1,55 @@
+{
+  "outcomes": [
+    {
+      "status": "first structurally eligible",
+      "publication_point": "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2",
+      "chain": [
+        {
+          "certificate": "apnic/B527EF581D6611E2BB468F7C72FD1FF2/xCIPUDVWR7fICyzovHEmqsLiLTc.cer",
+          "manifest": "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/xCIPUDVWR7fICyzovHEmqsLiLTc.mft",
+          "crl": "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/xCIPUDVWR7fICyzovHEmqsLiLTc.crl",
+          "source_manifest_entries": 7
+        },
+        {
+          "certificate": "apnic/980652E0B77E11E7A96A39521A4F4FB4/DmWk9f02tb1o6zySNAiXjJB6p58.cer",
+          "manifest": "apnic/B527EF581D6611E2BB468F7C72FD1FF2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+          "crl": "apnic/B527EF581D6611E2BB468F7C72FD1FF2/DmWk9f02tb1o6zySNAiXjJB6p58.crl",
+          "source_manifest_entries": 7994
+        },
+        {
+          "certificate": "apnic/838DB214166511E2B3BC286172FD1FF2/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer",
+          "manifest": "apnic/980652E0B77E11E7A96A39521A4F4FB4/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+          "crl": "apnic/980652E0B77E11E7A96A39521A4F4FB4/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl",
+          "source_manifest_entries": 6
+        },
+        {
+          "certificate": "apnic/apnic-rpki-root-iana-origin.cer",
+          "manifest": "apnic/838DB214166511E2B3BC286172FD1FF2/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+          "crl": "apnic/838DB214166511E2B3BC286172FD1FF2/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl",
+          "source_manifest_entries": 2
+        }
+      ],
+      "source_sha256": {
+        "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/1566F532B1C111F1A50EDCAD3B11F970.roa": "78bc6404e6a6b66f353296c9e74b002e4407cd89ae5f33ad85ab47e9ece46401",
+        "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/1F40296A65AA11F1A2780DB67847A888.roa": "e6903bd5d91a2f2648e2db7a1926294f4abd777bcd8ec1510a1e7645fb20f63b",
+        "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/24D6C7C4F1FD11F0B766F66D486F56BC.roa": "b6ab70e19ccf33eeefd8e5cbe1e7bd8fe3a1087a5dabe113826cd58cd10ab993",
+        "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/B683232C65AA11F1B5A6BBF27847A888.roa": "43519c4c081fda7aeda64b4f27e6559222ef59b0f0076217c79e71a3540d4887",
+        "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/FFF66C16B1FA11F18EC9E9F94D11F970.roa": "da6bfd64e01cea61d591df8e61a4b6546065b42496a1995366dc243c384dd94d",
+        "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/vGD_i-ufSXp4QvGD4i80b3LhTIQ.asa": "7e08d821759b513be1d2d2da384520ea7c2db1d52d14bcaf72619782cdafb19f",
+        "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/xCIPUDVWR7fICyzovHEmqsLiLTc.crl": "c4e60ba1f22920351075dd0e8964659d5fc4b102d783326dc435d82f6d789f10",
+        "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2/xCIPUDVWR7fICyzovHEmqsLiLTc.mft": "a7f717f2a138a14e5c9a60f42e55202c5cf97309bdf5c294592340b788d20e9a",
+        "apnic/838DB214166511E2B3BC286172FD1FF2/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "954b015dbd58397e1a40120b040ac72ea7300e1e4bc6829870401e7c60db8bf5",
+        "apnic/838DB214166511E2B3BC286172FD1FF2/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "5eef90a0833aaecbbafb28cf40f9846d76fc2afc4935903f61099640a67423b2",
+        "apnic/838DB214166511E2B3BC286172FD1FF2/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "544eb6e989ce95d553b7f8a603e9da7761e4a824205c02c25414fd85de976c90",
+        "apnic/980652E0B77E11E7A96A39521A4F4FB4/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "56d1daa7393771becfba4a87891a5fc6ddce2977d72de639a5c3132bb06e4ff0",
+        "apnic/980652E0B77E11E7A96A39521A4F4FB4/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "8323820e6e856a7b4e9bd26ca070a36e1836489ee25dbe952b3114df7092a23e",
+        "apnic/980652E0B77E11E7A96A39521A4F4FB4/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "c915eed734ff8972452d1ce6841ae6f214018310aefb0cb38be935f3d06552c6",
+        "apnic/B527EF581D6611E2BB468F7C72FD1FF2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "8f8edbca841cbeaf681ce259d7afb5f986fddc96dc7ca3f2c3a071e82e71db5e",
+        "apnic/B527EF581D6611E2BB468F7C72FD1FF2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "8feec1ab7d5d7a446e460f2cf591eb872dbb2c9ede7eedaf562a40809ca14a68",
+        "apnic/B527EF581D6611E2BB468F7C72FD1FF2/xCIPUDVWR7fICyzovHEmqsLiLTc.cer": "573a808ef6dc2b83007e0bb12beb801409f94852a223e828f8d795c31f75c2d8",
+        "apnic/apnic-rpki-root-iana-origin.cer": "2014230ad49b2777ac2bde0948ddfa4b8f207114c549e26d755de88c3593e3af"
+      },
+      "boundary": "highest available source CA is the study boundary; original root validation not asserted"
+    }
+  ]
+}

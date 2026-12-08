@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "vrps": [
+    {
+      "asn": 64076,
+      "prefix": "103.205.38.0/24",
+      "max_length": 24
+    },
+    {
+      "asn": 64076,
+      "prefix": "103.38.220.0/24",
+      "max_length": 24
+    },
+    {
+      "asn": 64076,
+      "prefix": "2001:df2:4bc0::/48",
+      "max_length": 48
+    }
+  ],
+  "aspas": [
+    {
+      "customer_asn": 64076,
+      "providers": [
+        9790
+      ]
+    }
+  ]
+}

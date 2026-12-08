@@ -1,0 +1,3 @@
+/p2-ripe01-v2-check-rsa network=none exit=0
+/p2-ripe01-v2-check-pq-a network=none exit=0
+/p2-ripe01-v2-check-pq-b network=none exit=0

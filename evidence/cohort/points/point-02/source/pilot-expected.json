@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "vrps": [
+    {
+      "asn": 38319,
+      "prefix": "103.240.52.0/24",
+      "max_length": 24
+    },
+    {
+      "asn": 38319,
+      "prefix": "103.240.53.0/24",
+      "max_length": 24
+    },
+    {
+      "asn": 38319,
+      "prefix": "103.240.54.0/24",
+      "max_length": 24
+    },
+    {
+      "asn": 38319,
+      "prefix": "103.240.55.0/24",
+      "max_length": 24
+    }
+  ],
+  "aspas": [
+    {
+      "customer_asn": 38319,
+      "providers": [
+        38022
+      ]
+    }
+  ]
+}

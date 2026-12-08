@@ -1,0 +1,231 @@
+{
+ "awslc": {
+  "neg-a-roa-signature-byte": {
+   "failures": [
+    [
+     "route.roa",
+     "cms:signature"
+    ]
+   ],
+   "objects": 5
+  },
+  "neg-b-ca-signature-byte": {
+   "failures": [
+    [
+     "ca.cer",
+     "certificate:signature"
+    ]
+   ],
+   "objects": 5
+  },
+  "neg-c-oid-ml-dsa-44": {
+   "failures": [
+    [
+     "route.roa",
+     "cms:signature"
+    ]
+   ],
+   "objects": 5
+  },
+  "neg-d-parameters-null": {
+   "failures": [
+    [
+     "route.roa",
+     "cms:signature"
+    ]
+   ],
+   "objects": 5
+  },
+  "neg-e-econtent-byte": {
+   "failures": [
+    [
+     "route.roa",
+     "cms:message-digest"
+    ]
+   ],
+   "objects": 5
+  },
+  "neg-f-manifest-hash-mismatch": {
+   "failures": [
+    [
+     "manifest.mft",
+     "manifest:file-hash"
+    ]
+   ],
+   "objects": 5
+  },
+  "neg-positive": {
+   "failures": [],
+   "objects": 5
+  },
+  "sanity-rsa": {
+   "failures": [
+    [
+     "ca.cer",
+     "certificate:signature"
+    ],
+    [
+     "ca.crl",
+     "crl:signature"
+    ],
+    [
+     "manifest.mft",
+     "cms:message-digest"
+    ],
+    [
+     "manifest.mft",
+     "cms:signature"
+    ],
+    [
+     "manifest.mft",
+     "ee-certificate:signature"
+    ],
+    [
+     "providers.asa",
+     "cms:message-digest"
+    ],
+    [
+     "providers.asa",
+     "cms:signature"
+    ],
+    [
+     "providers.asa",
+     "ee-certificate:signature"
+    ],
+    [
+     "route.roa",
+     "cms:message-digest"
+    ],
+    [
+     "route.roa",
+     "cms:signature"
+    ],
+    [
+     "route.roa",
+     "ee-certificate:signature"
+    ]
+   ],
+   "objects": 5
+  },
+  "synthetic": {
+   "failures": [],
+   "objects": 5
+  }
+ },
+ "negative": {
+  "a-roa-signature-byte": {
+   "routinator": {
+    "aspas": 1,
+    "verdict": "REJECTED",
+    "vrps": 0
+   },
+   "rpki-client": {
+    "aspas": 1,
+    "verdict": "REJECTED",
+    "vrps": 0
+   }
+  },
+  "b-ca-signature-byte": {
+   "routinator": {
+    "aspas": 0,
+    "verdict": "REJECTED",
+    "vrps": 0
+   },
+   "rpki-client": {
+    "aspas": 0,
+    "verdict": "REJECTED",
+    "vrps": 0
+   }
+  },
+  "c-oid-ml-dsa-44": {
+   "routinator": {
+    "aspas": 1,
+    "verdict": "REJECTED",
+    "vrps": 0
+   },
+   "rpki-client": {
+    "aspas": 1,
+    "verdict": "REJECTED",
+    "vrps": 0
+   }
+  },
+  "d-parameters-null": {
+   "routinator": {
+    "aspas": 1,
+    "verdict": "REJECTED",
+    "vrps": 0
+   },
+   "rpki-client": {
+    "aspas": 1,
+    "verdict": "REJECTED",
+    "vrps": 0
+   }
+  },
+  "e-econtent-byte": {
+   "routinator": {
+    "aspas": 1,
+    "verdict": "REJECTED",
+    "vrps": 0
+   },
+   "rpki-client": {
+    "aspas": 1,
+    "verdict": "REJECTED",
+    "vrps": 0
+   }
+  },
+  "f-manifest-hash-mismatch": {
+   "routinator": {
+    "aspas": 0,
+    "verdict": "REJECTED",
+    "vrps": 0
+   },
+   "rpki-client": {
+    "aspas": 0,
+    "verdict": "REJECTED",
+    "vrps": 0
+   }
+  },
+  "positive": {
+   "routinator": {
+    "aspas": 1,
+    "verdict": "PASS_EXACT",
+    "vrps": 2
+   },
+   "rpki-client": {
+    "aspas": 1,
+    "verdict": "PASS_EXACT",
+    "vrps": 2
+   }
+  }
+ },
+ "synthetic": {
+  "routinator/ml-dsa-65": {
+   "aspa_sha256": "fdcd75722219ea3778d489ee43fa1883d64bc7d9b1e4c865e4bede5fbc5c7dde",
+   "aspas": 1,
+   "status": "pass",
+   "vrp_sha256": "54a28b9d237315d455e0b643d5ab33a425d6a6067bceb88d5a1919e2b471b2f9",
+   "vrps": 2
+  },
+  "routinator/rsa": {
+   "aspa_sha256": "fdcd75722219ea3778d489ee43fa1883d64bc7d9b1e4c865e4bede5fbc5c7dde",
+   "aspas": 1,
+   "status": "pass",
+   "vrp_sha256": "54a28b9d237315d455e0b643d5ab33a425d6a6067bceb88d5a1919e2b471b2f9",
+   "vrps": 2
+  },
+  "rpki-client/ml-dsa-65": {
+   "aspa_sha256": "fdcd75722219ea3778d489ee43fa1883d64bc7d9b1e4c865e4bede5fbc5c7dde",
+   "aspas": 1,
+   "status": "pass",
+   "vrp_sha256": "54a28b9d237315d455e0b643d5ab33a425d6a6067bceb88d5a1919e2b471b2f9",
+   "vrps": 2
+  },
+  "rpki-client/rsa": {
+   "aspa_sha256": "fdcd75722219ea3778d489ee43fa1883d64bc7d9b1e4c865e4bede5fbc5c7dde",
+   "aspas": 1,
+   "status": "pass",
+   "vrp_sha256": "54a28b9d237315d455e0b643d5ab33a425d6a6067bceb88d5a1919e2b471b2f9",
+   "vrps": 2
+  }
+ }
+}

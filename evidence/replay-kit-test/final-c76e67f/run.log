@@ -1,0 +1,8 @@
+﻿start 2026-12-07T06:45:04.5070731+01:00
+HEAD c76e67f16945021ac1f8c714a804d6b663b2414d status-lines 0
+[1/4] building validator image (pinned upstream source; takes several minutes)
+[2/4] building AWS-LC verifier image
+[3/4] replaying the synthetic fixture and its negative tests on rpki-client and Routinator (offline)
+[4/4] independent AWS-LC check and comparison with expected.json (offline)
+REPLAY PASS (replay-kit/results/20261207T054510Z/report.json)
+replay exit 0 end 2026-12-07T06:45:23.3656363+01:00

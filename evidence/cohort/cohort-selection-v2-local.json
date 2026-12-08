@@ -1,0 +1,100 @@
+{
+  "input_sha256": "ba1ed621f5df21022c0f0762ab98163acee8223d409f71bf82ccd55e58e25865",
+  "excluded_pilot": "apnic-member/A9110C7C/29F7A0406EF711E69E32670AC4F9AE02",
+  "strata": [
+    {
+      "id": 1,
+      "count": 1163,
+      "min_files": 4,
+      "max_files": 4,
+      "selected": 2
+    },
+    {
+      "id": 2,
+      "count": 266,
+      "min_files": 5,
+      "max_files": 5,
+      "selected": 2
+    },
+    {
+      "id": 3,
+      "count": 406,
+      "min_files": 6,
+      "max_files": 15,
+      "selected": 2
+    },
+    {
+      "id": 4,
+      "count": 63,
+      "min_files": 16,
+      "max_files": 2716,
+      "selected": 2
+    }
+  ],
+  "first_candidates": [
+    {
+      "publication_point": "ripe/DEFAULT/b0/8dc97e-fefb-4e93-9809-a8aa670f11b5/1",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4,
+      "stratum": 1,
+      "selection_digest": "00098dba0e76b70562f559d4c399ca8c57616c5b61e73b0f655c663970d27928"
+    },
+    {
+      "publication_point": "apnic-member/A91FF8C9/70648D88977B11F1B7539E2E4911F970",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4,
+      "stratum": 1,
+      "selection_digest": "017d07866c02d37463a664f7152f6fcd63ef0e6bbc62263f404d07c770ae5b52"
+    },
+    {
+      "publication_point": "apnic-member/A91584B7/ECBAEBA0747B11EE9A900953C4F9AE02",
+      "roas": 2,
+      "aspas": 1,
+      "files": 5,
+      "stratum": 2,
+      "selection_digest": "000b56b1d803df4b8ddc659ade73d031b564cf4e26ab86b7e2d9fa4be0f81916"
+    },
+    {
+      "publication_point": "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02",
+      "roas": 2,
+      "aspas": 1,
+      "files": 5,
+      "stratum": 2,
+      "selection_digest": "0072d09b45fe293678e765f6d227bfda76e9c7ae7c80cfb1d91f00c978a19634"
+    },
+    {
+      "publication_point": "apnic-member/A919D64D/D9333FE41D6E11E2A85080B008B02CD2",
+      "roas": 5,
+      "aspas": 1,
+      "files": 8,
+      "stratum": 3,
+      "selection_digest": "064ff92cb5724cede38cbf2fdca8712e4bcaed3810144dd36f1cc09e4ae25987"
+    },
+    {
+      "publication_point": "apnic-member/A9150F66/BC1DC1F6C17511E4A2C7B74CC4F9AE02",
+      "roas": 6,
+      "aspas": 3,
+      "files": 11,
+      "stratum": 3,
+      "selection_digest": "065d21a02ab20b8e622d8bbbe9cd07abc20e56e4c591e0d0d97697023a14d94c"
+    },
+    {
+      "publication_point": "apnic-member/A918EDB2/2A43E30C70E911E2B36D4B6B2979BB20",
+      "roas": 2630,
+      "aspas": 84,
+      "files": 2716,
+      "stratum": 4,
+      "selection_digest": "026137fc2d7eb87e1be7fc2ad65c409121dc75d28b25a0cad222c6a74714b861"
+    },
+    {
+      "publication_point": "apnic-member/A916C83B/E4E10B4A1D8811E2A012CBE108B02CD2",
+      "roas": 14,
+      "aspas": 3,
+      "files": 19,
+      "stratum": 4,
+      "selection_digest": "135e6e3a81c5f83f4352416d4c8dfa9003cdb483397ab269453b908ddee8de93"
+    }
+  ]
+}

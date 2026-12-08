@@ -1,0 +1,6 @@
+libfaketime:amd64	0.9.10-2.1
+{"input_sha256": "fa64fd1e35675ac9cf0f9bc50ab1e14def8a2da10036eef0596d06d209bbabde", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"input_sha256": "606066761ce957c92eb77badd52f9917eaee4e27befab7447855346b774d64d0", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"errors": [], "validator_clock_utc": "2026-12-06 21:00:00", "scope": "synthetic fixture only"}

@@ -1,0 +1,67 @@
+{
+	"metadata": {
+		"buildmachine": "51336c45a2fa",
+		"buildtime": "2026-12-04T12:00:00Z",
+		"elapsedtime": 0,
+		"usertime": 0,
+		"systemtime": 0,
+		"ccr_mfts_hash": "Q5Xy3t1Imisn5bGeVB62U00ikru6wibUnh6FVp/fekg=",
+		"ccr_vrps_hash": "dogeTWIcqZbKLp3CBslTzcspXCdi9z3BYamJHo0imSw=",
+		"ccr_vaps_hash": "FHeOvOUyyQ40X5fFG+8YgKnWz1C5SiRPdahOBP+r1Hw=",
+		"ccr_brks_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_tas_hash": "oZhxt7qLiySUVTCani+aaHyeuqmdrSRechsWr1UrUms=",
+		"roas": 1,
+		"failedroas": 0,
+		"invalidroas": 0,
+		"spls": 0,
+		"failedspls": 0,
+		"invalidspls": 0,
+		"aspas": 1,
+		"failedaspas": 0,
+		"invalidaspas": 0,
+		"bgpsec_pubkeys": 0,
+		"certificates": 4,
+		"invalidcertificates": 0,
+		"nonfunctionalcas": 0,
+		"deferredcas": 0,
+		"taks": 0,
+		"tals": 1,
+		"invalidtals": 0,
+		"talfiles": [
+			"/cases/positive/test.tal"
+		],
+		"manifests": 4,
+		"failedmanifests": 0,
+		"crls": 4,
+		"repositories": 2,
+		"vrps": 4,
+		"uniquevrps": 4,
+		"vsps": 0,
+		"uniquevsps": 0,
+		"vaps": 1,
+		"uniquevaps": 1,
+		"cachedir_new_files": 0,
+		"cachedir_del_files": 0,
+		"cachedir_del_dirs": 0,
+		"cachedir_superfluous_files": 0,
+		"cachedir_del_superfluous_files": 0
+	},
+	"roas": [
+		{ "asn": 38319, "prefix": "103.240.52.0/24", "maxLength": 24, "ta": "test", "expires": 1796893230 },
+		{ "asn": 38319, "prefix": "103.240.53.0/24", "maxLength": 24, "ta": "test", "expires": 1796893230 },
+		{ "asn": 38319, "prefix": "103.240.54.0/24", "maxLength": 24, "ta": "test", "expires": 1796893230 },
+		{ "asn": 38319, "prefix": "103.240.55.0/24", "maxLength": 24, "ta": "test", "expires": 1796893230 }
+	],
+	"bgpsec_keys": [
+
+	],
+	"nonfunc_cas": [
+
+	],
+	"aspas": [
+		{ "customer_asid": 38319, "expires": 1796893230, "providers": [ 38022 ] }
+	],
+	"signedprefixlists": [
+
+	]
+}

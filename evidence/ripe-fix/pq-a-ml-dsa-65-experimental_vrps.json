@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "generated": 1796385600,
+    "generatedTime": "2026-12-04T12:00:00Z"
+  },
+  "roas": [
+    { "asn": "AS200808", "prefix": "217.180.54.0/24", "maxLength": 24, "ta": "test" }
+  ],
+  "aspas": [
+    { "customer": "AS200808", "providers": ["AS6939"], "ta": "test" }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+	"metadata": {
+		"buildmachine": "6eff7307a93a",
+		"buildtime": "2026-12-04T12:00:00Z",
+		"elapsedtime": 0,
+		"usertime": 0,
+		"systemtime": 0,
+		"ccr_mfts_hash": "vYESyvKKszYlhZINf7JZm2pX7adggUfx2dpgIdXFAd4=",
+		"ccr_vrps_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_vaps_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_brks_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_tas_hash": "mD8ILvfcwQr9F7CkdrQwqjax4xDAS1STevhSclT8wCM=",
+		"roas": 0,
+		"failedroas": 0,
+		"invalidroas": 0,
+		"spls": 0,
+		"failedspls": 0,
+		"invalidspls": 0,
+		"aspas": 0,
+		"failedaspas": 0,
+		"invalidaspas": 0,
+		"bgpsec_pubkeys": 0,
+		"certificates": 4,
+		"invalidcertificates": 0,
+		"nonfunctionalcas": 1,
+		"deferredcas": 0,
+		"taks": 0,
+		"tals": 1,
+		"invalidtals": 0,
+		"talfiles": [
+			"/cases/f-manifest-hash-mismatch/test.tal"
+		],
+		"manifests": 4,
+		"failedmanifests": 1,
+		"crls": 4,
+		"repositories": 2,
+		"vrps": 0,
+		"uniquevrps": 0,
+		"vsps": 0,
+		"uniquevsps": 0,
+		"vaps": 0,
+		"uniquevaps": 0,
+		"cachedir_new_files": 0,
+		"cachedir_del_files": 0,
+		"cachedir_del_dirs": 0,
+		"cachedir_superfluous_files": 0,
+		"cachedir_del_superfluous_files": 0
+	},
+	"roas": [
+
+	],
+	"bgpsec_keys": [
+
+	],
+	"nonfunc_cas": [
+		{ "location": "example.invalid:8873/repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer", "ta": "test", "caRepository": "rsync://example.invalid:8873/repository/l3/", "rpkiManifest": "rsync://example.invalid:8873/repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft", "aki": "3E8476F3EE433538AD77A428DD8103B54493CEC0", "ski": "81A3A67C1AECED55AA1936B79C6DE9FF7F733DCC", "since": 1796385600, "last_attempt": 1796385600, "total_attempts": 1 }
+	],
+	"aspas": [
+
+	],
+	"signedprefixlists": [
+
+	]
+}

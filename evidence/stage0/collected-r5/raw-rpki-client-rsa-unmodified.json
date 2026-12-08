@@ -1,0 +1,59 @@
+{
+	"metadata": {
+		"buildmachine": "1f759cb4c282",
+		"buildtime": "2026-12-06T20:37:51Z",
+		"elapsedtime": 0,
+		"usertime": 0,
+		"systemtime": 0,
+		"ccr_mfts_hash": "xTU552X2VGkKn+bL1AMOyP7S1sway3DxbTNx19WTPaM=",
+		"ccr_vrps_hash": "Qoiuu6ybN1w+qaxHlKifBhZRSq9Q4UiG0gWlwbGiDYY=",
+		"ccr_vaps_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_brks_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_tas_hash": "mj/C4Q/7g3F/eR0+gZTs6IUOQFFsmmUC7QOShimOKSI=",
+		"roas": 1,
+		"failedroas": 0,
+		"invalidroas": 0,
+		"aspas": 0,
+		"failedaspas": 0,
+		"invalidaspas": 0,
+		"bgpsec_pubkeys": 0,
+		"certificates": 1,
+		"invalidcertificates": 0,
+		"nonfunctionalcas": 0,
+		"deferredcas": 0,
+		"taks": 0,
+		"tals": 1,
+		"invalidtals": 0,
+		"talfiles": [
+			"/lab/local/e2e/rp-matrix-rsa/testdata/validator/rsa/test.tal"
+		],
+		"manifests": 1,
+		"failedmanifests": 0,
+		"crls": 1,
+		"repositories": 2,
+		"vrps": 2,
+		"uniquevrps": 2,
+		"vsps": 0,
+		"uniquevsps": 0,
+		"vaps": 0,
+		"uniquevaps": 0,
+		"cachedir_new_files": 0,
+		"cachedir_del_files": 0,
+		"cachedir_del_dirs": 0,
+		"cachedir_superfluous_files": 0,
+		"cachedir_del_superfluous_files": 0
+	},
+	"roas": [
+		{ "asn": 64496, "prefix": "192.0.2.0/24", "maxLength": 24, "ta": "test", "expires": 1796675871 },
+		{ "asn": 64496, "prefix": "2001:db8::/32", "maxLength": 48, "ta": "test", "expires": 1796675871 }
+	],
+	"bgpsec_keys": [
+
+	],
+	"nonfunc_cas": [
+
+	],
+	"aspas": [
+
+	]
+}

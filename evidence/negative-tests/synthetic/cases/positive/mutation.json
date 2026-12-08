@@ -1,0 +1,23 @@
+{
+  "case": "positive",
+  "algorithm": "ML-DSA-65",
+  "manifests": [
+    {
+      "manifest": "manifest.mft",
+      "ok": 3,
+      "bad": [],
+      "missing": []
+    }
+  ],
+  "target_roa": "route.roa",
+  "ca_holding_roa": "ca.cer",
+  "input_tree": "/in",
+  "files": {
+    "repository/ca.cer": "14cc813b60df954ca0ef0d7151a17389146756d4c5581b1c12670a5aeae9e051",
+    "repository/ca.crl": "f988bab3494bb585ebfd6a30d6a5753893fda37f921dfeba84cde9b43892a24c",
+    "repository/manifest.mft": "b6408f3da33581ac11f4bdf0849c96f29f819d3a05c53e43d2d44037b7d813d9",
+    "repository/providers.asa": "978147bd2c439354179935e4f5a84bba1469d0dc702ba105325512ca58cba484",
+    "repository/route.roa": "5b06a711c86e355ea3ba90d28c0134bf24dea626b6476f3f40e8a6bae5d01518",
+    "test.tal": "a78dd80c356b745c2267e26581c70a3cc60ec063f8d2a68238435779ff848910"
+  }
+}

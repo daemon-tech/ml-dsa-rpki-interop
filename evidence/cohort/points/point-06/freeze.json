@@ -1,0 +1,12 @@
+﻿{
+  "files": 21,
+  "root": {
+    "source_self_issued": true,
+    "has_aia": false
+  },
+  "vrps": 395,
+  "aspas": 3,
+  "time_intersection_start": "2026-12-03T22:36:13+00:00",
+  "time_intersection_end": "2026-12-09T15:36:30+00:00",
+  "nonempty_time_intersection": true
+}

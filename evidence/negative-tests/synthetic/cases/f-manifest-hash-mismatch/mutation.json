@@ -1,0 +1,34 @@
+{
+  "case": "f-manifest-hash-mismatch",
+  "algorithm": "ML-DSA-65",
+  "mutation": {
+    "target": "manifest.mft",
+    "field": "fileList entry route.roa",
+    "byte_index": 0,
+    "xor": "0x01",
+    "listed_hash": "1710333d3b4f60d410ec64b68c06d4266516b762b0c603663d13bcdcfc5d3ae9",
+    "actual_hash": "1610333d3b4f60d410ec64b68c06d4266516b762b0c603663d13bcdcfc5d3ae9",
+    "manifest_resigned_correctly": true
+  },
+  "manifests": [
+    {
+      "manifest": "manifest.mft",
+      "ok": 2,
+      "bad": [
+        "route.roa"
+      ],
+      "missing": []
+    }
+  ],
+  "target_roa": "route.roa",
+  "ca_holding_roa": "ca.cer",
+  "input_tree": "/in",
+  "files": {
+    "repository/ca.cer": "89cab9acbaf557f614bb9eb5270da122134b2ea2e0e1089128a79d0b6dc78ad3",
+    "repository/ca.crl": "644f08d60af7834beac74b8d291807c670e34810c425fbd8e8926b40b26dd027",
+    "repository/manifest.mft": "608a5b63bdec4980c5d55ab1ec38cf6486e737be7f47482c006fab9fcae645ec",
+    "repository/providers.asa": "b229406f9e9e5c6b045f81a5200f65d3422c077cbe6381496b9932b4ee9629ac",
+    "repository/route.roa": "1610333d3b4f60d410ec64b68c06d4266516b762b0c603663d13bcdcfc5d3ae9",
+    "test.tal": "c6d8431125da15e9796878986cd8c6d22a11ea92ed8f46599c05b221726d03ff"
+  }
+}

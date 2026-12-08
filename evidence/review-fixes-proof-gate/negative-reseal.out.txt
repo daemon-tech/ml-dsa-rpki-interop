@@ -1,0 +1,96 @@
+liboqs-python faulthandler is disabled
+[
+ {
+  "case": "positive",
+  "mutation": null,
+  "target": null,
+  "manifests": [
+   {
+    "manifest": "manifest.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "a-roa-signature-byte",
+  "mutation": "SignerInfo.signature",
+  "target": "route.roa",
+  "manifests": [
+   {
+    "manifest": "manifest.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "b-ca-signature-byte",
+  "mutation": "Certificate.signatureValue",
+  "target": "ca.cer",
+  "manifests": [
+   {
+    "manifest": "manifest.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "c-oid-ml-dsa-44",
+  "mutation": "SignerInfo.signatureAlgorithm",
+  "target": "route.roa",
+  "manifests": [
+   {
+    "manifest": "manifest.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "d-parameters-null",
+  "mutation": "SignerInfo.signatureAlgorithm.parameters",
+  "target": "route.roa",
+  "manifests": [
+   {
+    "manifest": "manifest.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "e-econtent-byte",
+  "mutation": "eContent (ROA payload)",
+  "target": "route.roa",
+  "manifests": [
+   {
+    "manifest": "manifest.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "f-manifest-hash-mismatch",
+  "mutation": "fileList entry route.roa",
+  "target": "manifest.mft",
+  "manifests": [
+   {
+    "manifest": "manifest.mft",
+    "ok": 2,
+    "bad": [
+     "route.roa"
+    ],
+    "missing": []
+   }
+  ]
+ }
+]

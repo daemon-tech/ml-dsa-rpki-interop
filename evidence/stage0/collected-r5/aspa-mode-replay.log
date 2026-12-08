@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/check-routinator-aspa-mode.py", line 16, in <module>
+    exec(compile(source, str(original), "exec"), namespace)
+  File "/lab/tools/routinator_experimental_matrix.py", line 16, in <module>
+    from pqc_rpki_lab.workspace import reset_generated_directory
+ModuleNotFoundError: No module named 'pqc_rpki_lab'

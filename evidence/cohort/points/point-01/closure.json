@@ -1,0 +1,42 @@
+{
+  "outcomes": [
+    {
+      "status": "first structurally eligible",
+      "publication_point": "ripe/DEFAULT/b0/8dc97e-fefb-4e93-9809-a8aa670f11b5/1",
+      "chain": [
+        {
+          "certificate": "ripe/DEFAULT/U4LANwL31t1s72Zs4gUxU8mv6Us.cer",
+          "manifest": "ripe/DEFAULT/b0/8dc97e-fefb-4e93-9809-a8aa670f11b5/1/U4LANwL31t1s72Zs4gUxU8mv6Us.mft",
+          "crl": "ripe/DEFAULT/b0/8dc97e-fefb-4e93-9809-a8aa670f11b5/1/U4LANwL31t1s72Zs4gUxU8mv6Us.crl",
+          "source_manifest_entries": 3
+        },
+        {
+          "certificate": "ripe/aca/KpSo3VVK5wEHIJnHC2QHVV3d5mk.cer",
+          "manifest": "ripe/DEFAULT/KpSo3VVK5wEHIJnHC2QHVV3d5mk.mft",
+          "crl": "ripe/DEFAULT/KpSo3VVK5wEHIJnHC2QHVV3d5mk.crl",
+          "source_manifest_entries": 23485
+        },
+        {
+          "certificate": "ripe/ec334d0f3a18be0021b7b8e842287641acb1731a.cer",
+          "manifest": "ripe/aca/7DNNDzoYvgAht7joQih2Qayxcxo.mft",
+          "crl": "ripe/aca/7DNNDzoYvgAht7joQih2Qayxcxo.crl",
+          "source_manifest_entries": 2
+        }
+      ],
+      "source_sha256": {
+        "ripe/DEFAULT/KpSo3VVK5wEHIJnHC2QHVV3d5mk.crl": "423cd837c948e65ac512ffdab8fb565b729901a5e80661b92ba5e782e094554a",
+        "ripe/DEFAULT/KpSo3VVK5wEHIJnHC2QHVV3d5mk.mft": "875bfdc3ae838d672a8ea44fa7e696378aae48610da5325e7229d4aa85197cd3",
+        "ripe/DEFAULT/U4LANwL31t1s72Zs4gUxU8mv6Us.cer": "5da103b4bbb2a541be37a39aa6564263cf6040ca18a37f0f1d8358186eebfd76",
+        "ripe/DEFAULT/b0/8dc97e-fefb-4e93-9809-a8aa670f11b5/1/U4LANwL31t1s72Zs4gUxU8mv6Us.crl": "226e41707aac61c23902d5d08a587c7fafeddd05fbf5c43a8cf39722a0033b98",
+        "ripe/DEFAULT/b0/8dc97e-fefb-4e93-9809-a8aa670f11b5/1/U4LANwL31t1s72Zs4gUxU8mv6Us.mft": "605d81be2d4c182b9904e5fcf8067475ff98e539772471bea854fe678f10abe0",
+        "ripe/DEFAULT/b0/8dc97e-fefb-4e93-9809-a8aa670f11b5/1/m_nKiCuVzTi2TKccGiONJSKEB70.roa": "4b7affac0df0031b0be14acc9e4fa5f4a6b75a0c4e07f51dcccc9aaadda0aa26",
+        "ripe/DEFAULT/b0/8dc97e-fefb-4e93-9809-a8aa670f11b5/1/xNohHyHNAtZbFs1TNTPBi4HGfmM.asa": "44ace624e854d358b1d30edb5bf33751ee3c2f486eeb1261f7575935e16b8c0c",
+        "ripe/aca/7DNNDzoYvgAht7joQih2Qayxcxo.crl": "6197d1cc119be558cf9587f4f705417c858a9839f0e05095cd290244b1c5f0b1",
+        "ripe/aca/7DNNDzoYvgAht7joQih2Qayxcxo.mft": "89b4e4dcea8f9ab436ba246e5066cdd52a1a94dc04caa100b1817313e444ccc7",
+        "ripe/aca/KpSo3VVK5wEHIJnHC2QHVV3d5mk.cer": "927449785d0533fc94fa1640b68a45a3d9966ec16d5678d002bd69f20ab67d30",
+        "ripe/ec334d0f3a18be0021b7b8e842287641acb1731a.cer": "2838c572373ea880cc7b630c7c26985c0500030ac14f9871abac87ee2cc9baa1"
+      },
+      "boundary": "highest available source CA is the study boundary; original root validation not asserted"
+    }
+  ]
+}

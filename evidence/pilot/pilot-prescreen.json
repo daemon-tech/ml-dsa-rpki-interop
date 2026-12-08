@@ -1,0 +1,130 @@
+{
+  "input_sha256": "ba1ed621f5df21022c0f0762ab98163acee8223d409f71bf82ccd55e58e25865",
+  "file_count": 176111,
+  "publication_point_count": 33806,
+  "rule": "one manifest, one CRL, at least one ROA and ASPA; smallest file count then pathname",
+  "candidate_count": 1899,
+  "first_candidates": [
+    {
+      "publication_point": "apnic-member/A9110C7C/29F7A0406EF711E69E32670AC4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9111537/D5B3B540760311F1B9B648AC79A30FBC",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9111FFD/42EB0534DD3811EF9C346745C4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9112F94/E110B1306ACE11F1AE31ADFE6A47A888",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9113B62/2E8A754AC6E811EFBB520B0DC4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A911408F/AA604D4A08A011EA9C4AED5DC4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A91159B7/A4EC53F6E2B011E99ABB8151C4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9115B13/350421ECE89111F18B015E6E1C66CEF9",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A91166FC/AB1F4ECA729A11EAABBF9141C4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A911681C/BC78E36A8E7F11EA9471D168C4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9116B43/59421A4E8D7C11EB8D8BD60BC4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A91174DD/E2E99FBCF5D011F0A06517D2476F56BC",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9117D28/9D5B346CC34B11F1ADE5F9587111F970",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9117E49/CBEEAE48D5D511E797CBC37DC4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A911894F/963CF0CEEC5E11E48E7D0119C4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9118EB2/7AC767DE066911EDB0AE8E37C4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9119A0E/02DE18F4B08711F1BBD034F55511F970",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A9119D80/67182B78A03A11F18901E4F93711F970",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A911A84B/4586942A895811F19F868C476511F970",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    },
+    {
+      "publication_point": "apnic-member/A911B11E/06AF1FB2131811ECA1734356C4F9AE02",
+      "roas": 1,
+      "aspas": 1,
+      "files": 4
+    }
+  ],
+  "limitations": "path-level census only; verify certificate ancestry, manifest closure and RSA before selecting"
+}

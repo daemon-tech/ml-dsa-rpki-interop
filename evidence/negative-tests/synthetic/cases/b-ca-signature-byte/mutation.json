@@ -1,0 +1,32 @@
+{
+  "case": "b-ca-signature-byte",
+  "algorithm": "ML-DSA-65",
+  "mutation": {
+    "target": "ca.cer",
+    "field": "Certificate.signatureValue",
+    "byte_index": 1654,
+    "xor": "0x01",
+    "sha256_before": "77cf63889ced386efda8877472399f565d04beada0267183e2985602d6facf26",
+    "sha256_after": "3b10fdac4d8c725579873f32e19178afa204b32ae803db4c4a355b1f8a5a40f5",
+    "signature_still_valid": false
+  },
+  "manifests": [
+    {
+      "manifest": "manifest.mft",
+      "ok": 3,
+      "bad": [],
+      "missing": []
+    }
+  ],
+  "target_roa": "route.roa",
+  "ca_holding_roa": "ca.cer",
+  "input_tree": "/in",
+  "files": {
+    "repository/ca.cer": "3b10fdac4d8c725579873f32e19178afa204b32ae803db4c4a355b1f8a5a40f5",
+    "repository/ca.crl": "f690c9c167baadd1da53c0fb481769cc63db965541aa7eeb8503ffddd102025c",
+    "repository/manifest.mft": "bb295c2db2f7fbeec829da08539f57e1cd2e12764703a7da0ebc6d09b52051d3",
+    "repository/providers.asa": "f568b0b448297975a3c5f4d0d2f6c6ce7670c11883e8edce5589b1ef9f7d0128",
+    "repository/route.roa": "7fe5f228a2f70b6f17f935fbf2a68c3c80882cacd38c302db36cc698052f7c9a",
+    "test.tal": "5d15fde20561335f2638dea83acddc1a4ab45d0a509282d69b298d7ae5b36acd"
+  }
+}

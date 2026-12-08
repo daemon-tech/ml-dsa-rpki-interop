@@ -1,0 +1,6 @@
+[WARN] Using config file /out/j-aspa-duplicate-provider/routinator/ml-dsa-65-experimental/routinator.conf.
+[INFO] Using the following TALs:
+[INFO]   * test
+[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: "/out/j-aspa-duplicate-provider/routinator/ml-dsa-65-experimental/rsync-wrapper.py" "--no-motd" "-z" "--contimeout=10" "--max-size=20000000" "-rtO" "--delete" "rsync://example.invalid:8873/repository/" "/out/j-aspa-duplicate-provider/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/", kill_on_drop: false }
+[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.
+[INFO] rsync://example.invalid:8873/repository/: ASPA rsync://example.invalid:8873/repository/providers.asa: failed to decode.

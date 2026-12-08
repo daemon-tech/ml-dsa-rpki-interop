@@ -1,0 +1,78 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 DONE 0.0s
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 583B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/debian:bookworm-slim
+#2 ...
+
+#3 [auth] library/debian:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [auth] library/rust:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#5 [internal] load metadata for docker.io/library/rust:1-bookworm
+#5 ...
+
+#2 [internal] load metadata for docker.io/library/debian:bookworm-slim
+#2 DONE 1.0s
+
+#5 [internal] load metadata for docker.io/library/rust:1-bookworm
+#5 DONE 1.0s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 DONE 0.0s
+
+#8 [stage-1 1/4] FROM docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#8 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e 0.1s done
+#8 DONE 0.1s
+
+#9 [build 1/5] FROM docker.io/library/rust:1-bookworm@sha256:e8e9a26557403bec5a37ba8b0c3f57ec0992f984ade7dee820071ab418a86b85
+#9 resolve docker.io/library/rust:1-bookworm@sha256:e8e9a26557403bec5a37ba8b0c3f57ec0992f984ade7dee820071ab418a86b85
+#9 resolve docker.io/library/rust:1-bookworm@sha256:e8e9a26557403bec5a37ba8b0c3f57ec0992f984ade7dee820071ab418a86b85 0.1s done
+#9 DONE 0.1s
+
+#7 [internal] load build context
+#7 transferring context: 8.35kB 0.0s done
+#7 DONE 0.1s
+
+#10 [build 4/5] COPY src ./src
+#10 CACHED
+
+#11 [stage-1 3/4] COPY --from=build /src/target/release/mldsa-awslc-verify /usr/local/bin/mldsa-awslc-verify
+#11 CACHED
+
+#12 [stage-1 2/4] RUN apt-get update && apt-get install -y --no-install-recommends python3 python3-asn1crypto && rm -rf /var/lib/apt/lists/*
+#12 CACHED
+
+#13 [build 5/5] RUN cargo build --release --locked
+#13 CACHED
+
+#14 [build 2/5] WORKDIR /src
+#14 CACHED
+
+#15 [build 3/5] COPY Cargo.toml Cargo.lock ./
+#15 CACHED
+
+#16 [stage-1 4/4] COPY --from=build /src/Cargo.lock /opt/stage4/Cargo.lock
+#16 CACHED
+
+#17 exporting to image
+#17 exporting layers done
+#17 exporting manifest sha256:4f85f28e6bf346a54081c245157a06210692332cc769a5b1ac12bb2a2982279b 0.0s done
+#17 exporting config sha256:9112328a7a4b89fdc7b1557ec29e69a0692b0951d594b060bce5f04a06a8a4c3 done
+#17 exporting attestation manifest sha256:36eb34cd400155e8ac18240c37596229ba0bb19d8c28855f53d5007cd7791d7c 0.1s done
+#17 exporting manifest list sha256:8210492e1d5f78a78fa113fc35b9e2cd5d90717d267357b3c41ebb7e61ac199a
+#17 exporting manifest list sha256:8210492e1d5f78a78fa113fc35b9e2cd5d90717d267357b3c41ebb7e61ac199a 0.0s done
+#17 naming to docker.io/library/mldsa-rpki-kit-verifier:1 0.0s done
+#17 unpacking to docker.io/library/mldsa-rpki-kit-verifier:1 0.0s done
+#17 DONE 0.2s

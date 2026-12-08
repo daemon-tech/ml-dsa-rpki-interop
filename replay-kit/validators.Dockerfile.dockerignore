@@ -1,0 +1,8 @@
+*
+!tools/validate/
+!tools/negative-tests/run-validators.py
+!fixtures/synthetic/
+!evidence/negative-tests/synthetic/cases/
+!replay-kit/run-in-validators.sh
+!replay-kit/summarize-validators.py
+**/__pycache__

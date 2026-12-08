@@ -1,0 +1,53 @@
+{
+  "all_expected_vrp_records_match": false,
+  "aspa": "Not evaluated by upstream VRP matrices",
+  "rpki_client_matrix_sha256": "75EF551E077B5D62CF2EC0B19B923AE552C374B4AD482018F59EF1275C39827B",
+  "routinator_matrix_sha256": "AE832E16A2A3DF44E2A33E07542A574CBAAF947916340221A96A549AB5C5CC03",
+  "cells": [
+    {
+      "cell": "rpki-client RSA experimental",
+      "pass": true,
+      "exit_code": 0,
+      "records": [
+        "AS64496|192.0.2.0/24|24",
+        "AS64496|2001:db8::/32|48"
+      ]
+    },
+    {
+      "cell": "rpki-client ML-DSA-65 experimental",
+      "pass": true,
+      "exit_code": 0,
+      "records": [
+        "AS64496|192.0.2.0/24|24",
+        "AS64496|2001:db8::/32|48"
+      ]
+    },
+    {
+      "cell": "Routinator RSA experimental",
+      "pass": true,
+      "exit_code": 0,
+      "records": [
+        "AS64496|192.0.2.0/24|24",
+        "AS64496|2001:db8::/32|48"
+      ]
+    },
+    {
+      "cell": "Routinator ML-DSA-65 experimental",
+      "pass": false,
+      "exit_code": 0,
+      "records": [
+        "AS64496|2001:db8::/32|48",
+        "AS64497|192.0.2.0/24|24"
+      ]
+    },
+    {
+      "cell": "rpki-client RSA unmodified",
+      "pass": true,
+      "exit_code": 0,
+      "records": [
+        "AS64496|192.0.2.0/24|24",
+        "AS64496|2001:db8::/32|48"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+ml-dsa-65/repository/ca.cer: OK
+ml-dsa-65/repository/ca.crl: OK
+ml-dsa-65/repository/manifest.mft: OK
+ml-dsa-65/repository/providers.asa: OK
+ml-dsa-65/repository/route.roa: OK
+ml-dsa-65/test.tal: OK
+rsa/repository/ca.cer: OK
+rsa/repository/ca.crl: OK
+rsa/repository/manifest.mft: OK
+rsa/repository/providers.asa: OK
+rsa/repository/route.roa: OK
+rsa/test.tal: OK
+{"input_sha256": "2d74dc6fc0f9ea5a8ccc169a4526135d011c51b04dc79862ec7be035df56daf6", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"input_sha256": "822015ef0db3eafc79b250b704d44024d1887785fd90e6c9b0fa72836f090c98", "vrps": 2, "aspas": 1}
+{"input_sha256": "6dbc6b5f684cc9e83f442ff3c8c77142040d2bd56227afaf50207a4c64181b9c", "vrps": 2, "aspas": 1}
+{"errors": [], "validator_clock_utc": "2026-12-06 21:00:00", "scope": "synthetic fixture only"}

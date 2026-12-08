@@ -1,0 +1,10 @@
+FROM mldsa-rpki-stage0:20261206-r5
+COPY --chown=researcher:researcher --chmod=755 bin/ /lab/runtime/
+COPY --chown=researcher:researcher --chmod=755 lib/ /lab/local/build/openssl-3.6.2-install/lib64/
+COPY --chown=researcher:researcher --chmod=755 provider/ /lab/local/build/composite-provider/
+COPY --chown=researcher:researcher fixtures/ /lab/runtime-fixtures/
+COPY --chown=researcher:researcher check-routinator-aspa-mode.py /lab/runtime/check-routinator-aspa-mode.py
+ENV LD_LIBRARY_PATH=/lab/local/build/openssl-3.6.2-install/lib64
+ENV OPENSSL_CONF=/lab/experiments/openssl-composite.cnf
+ENV PQC_COMPOSITE_PROVIDER_MODULE=/lab/local/build/composite-provider/composite.so
+

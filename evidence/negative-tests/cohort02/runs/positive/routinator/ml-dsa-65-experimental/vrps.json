@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "generated": 1796385600,
+    "generatedTime": "2026-12-04T12:00:00Z"
+  },
+  "roas": [
+    { "asn": "AS38319", "prefix": "103.240.52.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS38319", "prefix": "103.240.53.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS38319", "prefix": "103.240.54.0/24", "maxLength": 24, "ta": "test" },
+    { "asn": "AS38319", "prefix": "103.240.55.0/24", "maxLength": 24, "ta": "test" }
+  ],
+  "aspas": [
+    { "customer": "AS38319", "providers": ["AS38022"], "ta": "test" }
+  ]
+}

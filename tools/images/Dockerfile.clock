@@ -1,0 +1,5 @@
+FROM mldsa-rpki-offline:20261206-r5
+USER root
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends libfaketime && dpkg-query -W libfaketime > /lab/runtime/libfaketime.version && rm -rf /var/lib/apt/lists/*
+USER researcher
+

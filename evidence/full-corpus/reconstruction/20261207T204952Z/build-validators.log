@@ -1,0 +1,70 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from validators.Dockerfile
+#1 transferring dockerfile: 2.73kB 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+#2 ...
+
+#3 [auth] library/ubuntu:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+#2 DONE 0.9s
+
+#4 [ 1/13] FROM docker.io/library/ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+#4 resolve docker.io/library/ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 0.1s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context:
+#5 transferring context: 380.16kB 0.2s done
+#5 DONE 0.3s
+
+#6 [ 5/13] RUN git -C /lab-seed init -q && git -C /lab-seed fetch --depth 1 https://github.com/marokiki/pqc-rpki-lab.git "fb2c2f970226cb0ab1107c2e2a117f078dd9e29a" && git -C /lab-seed archive FETCH_HEAD | tar -xf - && find . -type f \( -name '*.sh' -o -name '*.patch' -o -name '*.py' \) -exec sed -i 's/\r$//' {} +
+#6 CACHED
+
+#7 [ 2/13] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends autoconf automake bison build-essential ca-certificates cmake curl git libexpat1-dev libfaketime libtls-dev libtool pkg-config python3 rsync zlib1g-dev && rm -rf /var/lib/apt/lists/*
+#7 CACHED
+
+#8 [ 6/13] RUN PQC_RPKI_BUILD_JOBS="8" CARGO_BUILD_JOBS="8" make composite-bootstrap routinator-experimental-bootstrap
+#8 CACHED
+
+#9 [10/13] COPY --chown=researcher:researcher evidence/negative-tests/synthetic/cases/ /cases/
+#9 CACHED
+
+#10 [ 4/13] WORKDIR /lab
+#10 CACHED
+
+#11 [ 7/13] RUN mkdir -p /lab/runtime && cp /lab/local/build/rpki-client-composite/src/rpki-client /lab/runtime/ && cp /lab/local/upstream/routinator/target/debug/routinator /lab/runtime/ && dpkg-query -W >/lab/runtime/debian-packages.txt
+#11 CACHED
+
+#12 [ 8/13] COPY --chown=researcher:researcher tools/validate/ /tools/
+#12 CACHED
+
+#13 [ 9/13] COPY --chown=researcher:researcher fixtures/synthetic/ /fixtures/
+#13 CACHED
+
+#14 [11/13] COPY --chown=researcher:researcher fixtures/synthetic/expected.json /expected.json
+#14 CACHED
+
+#15 [ 3/13] RUN useradd --create-home --uid 10001 researcher && mkdir -p /lab /lab-seed /out && chown researcher:researcher /lab /lab-seed /out
+#15 CACHED
+
+#16 [12/13] COPY --chown=researcher:researcher fixtures/synthetic/expected.json /tools/stage1-expected.json
+#16 CACHED
+
+#17 [13/13] COPY --chown=researcher:researcher tools/negative-tests/run-validators.py replay-kit/run-in-validators.sh replay-kit/summarize-validators.py /kit/
+#17 CACHED
+
+#18 exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:61bed262ec23c8944aec68833bd59611f954f1f59c640ebe0ec942329daba6df done
+#18 exporting config sha256:759d686e61663eb11075bd40ce8f76b7c6c7e3520359165cbcf30c710d2eb416 done
+#18 exporting attestation manifest sha256:f11112261afb3f5a2a7b4cd8389219ef051fc3c285675598aaf5685a171e55a8 0.0s done
+#18 exporting manifest list sha256:9f0ab037b8d75e270d6354c5117bee23215ef41ac52a0dd3e3277693b8ebeabd
+#18 exporting manifest list sha256:9f0ab037b8d75e270d6354c5117bee23215ef41ac52a0dd3e3277693b8ebeabd 0.0s done
+#18 naming to docker.io/library/mldsa-rpki-kit-validators:1 done
+#18 unpacking to docker.io/library/mldsa-rpki-kit-validators:1 0.0s done
+#18 DONE 0.2s

@@ -1,0 +1,97 @@
+{
+ "certificates": 33013,
+ "ca_certificates": 33010,
+ "non_ca_certificates": [
+  "ripe/DEFAULT/1c/493283-e6cd-41bb-b5bc-78f60522d035/1/ZElsSn06I8ONKqy0awbLYXVHsR8-YqenvL4mDiSsMGfyJn6OnjLOd5o-bgpsec-00003cca-00000001.cer",
+  "ripe/DEFAULT/1c/493283-e6cd-41bb-b5bc-78f60522d035/1/ZElsSn06I8ONKqy0awbLYXVHsR8-ixX35SBIanaumnihdls-egANKhs-bgpsec-00003cca-00000002.cer",
+  "ripe/DEFAULT/18/0ea2fc-ad5c-4f2d-813f-0cee2c4ca062/1/U7MsWuoesSCyjxNNrLIARIHOD7E-hqQU9YRU78t0_oxvZ8ha0_6qAKY-bgpsec-00033d08-00033d08.cer"
+ ],
+ "distinct_ca_ski": 33011,
+ "ca_ski_shared_by_multiple_certs": 0,
+ "trust_anchors_in_archive": [
+  [
+   "apnic/apnic-rpki-root-iana-origin.cer",
+   true
+  ]
+ ],
+ "ripe_ta_template": {
+  "self_issued": true,
+  "aki_equals_ski": true,
+  "sia": {
+   "1.3.6.1.5.5.7.48.10": [
+    "rsync://rpki.ripe.net/repository/ripe-ncc-ta.mft"
+   ],
+   "1.3.6.1.5.5.7.48.5": [
+    "rsync://rpki.ripe.net/repository/"
+   ],
+   "1.3.6.1.5.5.7.48.13": [
+    "https://rrdp.ripe.net/notification.xml"
+   ]
+  }
+ },
+ "certificates_with_unresolved_issuer": 0,
+ "signed_objects_unresolved_issuer": 1502,
+ "signed_unresolved_by_type": {
+  ".mft": 1502
+ },
+ "crls_unresolved_issuer": 1502,
+ "objects_outside_issuer_publication_point": 0,
+ "examples_outside_pp": [],
+ "examples_unresolved": [
+  "apnic-member/A913BDEF/711FC11C8A2C11E88C3DF81EC4F9AE02/day-HU5KrLa_cxt1l9Q4OeJNo-c.mft",
+  "apnic-member/A912EC9C/8CEB3596846C11ECB2A7D75AC4F9AE02/AmrYass2La5sYiEkLnaNpkNROp0.mft",
+  "apnic-member/A91A5534/72CC32AA341111E8B5C38B26C4F9AE02/_NvbSidg96FE-QRSvgzKirzBdUk.mft"
+ ],
+ "ca_repositories_on_external_hosts": {
+  "rsync.paas.rpki.ripe.net": 220,
+  "rsync.rpki.tianhai.link": 4,
+  "rpki.axivora.net": 1,
+  "rpki.shrdserv.com": 6,
+  "krill.accuristechnologies.ca": 1,
+  "rpki-rps.arin.net": 19,
+  "rpki.sunoaki.net": 1,
+  "rsync.proxy-arp.network": 3,
+  "rsync.krill.clnexus.dev": 1,
+  "krill.dispaisy.systems": 1,
+  "rpki.roa.net": 9,
+  "rpki.vexshield.eu": 1,
+  "ca.rg.net": 1,
+  "krill.peravix.group": 1,
+  "rpki.komorebi.network": 1,
+  "rsync.rpki.as205941.org": 2,
+  "krill.byhill.de": 1,
+  "krill.starlamp.su": 1,
+  "repo.rpki.space": 2,
+  "rpki.sub.apnic.net": 21,
+  "rpki-rsync.us-east-2.amazonaws.com": 9,
+  "rpki.nellicus.net": 2,
+  "rpki.xindi.eu": 1,
+  "rpki.owl.net": 2,
+  "rsync.rp.ki": 3,
+  "rpki-repo.as207960.net": 8,
+  "rpki.leitecastro.com": 1,
+  "rpki.blw.moe": 1,
+  "akane.maru.co.jp": 7,
+  "rpki.net.baiyuexiao.cn": 1,
+  "rrdp.as214749.net": 2,
+  "rsync.krill.nlnetlabs.nl": 1,
+  "rpki.multacom.com": 1,
+  "rpki.pudu.be": 2,
+  "rpki.admin.freerangecloud.com": 2,
+  "rpki-01.pdxnet.uk": 1,
+  "rpki-rsync.warpnet.xyz": 1,
+  "chloe.sobornost.net": 1,
+  "krill.rg.net": 1,
+  "rpki.athene-center.net": 1,
+  "rpki-rps.cnnic.cn": 23,
+  "rpki-repository.nic.ad.jp": 4,
+  "rpkica.twnic.tw": 4,
+  "rpki-rsync.idnic.net": 5,
+  "rsync.cernet.net": 4,
+  "rsync-rpki.inara.pk": 1,
+  "rpki.cernet.edu.cn": 1,
+  "repo2.nkn.in": 1,
+  "sakuya.nat.moe": 1,
+  "rpki.rand.apnic.net": 1
+ }
+}

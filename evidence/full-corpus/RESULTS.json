@@ -1,0 +1,533 @@
+{
+ "clock_utc": "2026-12-04 03:00:00",
+ "baseline": {
+  "source": "Paper 1 rpki-client 9.9 on the unmodified snapshot",
+  "native_sha256": "d2f55a27e97c9535ea659fbe4c878cfc90c99efa776bf522c4380e8f175cc98e",
+  "vrps": 505889,
+  "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+  "aspas": 3092,
+  "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0"
+ },
+ "trees": {
+  "rsa": {
+   "signer": {
+    "mode": "rsa",
+    "algorithm": "RSA-2048",
+    "signature_oid": "1.2.840.113549.1.1.11",
+    "cms_digest": "SHA-256",
+    "manifest_file_hash": "SHA-256",
+    "source_files": 176111,
+    "extra_trust_anchor_template": "ta/ripe-ncc-ta.cer",
+    "objects_written": 176112,
+    "ca_key_ids": 33011,
+    "placeholder_key_ids": 1502,
+    "objects_with_issuer_not_in_snapshot": 3004,
+    "unreachable_by_type": {
+     ".mft": 1502,
+     ".crl": 1502
+    },
+    "tals": {
+     "ripe": "rsync://rpki.ripe.net/ta/ripe-ncc-ta.cer",
+     "apnic": "rsync://rpki.apnic.net/repository/apnic-rpki-root-iana-origin.cer"
+    },
+    "uris": "unchanged",
+    "keys_written_to_disk": false,
+    "seconds": 2546.9
+   },
+   "tree_tar_sha256": "3e9044b2110ddbd1751cb863d43a4cfbaa184513030a8ae12470443beeace994",
+   "tree_tar_bytes": 414924800,
+   "runs": {
+    "routinator-a": {
+     "metrics": {
+      "exit": 0,
+      "wall_seconds": 267.9,
+      "peak_tree_rss_mib": 250.5,
+      "max_single_process_rss_mib": 298.8,
+      "user_cpu_seconds": 277.3,
+      "system_cpu_seconds": 11.6,
+      "log": "routinator.log.gz",
+      "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+      "offline_rsync_refusals": 50,
+      "validator": "routinator",
+      "clock_utc": "2026-12-04 03:00:00",
+      "tree_files": 176114,
+      "extract_seconds": 32.5,
+      "adapter_exit": 0,
+      "adapter_stderr": "",
+      "network": "none (container) + offline rsync wrapper",
+      "vrps": 505889,
+      "aspas": 3092
+     },
+     "vs_baseline": {
+      "status": "pass",
+      "vrps": 505889,
+      "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+      "vrps_only_left": 0,
+      "vrps_only_right": 0,
+      "aspas": 3092,
+      "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+      "aspas_only_left": 0,
+      "aspas_only_right": 0
+     }
+    },
+    "routinator-b": {
+     "metrics": {
+      "exit": 0,
+      "wall_seconds": 254.9,
+      "peak_tree_rss_mib": 250.1,
+      "max_single_process_rss_mib": 298.5,
+      "user_cpu_seconds": 264.1,
+      "system_cpu_seconds": 11.4,
+      "log": "routinator.log.gz",
+      "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+      "offline_rsync_refusals": 50,
+      "validator": "routinator",
+      "clock_utc": "2026-12-04 03:00:00",
+      "tree_files": 176114,
+      "extract_seconds": 30.2,
+      "adapter_exit": 0,
+      "adapter_stderr": "",
+      "network": "none (container) + offline rsync wrapper",
+      "vrps": 505889,
+      "aspas": 3092
+     },
+     "vs_baseline": {
+      "status": "pass",
+      "vrps": 505889,
+      "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+      "vrps_only_left": 0,
+      "vrps_only_right": 0,
+      "aspas": 3092,
+      "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+      "aspas_only_left": 0,
+      "aspas_only_right": 0
+     }
+    },
+    "rpki-client-a": {
+     "metrics": {
+      "exit": 0,
+      "wall_seconds": 27.3,
+      "peak_tree_rss_mib": 639.7,
+      "max_single_process_rss_mib": 494.7,
+      "user_cpu_seconds": 50.9,
+      "system_cpu_seconds": 2.9,
+      "log": "rpki-client.log.gz",
+      "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+      "validator": "rpki-client",
+      "clock_utc": "2026-12-04 03:00:00",
+      "tree_files": 176114,
+      "extract_seconds": 32.4,
+      "adapter_exit": 0,
+      "adapter_stderr": "",
+      "network": "none (container) + offline rsync wrapper",
+      "vrps": 505889,
+      "aspas": 3092
+     },
+     "vs_baseline": {
+      "status": "pass",
+      "vrps": 505889,
+      "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+      "vrps_only_left": 0,
+      "vrps_only_right": 0,
+      "aspas": 3092,
+      "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+      "aspas_only_left": 0,
+      "aspas_only_right": 0
+     }
+    },
+    "rpki-client-b": {
+     "metrics": {
+      "exit": 0,
+      "wall_seconds": 26.5,
+      "peak_tree_rss_mib": 640.4,
+      "max_single_process_rss_mib": 495.0,
+      "user_cpu_seconds": 49.5,
+      "system_cpu_seconds": 2.9,
+      "log": "rpki-client.log.gz",
+      "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+      "validator": "rpki-client",
+      "clock_utc": "2026-12-04 03:00:00",
+      "tree_files": 176114,
+      "extract_seconds": 31.3,
+      "adapter_exit": 0,
+      "adapter_stderr": "",
+      "network": "none (container) + offline rsync wrapper",
+      "vrps": 505889,
+      "aspas": 3092
+     },
+     "vs_baseline": {
+      "status": "pass",
+      "vrps": 505889,
+      "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+      "vrps_only_left": 0,
+      "vrps_only_right": 0,
+      "aspas": 3092,
+      "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+      "aspas_only_left": 0,
+      "aspas_only_right": 0
+     }
+    }
+   },
+   "compare-cross-validator-a": {
+    "status": "pass",
+    "vrps": 505889,
+    "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+    "vrps_only_left": 0,
+    "vrps_only_right": 0,
+    "aspas": 3092,
+    "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+    "aspas_only_left": 0,
+    "aspas_only_right": 0
+   },
+   "compare-cross-validator-b": {
+    "status": "pass",
+    "vrps": 505889,
+    "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+    "vrps_only_left": 0,
+    "vrps_only_right": 0,
+    "aspas": 3092,
+    "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+    "aspas_only_left": 0,
+    "aspas_only_right": 0
+   }
+  },
+  "mldsa65": {
+   "signer": {
+    "mode": "mldsa65",
+    "algorithm": "ML-DSA-65",
+    "signature_oid": "2.16.840.1.101.3.4.3.18",
+    "cms_digest": "SHA-512",
+    "manifest_file_hash": "SHA-256",
+    "source_files": 176111,
+    "extra_trust_anchor_template": "ta/ripe-ncc-ta.cer",
+    "objects_written": 176112,
+    "ca_key_ids": 33011,
+    "placeholder_key_ids": 1502,
+    "objects_with_issuer_not_in_snapshot": 3004,
+    "unreachable_by_type": {
+     ".mft": 1502,
+     ".crl": 1502
+    },
+    "tals": {
+     "ripe": "rsync://rpki.ripe.net/ta/ripe-ncc-ta.cer",
+     "apnic": "rsync://rpki.apnic.net/repository/apnic-rpki-root-iana-origin.cer"
+    },
+    "uris": "unchanged",
+    "keys_written_to_disk": false,
+    "seconds": 539.4
+   },
+   "tree_tar_sha256": "a7ec122cfc0929efa58dbf8733356bd983f80167fde64bc84a16bfaa1d0aff49",
+   "tree_tar_bytes": 1530347520,
+   "runs": {
+    "routinator-a": {
+     "metrics": {
+      "exit": 0,
+      "wall_seconds": 375.4,
+      "peak_tree_rss_mib": 447.7,
+      "max_single_process_rss_mib": 447.9,
+      "user_cpu_seconds": 392.3,
+      "system_cpu_seconds": 25.7,
+      "log": "routinator.log.gz",
+      "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+      "validator": "routinator",
+      "clock_utc": "2026-12-04 03:00:00",
+      "tree_files": 176114,
+      "extract_seconds": 166.7,
+      "adapter_exit": 0,
+      "adapter_stderr": "",
+      "network": "none (container) + offline rsync wrapper",
+      "vrps": 505889,
+      "aspas": 3092
+     },
+     "vs_baseline": {
+      "status": "pass",
+      "vrps": 505889,
+      "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+      "vrps_only_left": 0,
+      "vrps_only_right": 0,
+      "aspas": 3092,
+      "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+      "aspas_only_left": 0,
+      "aspas_only_right": 0
+     }
+    },
+    "routinator-b": {
+     "metrics": {
+      "exit": 0,
+      "wall_seconds": 305.2,
+      "peak_tree_rss_mib": 431.7,
+      "max_single_process_rss_mib": 448.8,
+      "user_cpu_seconds": 326.7,
+      "system_cpu_seconds": 16.4,
+      "log": "routinator.log.gz",
+      "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+      "offline_rsync_refusals": 50,
+      "validator": "routinator",
+      "clock_utc": "2026-12-04 03:00:00",
+      "tree_files": 176114,
+      "extract_seconds": 61.9,
+      "adapter_exit": 0,
+      "adapter_stderr": "",
+      "network": "none (container) + offline rsync wrapper",
+      "vrps": 505889,
+      "aspas": 3092
+     },
+     "vs_baseline": {
+      "status": "pass",
+      "vrps": 505889,
+      "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+      "vrps_only_left": 0,
+      "vrps_only_right": 0,
+      "aspas": 3092,
+      "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+      "aspas_only_left": 0,
+      "aspas_only_right": 0
+     }
+    },
+    "rpki-client-a": {
+     "metrics": {
+      "exit": 0,
+      "wall_seconds": 1012.0,
+      "peak_tree_rss_mib": 1125.3,
+      "max_single_process_rss_mib": 980.2,
+      "user_cpu_seconds": 166.0,
+      "system_cpu_seconds": 92.6,
+      "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+      "validator": "rpki-client",
+      "clock_utc": "2026-12-04 03:00:00",
+      "tree_files": 176114,
+      "extract_seconds": 90.9,
+      "adapter_exit": 0,
+      "adapter_stderr": "",
+      "network": "none (container) + offline rsync wrapper",
+      "vrps": 505889,
+      "aspas": 3092
+     },
+     "vs_baseline": {
+      "status": "pass",
+      "vrps": 505889,
+      "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+      "vrps_only_left": 0,
+      "vrps_only_right": 0,
+      "aspas": 3092,
+      "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+      "aspas_only_left": 0,
+      "aspas_only_right": 0
+     }
+    },
+    "rpki-client-b": {
+     "metrics": {
+      "exit": 0,
+      "wall_seconds": 59.8,
+      "peak_tree_rss_mib": 1124.8,
+      "max_single_process_rss_mib": 979.5,
+      "user_cpu_seconds": 114.8,
+      "system_cpu_seconds": 4.4,
+      "log": "rpki-client.log.gz",
+      "memory_sampling": "sum of VmRSS over the validator process tree every 0.25 s",
+      "validator": "rpki-client",
+      "clock_utc": "2026-12-04 03:00:00",
+      "tree_files": 176114,
+      "extract_seconds": 62.0,
+      "adapter_exit": 0,
+      "adapter_stderr": "",
+      "network": "none (container) + offline rsync wrapper",
+      "vrps": 505889,
+      "aspas": 3092
+     },
+     "vs_baseline": {
+      "status": "pass",
+      "vrps": 505889,
+      "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+      "vrps_only_left": 0,
+      "vrps_only_right": 0,
+      "aspas": 3092,
+      "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+      "aspas_only_left": 0,
+      "aspas_only_right": 0
+     }
+    }
+   },
+   "compare-cross-validator-a": {
+    "status": "pass",
+    "vrps": 505889,
+    "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+    "vrps_only_left": 0,
+    "vrps_only_right": 0,
+    "aspas": 3092,
+    "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+    "aspas_only_left": 0,
+    "aspas_only_right": 0
+   },
+   "compare-cross-validator-b": {
+    "status": "pass",
+    "vrps": 505889,
+    "vrp_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+    "vrps_only_left": 0,
+    "vrps_only_right": 0,
+    "aspas": 3092,
+    "aspa_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0",
+    "aspas_only_left": 0,
+    "aspas_only_right": 0
+   }
+  }
+ },
+ "checksums": {
+  "local/rsa/tree.tar": "3e9044b2110ddbd1751cb863d43a4cfbaa184513030a8ae12470443beeace994",
+  "local/rsa/ledger.jsonl": "357eb0db193743d5379f3f164db9c265b4de7b88c82c7b65a83b3cda531fd7cf",
+  "local/rsa/validate-routinator-a/routinator.json": "babc7005192518105caedc93be6e73fad784832dd0dded0b85815cfcef6d9350",
+  "local/rsa/validate-routinator-a/routinator-normalized.json": "98723bcdbf5862b23cbb29d522e34f32e1b25be88197bbbd90b7ab0f68fc26ec",
+  "local/rsa/validate-routinator-b/routinator.json": "babc7005192518105caedc93be6e73fad784832dd0dded0b85815cfcef6d9350",
+  "local/rsa/validate-routinator-b/routinator-normalized.json": "98723bcdbf5862b23cbb29d522e34f32e1b25be88197bbbd90b7ab0f68fc26ec",
+  "local/rsa/validate-rpki-client-a/rpki-client.json": "acf8b51e05243e94aa444afb003e88e8729dcf9c90c20d2012bd781347a0314d",
+  "local/rsa/validate-rpki-client-a/rpki-client-normalized.json": "238ddd25f3414091593db882b49a5da930ff4637c8da0d95cd326ddb26871619",
+  "local/rsa/validate-rpki-client-b/rpki-client.json": "ee39ce8cecc2d0cb0442edc12aef092a0579d16bfdcd893ed28fa68890c99fbe",
+  "local/rsa/validate-rpki-client-b/rpki-client-normalized.json": "238ddd25f3414091593db882b49a5da930ff4637c8da0d95cd326ddb26871619",
+  "local/mldsa65/tree.tar": "a7ec122cfc0929efa58dbf8733356bd983f80167fde64bc84a16bfaa1d0aff49",
+  "local/mldsa65/ledger.jsonl": "524e319afa4f8a0c1b1d9a1dab54bd2487856b042e4d080ea7d57d417428f8ff",
+  "local/mldsa65/validate-routinator-a/routinator.json": "babc7005192518105caedc93be6e73fad784832dd0dded0b85815cfcef6d9350",
+  "local/mldsa65/validate-routinator-a/routinator-normalized.json": "98723bcdbf5862b23cbb29d522e34f32e1b25be88197bbbd90b7ab0f68fc26ec",
+  "local/mldsa65/validate-routinator-b/routinator.json": "babc7005192518105caedc93be6e73fad784832dd0dded0b85815cfcef6d9350",
+  "local/mldsa65/validate-routinator-b/routinator-normalized.json": "98723bcdbf5862b23cbb29d522e34f32e1b25be88197bbbd90b7ab0f68fc26ec",
+  "local/mldsa65/validate-rpki-client-a/rpki-client.json": "b386c7240401532d0db6578fc70c1e1f05dd61d2c24c0beb85639fbc1f17c8cc",
+  "local/mldsa65/validate-rpki-client-a/rpki-client-normalized.json": "238ddd25f3414091593db882b49a5da930ff4637c8da0d95cd326ddb26871619",
+  "local/mldsa65/validate-rpki-client-b/rpki-client.json": "f3c1382e5b4d389cfbade54f14cebe1ddf08f1b95674c1aca258791a3a492ef1",
+  "local/mldsa65/validate-rpki-client-b/rpki-client-normalized.json": "238ddd25f3414091593db882b49a5da930ff4637c8da0d95cd326ddb26871619"
+ },
+ "sizes": {
+  "paper1_mldsa65_liboqs_oid": {
+   "mldsa65_liboqs_oid_object_bytes": 1396447081,
+   "mldsa65_liboqs_oid_snapshot_xml": 1885768114,
+   "mldsa65_liboqs_oid_snapshot_gzip6": 1317181435
+  },
+  "trees": {
+   "original": {
+    "files": 176111,
+    "object_bytes": 287037145,
+    "snapshot_xml_bytes": 406479986,
+    "snapshot_gzip6_bytes": 176059743,
+    "object_ratio_vs_original": 1.0,
+    "snapshot_xml_ratio_vs_original": 1.0,
+    "gzip6_ratio_vs_original": 1.0,
+    "by_type": {
+     "asa": {
+      "files": 3092,
+      "object_bytes": 5603851,
+      "publish_xml_bytes": 7907592,
+      "publish_xml_gzip6_bytes": 3702971
+     },
+     "cer": {
+      "files": 33013,
+      "object_bytes": 49421235,
+      "publish_xml_bytes": 69459764,
+      "publish_xml_gzip6_bytes": 26234625
+     },
+     "crl": {
+      "files": 34123,
+      "object_bytes": 22192875,
+      "publish_xml_bytes": 34371757,
+      "publish_xml_gzip6_bytes": 17428812
+     },
+     "mft": {
+      "files": 34123,
+      "object_bytes": 74077006,
+      "publish_xml_bytes": 103573469,
+      "publish_xml_gzip6_bytes": 49115446
+     },
+     "roa": {
+      "files": 71760,
+      "object_bytes": 135742178,
+      "publish_xml_bytes": 191167002,
+      "publish_xml_gzip6_bytes": 83243260
+     }
+    }
+   },
+   "rsa": {
+    "files": 176111,
+    "object_bytes": 287255095,
+    "snapshot_xml_bytes": 406812690,
+    "snapshot_gzip6_bytes": 177264320,
+    "object_ratio_vs_original": 1.001,
+    "snapshot_xml_ratio_vs_original": 1.001,
+    "gzip6_ratio_vs_original": 1.007,
+    "by_type": {
+     "asa": {
+      "files": 3092,
+      "object_bytes": 5610035,
+      "publish_xml_bytes": 7915096,
+      "publish_xml_gzip6_bytes": 3723046
+     },
+     "cer": {
+      "files": 33013,
+      "object_bytes": 49421235,
+      "publish_xml_bytes": 69459764,
+      "publish_xml_gzip6_bytes": 26390912
+     },
+     "crl": {
+      "files": 34123,
+      "object_bytes": 22192875,
+      "publish_xml_bytes": 34371757,
+      "publish_xml_gzip6_bytes": 17825898
+     },
+     "mft": {
+      "files": 34123,
+      "object_bytes": 74145252,
+      "publish_xml_bytes": 103671125,
+      "publish_xml_gzip6_bytes": 49246166
+     },
+     "roa": {
+      "files": 71760,
+      "object_bytes": 135885698,
+      "publish_xml_bytes": 191394546,
+      "publish_xml_gzip6_bytes": 83804881
+     }
+    }
+   },
+   "mldsa65": {
+    "files": 176111,
+    "object_bytes": 1398608065,
+    "snapshot_xml_bytes": 1888673186,
+    "snapshot_gzip6_bytes": 1320237435,
+    "object_ratio_vs_original": 4.873,
+    "snapshot_xml_ratio_vs_original": 4.646,
+    "gzip6_ratio_vs_original": 7.499,
+    "by_type": {
+     "asa": {
+      "files": 3092,
+      "object_bytes": 29761647,
+      "publish_xml_bytes": 40117804,
+      "publish_xml_gzip6_bytes": 28615718
+     },
+     "cer": {
+      "files": 33013,
+      "object_bytes": 205534672,
+      "publish_xml_bytes": 277613636,
+      "publish_xml_gzip6_bytes": 185533998
+     },
+     "crl": {
+      "files": 34123,
+      "object_bytes": 126228680,
+      "publish_xml_bytes": 173129925,
+      "publish_xml_gzip6_bytes": 123557593
+     },
+     "mft": {
+      "files": 34123,
+      "object_bytes": 340680005,
+      "publish_xml_bytes": 459056681,
+      "publish_xml_gzip6_bytes": 323746793
+     },
+     "roa": {
+      "files": 71760,
+      "object_bytes": 696403061,
+      "publish_xml_bytes": 938754738,
+      "publish_xml_gzip6_bytes": 661048643
+     }
+    }
+   }
+  },
+  "paper1_ratios": {
+   "object": 4.865,
+   "gzip6": 7.481
+  }
+ }
+}

@@ -1,0 +1,2 @@
+﻿{"input_sha256": "fcafa08daabe55d9933368b531a3a20c444c1e4ef54339b898ef14a4c23a1dc0", "vrps": 264, "aspas": 3}
+{"errors": [["compare-rpki-client-rsa", 2], ["adapter-routinator-rsa", 2]], "validator_clock_utc": "2026-12-04 12:00:00", "scope": "locked production-derived local fixture; pruned study hierarchy"}

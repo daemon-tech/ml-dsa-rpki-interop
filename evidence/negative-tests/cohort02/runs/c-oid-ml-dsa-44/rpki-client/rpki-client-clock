@@ -1,0 +1,4 @@
+#!/bin/sh
+export TZ=UTC FAKETIME='2026-12-04 12:00:00' FAKETIME_DONT_FAKE_MONOTONIC=1
+export LD_PRELOAD=/usr/lib/x86_64-linux-gnu/faketime/libfaketime.so.1
+exec /lab/runtime/rpki-client "$@"

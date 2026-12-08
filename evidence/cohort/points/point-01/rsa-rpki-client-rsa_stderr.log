@@ -1,0 +1,3 @@
+rpki-client: ta/test: using cache
+rpki-client: ta/test/ca.cer: RFC 6487, 4.8.3: non-TA cert must not have matching AKI and SKI
+rpki-client: all files parsed: generating output

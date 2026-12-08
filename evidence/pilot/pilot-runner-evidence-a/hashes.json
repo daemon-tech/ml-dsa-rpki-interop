@@ -1,0 +1,67 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "BDD57113DEAC7CF7088ED3582E8D41437F302E1EB42848043570B76C37D2265F",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\compare-routinator-ml-dsa-65.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "BDD57113DEAC7CF7088ED3582E8D41437F302E1EB42848043570B76C37D2265F",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\compare-routinator-rsa.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "BDD57113DEAC7CF7088ED3582E8D41437F302E1EB42848043570B76C37D2265F",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\compare-rpki-client-ml-dsa-65.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "BDD57113DEAC7CF7088ED3582E8D41437F302E1EB42848043570B76C37D2265F",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\compare-rpki-client-rsa.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "0C6ADF03D6B1CEE4766855402E5C676DE297BA077B8A9B2E63A157079DFE5063",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\container-state.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "216F3B555165704D4F2FD5B6A9FCB3B73EE6EF60C72FF4C11FF7450879186529",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\native-routinator-ml-dsa-65.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "216F3B555165704D4F2FD5B6A9FCB3B73EE6EF60C72FF4C11FF7450879186529",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\native-routinator-rsa.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "DDDBDCCC958A23C4CB3027248CB45F16C89C217F1BA329CDD4303E864BB85A48",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\native-rpki-client-ml-dsa-65.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "4C3758F015F62F8220DC1DA6D309331F8E8DC1BEE72AC00523A60970BAD88883",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\native-rpki-client-rsa.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "413BE03EBA166E36DCBB68DA4EFD4AA62061D244CB89EC13171CAA993BA10136",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\routinator-ml-dsa-65.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "413BE03EBA166E36DCBB68DA4EFD4AA62061D244CB89EC13171CAA993BA10136",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\routinator-rsa.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "413BE03EBA166E36DCBB68DA4EFD4AA62061D244CB89EC13171CAA993BA10136",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\rpki-client-ml-dsa-65.json"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "413BE03EBA166E36DCBB68DA4EFD4AA62061D244CB89EC13171CAA993BA10136",
+    "Path": "paper-2-ml-dsa-rpki\\pilot-runner\\evidence-a\\rpki-client-rsa.json"
+  }
+]

@@ -1,0 +1,26 @@
+$ErrorActionPreference='Continue'
+Set-Location -LiteralPath (Resolve-Path (Join-Path $PSScriptRoot '..\..'))
+$root=(Get-Location).Path
+$v1=(Resolve-Path '..\pq-rpki-resign\pipeline').Path
+$study=[DateTimeOffset]::Parse('2026-12-04T12:00:00Z')
+$deadline=(Get-Date).AddMinutes(15)
+foreach($p in (Get-ChildItem -LiteralPath 'evidence\cohort\points' -Directory | Sort-Object Name)) {
+ $dest=$p.FullName
+ $name=$p.Name
+ while (!(Test-Path "$dest/freeze.status") -and (Get-Date) -lt $deadline) { Start-Sleep -Seconds 2 }
+ if (!(Test-Path "$dest/freeze.status")) {'not_measured=freeze_timeout' | Set-Content "$dest/rsa.status";continue}
+ if ((Get-Content "$dest/freeze.status") -ne 'freeze_exit=0') {'not_measured=source_freeze_error' | Set-Content "$dest/rsa.status";continue}
+ $f=Get-Content "$dest/freeze.json" -Raw | ConvertFrom-Json
+ if (!$f.nonempty_time_intersection -or $study -lt [DateTimeOffset]::Parse($f.time_intersection_start.ToString()) -or $study -ge [DateTimeOffset]::Parse($f.time_intersection_end.ToString())) {'not_measured=clock_outside_source_interval' | Set-Content "$dest/rsa.status";continue}
+ $sign="mldsa-rpki-cohort-rsa-build-$name-v1"
+ docker run --name $sign --network none --cap-drop ALL --security-opt no-new-privileges -e PYTHONPATH=/v1 --mount "type=bind,source=$v1,target=/v1,readonly" --mount "type=bind,source=$root\tools\sign\pilot-reissue-rsa.py,target=/sign.py,readonly" --mount "type=bind,source=$dest,target=/dest" pq-liboqs:0.16.0 python3 -B /sign.py /dest/source /dest/closure.json /dest/rsa 2>"$dest/rsa-build.err" | Set-Content -Encoding UTF8 "$dest/rsa-build.json"
+ if ($LASTEXITCODE) {'not_measured=rsa_signer_error' | Set-Content "$dest/rsa.status";continue}
+ $test="mldsa-rpki-cohort-rsa-check-$name-v1"
+ docker run --name $test --network none --cap-drop ALL --security-opt no-new-privileges -e PYTHONPATH=/lab/src -e 'PAPER2_FIXED_UTC=2026-12-04 12:00:00' --mount "type=bind,source=$root\_archive\superseded-tools\pilot-runner-v1,target=/tools,readonly" --mount "type=bind,source=$dest\source\pilot-expected.json,target=/tools/stage1-expected.json,readonly" --mount "type=bind,source=$dest\rsa,target=/fixtures/rsa,readonly" mldsa-rpki-fixed-clock:20261206-r5 python3 -B /tools/validate-pilot.py 2>"$dest/rsa-check.err" | Set-Content -Encoding UTF8 "$dest/rsa-check.log"
+ $ec=$LASTEXITCODE
+ foreach($n in 'compare-rpki-client-rsa.json','compare-routinator-rsa.json','rpki-client-rsa.json','routinator-rsa.json','rpki-client-rsa/out/json','rsa-experimental/vrps.json','rpki-client-rsa/stderr.log') {
+  docker cp "${test}:/tmp/validation/$n" "$dest/rsa-$(($n -replace '/','_'))" 2>>"$dest/rsa-copy.err"
+ }
+ "rsa_exit=$ec" | Set-Content "$dest/rsa.status"
+}
+'done' | Set-Content 'evidence\cohort\cohort-rsa-status.txt'

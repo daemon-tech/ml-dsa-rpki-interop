@@ -1,0 +1,23 @@
+libfaketime:amd64	0.9.10-2.1
+Traceback (most recent call last):
+2026-12-06T21:00:00Z
+  File "/lab/tools/routinator_experimental_matrix.py", line 157, in run_case
+    wait_for_port(daemon, port)
+  File "/lab/tools/routinator_experimental_matrix.py", line 39, in wait_for_port
+    time.sleep(0.05)
+OSError: [Errno 22] Invalid argument
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tools/validate-stage1.py", line 37, in <module>
+    result = namespace["run_case"](
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/lab/tools/routinator_experimental_matrix.py", line 194, in run_case
+    daemon.wait(timeout=5)
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2047, in _wait
+    time.sleep(delay)
+OSError: [Errno 22] Invalid argument

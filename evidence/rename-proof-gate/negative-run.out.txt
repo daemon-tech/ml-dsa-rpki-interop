@@ -1,0 +1,4 @@
+a-roa-signature-byte {'rpki-client': (0, (0, 1)), 'routinator': (0, (0, 1))}
+e-econtent-byte {'rpki-client': (0, (0, 1)), 'routinator': (0, (0, 1))}
+f-manifest-hash-mismatch {'rpki-client': (0, (0, 0)), 'routinator': (0, (0, 0))}
+positive {'rpki-client': (0, (2, 1)), 'routinator': (0, (2, 1))}

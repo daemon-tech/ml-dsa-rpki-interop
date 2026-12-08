@@ -1,0 +1,3 @@
+original {"files": 176111, "object_bytes": 287037145, "snapshot_xml_bytes": 406479986, "snapshot_gzip6_bytes": 176059743}
+rsa {"files": 176111, "object_bytes": 287255095, "snapshot_xml_bytes": 406812690, "snapshot_gzip6_bytes": 177263613}
+mldsa65 {"files": 176111, "object_bytes": 1398608065, "snapshot_xml_bytes": 1888673186, "snapshot_gzip6_bytes": 1320238808}

@@ -1,0 +1,11 @@
+ca.cer	certificate:signature	signature algorithm is not ML-DSA-65 with absent parameters
+ca.crl	crl:signature	signature algorithm is not ML-DSA-65 with absent parameters
+manifest.mft	ee-certificate:signature	signature algorithm is not ML-DSA-65 with absent parameters
+manifest.mft	cms:message-digest	digest algorithm is not SHA-512
+manifest.mft	cms:signature	signature algorithm is not ML-DSA-65 with absent parameters
+providers.asa	ee-certificate:signature	signature algorithm is not ML-DSA-65 with absent parameters
+providers.asa	cms:message-digest	digest algorithm is not SHA-512
+providers.asa	cms:signature	signature algorithm is not ML-DSA-65 with absent parameters
+route.roa	ee-certificate:signature	signature algorithm is not ML-DSA-65 with absent parameters
+route.roa	cms:message-digest	digest algorithm is not SHA-512
+route.roa	cms:signature	signature algorithm is not ML-DSA-65 with absent parameters

@@ -1,0 +1,47 @@
+{
+  "case": "a-roa-signature-byte",
+  "algorithm": "ML-DSA-65",
+  "mutation": {
+    "field": "SignerInfo.signature",
+    "byte_index": 1654,
+    "xor": "0x01",
+    "target": "route.roa",
+    "sha256_before": "4e02368045f046030f9911b6f1334361e6b60bf18350cef9ed2dc0f526030991",
+    "sha256_after": "0993041bd483b15f212dbfdea5f1c290be96f66f38a1902b7dc9bdbff764dbbb",
+    "check_before": {
+      "signature_valid": true,
+      "digest_matches": true,
+      "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+      "params_absent": true,
+      "econtent_sha256": "b86c9611a4d9d108e8864989aafc9ca29e1f4c0ac8302c55a72ef5cbed73655a",
+      "signed_attrs_sha256": "06edc9526c84662573105f018c512e74967d60c372e450a7191bf49710444527"
+    },
+    "check_after": {
+      "signature_valid": false,
+      "digest_matches": true,
+      "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+      "params_absent": true,
+      "econtent_sha256": "b86c9611a4d9d108e8864989aafc9ca29e1f4c0ac8302c55a72ef5cbed73655a",
+      "signed_attrs_sha256": "06edc9526c84662573105f018c512e74967d60c372e450a7191bf49710444527"
+    }
+  },
+  "manifests": [
+    {
+      "manifest": "manifest.mft",
+      "ok": 3,
+      "bad": [],
+      "missing": []
+    }
+  ],
+  "target_roa": "route.roa",
+  "ca_holding_roa": "ca.cer",
+  "input_tree": "/in",
+  "files": {
+    "repository/ca.cer": "57c4b5bcf46eaf74ed02a966d0fda03180a221d973430f74d43328ca2950cd32",
+    "repository/ca.crl": "db8abf6b99942db301bcd911563b501710d81126e4036becff4551faeb82a02f",
+    "repository/manifest.mft": "864b4529797cab1ad02ed77bf28d22e941d3db576a5a25a1cbdc67d3ee9c454d",
+    "repository/providers.asa": "d0f99c26784e529f4d828973e483e0196bb9d9fbcc47d2ed0ec7d2779d582459",
+    "repository/route.roa": "0993041bd483b15f212dbfdea5f1c290be96f66f38a1902b7dc9bdbff764dbbb",
+    "test.tal": "0c03d067a9c8ad2d463aaf9dea235fba40364f22492a227014ade055b9cd16fc"
+  }
+}

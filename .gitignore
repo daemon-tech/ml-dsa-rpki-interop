@@ -1,0 +1,43 @@
+# Rules for the reorganized layout (cleanup phase, 2026-12-07).
+
+# Untracked files kept out of the public repository.
+/_archive/untracked-*/
+
+# Large build logs belong here, not in the repository.
+/large-build-logs/
+
+# Docker build caches.
+**/.buildx-cache/
+**/docker-build-cache/
+**/.docker-cache/
+**/build-cache/
+
+# Extracted or regenerable runtime and source trees.
+/offline-runtime/
+/collected-mldsa-rpki-stage0-*/
+
+# Raw production snapshot archives (the lab source is fetched from marokiki/pqc-rpki-lab at fb2c2f9).
+*production*.tar
+*production*.tar.gz
+*production*.tgz
+*production*.zip
+*snapshot*.tar
+*snapshot*.tar.gz
+*corpus*.tar
+*corpus*.tar.gz
+
+# Browser profile used to render the review PDF may contain session data.
+**/edge-render-profile/
+
+# Validator caches and copied fixture trees written by the negative-test runs; regenerable with tools/negative-tests.
+/evidence/negative-tests/**/fixtures/
+/evidence/negative-tests/**/cache/
+/evidence/negative-tests/**/rsync/
+/evidence/negative-tests/**/rrdp/
+/evidence/negative-tests/**/tals/
+# Phase B large outputs (trees, caches, native validator output); checksums are committed
+/evidence/full-corpus/local/
+
+# Replay kit outputs
+/replay-kit/results/
+/replay-kit/results-full/

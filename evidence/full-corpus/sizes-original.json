@@ -1,0 +1,62 @@
+{
+ "label": "original-rsa",
+ "files": 176111,
+ "sources": {
+  "ripe": {
+   "files": 124875,
+   "object_bytes": 202443957,
+   "snapshot_xml_bytes": 286466777,
+   "snapshot_gzip6_bytes": 126667634
+  },
+  "apnic": {
+   "files": 9538,
+   "object_bytes": 16034357,
+   "snapshot_xml_bytes": 22581575,
+   "snapshot_gzip6_bytes": 8101166
+  },
+  "apnic-member": {
+   "files": 41698,
+   "object_bytes": 68558831,
+   "snapshot_xml_bytes": 97431634,
+   "snapshot_gzip6_bytes": 41290943
+  }
+ },
+ "by_type": {
+  "asa": {
+   "files": 3092,
+   "object_bytes": 5603851,
+   "publish_xml_bytes": 7907592,
+   "publish_xml_gzip6_bytes": 3702971
+  },
+  "cer": {
+   "files": 33013,
+   "object_bytes": 49421235,
+   "publish_xml_bytes": 69459764,
+   "publish_xml_gzip6_bytes": 26234625
+  },
+  "crl": {
+   "files": 34123,
+   "object_bytes": 22192875,
+   "publish_xml_bytes": 34371757,
+   "publish_xml_gzip6_bytes": 17428812
+  },
+  "mft": {
+   "files": 34123,
+   "object_bytes": 74077006,
+   "publish_xml_bytes": 103573469,
+   "publish_xml_gzip6_bytes": 49115446
+  },
+  "roa": {
+   "files": 71760,
+   "object_bytes": 135742178,
+   "publish_xml_bytes": 191167002,
+   "publish_xml_gzip6_bytes": 83243260
+  }
+ },
+ "total": {
+  "files": 176111,
+  "object_bytes": 287037145,
+  "snapshot_xml_bytes": 406479986,
+  "snapshot_gzip6_bytes": 176059743
+ }
+}

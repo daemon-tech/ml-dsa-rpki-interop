@@ -1,0 +1,187 @@
+{
+ "pass": true,
+ "checks": [
+  {
+   "check": "archive SHA-256 equals the published value",
+   "pass": true,
+   "got": "5a939fddf681c9dbf4438e76a62699066cf11866e5688e6cf46ffc9b998ed7c6",
+   "want": "5a939fddf681c9dbf4438e76a62699066cf11866e5688e6cf46ffc9b998ed7c6"
+  },
+  {
+   "check": "dataset manifest SHA-256 equals the published value",
+   "pass": true,
+   "got": "ba1ed621f5df21022c0f0762ab98163acee8223d409f71bf82ccd55e58e25865",
+   "want": "ba1ed621f5df21022c0f0762ab98163acee8223d409f71bf82ccd55e58e25865"
+  },
+  {
+   "check": "every archive file matches the dataset manifest",
+   "pass": true,
+   "files": 176111,
+   "bytes": 287037145,
+   "mismatches": 0,
+   "missing": 0,
+   "extra": 0
+  },
+  {
+   "check": "rsa: objects written",
+   "pass": true,
+   "got": 176112,
+   "want": 176112
+  },
+  {
+   "check": "rsa / rpki-client: validator exit 0",
+   "pass": true,
+   "exit": 0
+  },
+  {
+   "check": "rsa / rpki-client: VRP count and canonical SHA-256",
+   "pass": true,
+   "count": 505889,
+   "sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69"
+  },
+  {
+   "check": "rsa / rpki-client: ASPA count and canonical SHA-256",
+   "pass": true,
+   "count": 3092,
+   "sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0"
+  },
+  {
+   "check": "rsa / rpki-client: no duplicate payload rows",
+   "pass": true
+  },
+  {
+   "check": "rsa / routinator: validator exit 0",
+   "pass": true,
+   "exit": 0
+  },
+  {
+   "check": "rsa / routinator: VRP count and canonical SHA-256",
+   "pass": true,
+   "count": 505889,
+   "sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69"
+  },
+  {
+   "check": "rsa / routinator: ASPA count and canonical SHA-256",
+   "pass": true,
+   "count": 3092,
+   "sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0"
+  },
+  {
+   "check": "rsa / routinator: no duplicate payload rows",
+   "pass": true
+  },
+  {
+   "check": "mldsa65: objects written",
+   "pass": true,
+   "got": 176112,
+   "want": 176112
+  },
+  {
+   "check": "mldsa65 / rpki-client: validator exit 0",
+   "pass": true,
+   "exit": 0
+  },
+  {
+   "check": "mldsa65 / rpki-client: VRP count and canonical SHA-256",
+   "pass": true,
+   "count": 505889,
+   "sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69"
+  },
+  {
+   "check": "mldsa65 / rpki-client: ASPA count and canonical SHA-256",
+   "pass": true,
+   "count": 3092,
+   "sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0"
+  },
+  {
+   "check": "mldsa65 / rpki-client: no duplicate payload rows",
+   "pass": true
+  },
+  {
+   "check": "mldsa65 / routinator: validator exit 0",
+   "pass": true,
+   "exit": 0
+  },
+  {
+   "check": "mldsa65 / routinator: VRP count and canonical SHA-256",
+   "pass": true,
+   "count": 505889,
+   "sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69"
+  },
+  {
+   "check": "mldsa65 / routinator: ASPA count and canonical SHA-256",
+   "pass": true,
+   "count": 3092,
+   "sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0"
+  },
+  {
+   "check": "mldsa65 / routinator: no duplicate payload rows",
+   "pass": true
+  },
+  {
+   "check": "all four runs agree with each other",
+   "pass": true,
+   "runs": 4
+  },
+  {
+   "check": "original: object_bytes equals the earlier report",
+   "pass": true,
+   "got": 287037145,
+   "want": 287037145
+  },
+  {
+   "check": "original: snapshot_xml_bytes equals the earlier report",
+   "pass": true,
+   "got": 406479986,
+   "want": 406479986
+  },
+  {
+   "check": "original: snapshot_gzip6_bytes equals the earlier report",
+   "pass": true,
+   "got": 176059743,
+   "want": 176059743
+  },
+  {
+   "check": "rsa: object_bytes ratio within 0.5% of the recorded ratio",
+   "pass": true,
+   "ratio": 1.0008,
+   "recorded": 1.0008,
+   "bytes": 287255095
+  },
+  {
+   "check": "rsa: snapshot_xml_bytes ratio within 0.5% of the recorded ratio",
+   "pass": true,
+   "ratio": 1.0008,
+   "recorded": 1.0008,
+   "bytes": 406812690
+  },
+  {
+   "check": "rsa: snapshot_gzip6_bytes ratio within 0.5% of the recorded ratio",
+   "pass": true,
+   "ratio": 1.0068,
+   "recorded": 1.0068,
+   "bytes": 177263613
+  },
+  {
+   "check": "mldsa65: object_bytes ratio within 0.5% of the recorded ratio",
+   "pass": true,
+   "ratio": 4.8726,
+   "recorded": 4.8726,
+   "bytes": 1398608065
+  },
+  {
+   "check": "mldsa65: snapshot_xml_bytes ratio within 0.5% of the recorded ratio",
+   "pass": true,
+   "ratio": 4.6464,
+   "recorded": 4.6464,
+   "bytes": 1888673186
+  },
+  {
+   "check": "mldsa65: snapshot_gzip6_bytes ratio within 0.5% of the recorded ratio",
+   "pass": true,
+   "ratio": 7.4988,
+   "recorded": 7.4988,
+   "bytes": 1320238808
+  }
+ ]
+}

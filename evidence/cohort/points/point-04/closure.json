@@ -1,0 +1,52 @@
+{
+  "outcomes": [
+    {
+      "status": "first structurally eligible",
+      "publication_point": "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02",
+      "chain": [
+        {
+          "certificate": "apnic/B527EF581D6611E2BB468F7C72FD1FF2/z3nGX0tVAQ-yXObEW4yRnbCToy0.cer",
+          "manifest": "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02/z3nGX0tVAQ-yXObEW4yRnbCToy0.mft",
+          "crl": "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02/z3nGX0tVAQ-yXObEW4yRnbCToy0.crl",
+          "source_manifest_entries": 4
+        },
+        {
+          "certificate": "apnic/980652E0B77E11E7A96A39521A4F4FB4/DmWk9f02tb1o6zySNAiXjJB6p58.cer",
+          "manifest": "apnic/B527EF581D6611E2BB468F7C72FD1FF2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+          "crl": "apnic/B527EF581D6611E2BB468F7C72FD1FF2/DmWk9f02tb1o6zySNAiXjJB6p58.crl",
+          "source_manifest_entries": 7994
+        },
+        {
+          "certificate": "apnic/838DB214166511E2B3BC286172FD1FF2/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer",
+          "manifest": "apnic/980652E0B77E11E7A96A39521A4F4FB4/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+          "crl": "apnic/980652E0B77E11E7A96A39521A4F4FB4/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl",
+          "source_manifest_entries": 6
+        },
+        {
+          "certificate": "apnic/apnic-rpki-root-iana-origin.cer",
+          "manifest": "apnic/838DB214166511E2B3BC286172FD1FF2/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+          "crl": "apnic/838DB214166511E2B3BC286172FD1FF2/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl",
+          "source_manifest_entries": 2
+        }
+      ],
+      "source_sha256": {
+        "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02/9FC2AD1A7B0811F1BE7AA8BE81A30FBC.roa": "8761c9a47fe44912c5b82466d9024b3e755f3c1a9eaaeb604be6b47f9833a07f",
+        "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02/A48892E4DE4A11EFACE66748C4F9AE02.roa": "e88eb8bad7672b44da160f72f96f91ab26cbf742b58de412e6588838f9dee6ca",
+        "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02/H9CgefmmYCdZFdNmZDGZMS5STEA.asa": "8251f88d7de13a0355546cbc213fb252ad9db37252fd62670ad1f9a6701fc45f",
+        "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02/z3nGX0tVAQ-yXObEW4yRnbCToy0.crl": "e71560a0132a3a82153e06670bc78e3afa22fdaef7540d2f632864162f3011b0",
+        "apnic-member/A912E87E/8428B9E6A1CF11EF878E6061C4F9AE02/z3nGX0tVAQ-yXObEW4yRnbCToy0.mft": "6658cebd59188e73ded17d1711c90f8130977de36faa83cb3d29e868b8010ce0",
+        "apnic/838DB214166511E2B3BC286172FD1FF2/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "954b015dbd58397e1a40120b040ac72ea7300e1e4bc6829870401e7c60db8bf5",
+        "apnic/838DB214166511E2B3BC286172FD1FF2/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "5eef90a0833aaecbbafb28cf40f9846d76fc2afc4935903f61099640a67423b2",
+        "apnic/838DB214166511E2B3BC286172FD1FF2/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "544eb6e989ce95d553b7f8a603e9da7761e4a824205c02c25414fd85de976c90",
+        "apnic/980652E0B77E11E7A96A39521A4F4FB4/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "56d1daa7393771becfba4a87891a5fc6ddce2977d72de639a5c3132bb06e4ff0",
+        "apnic/980652E0B77E11E7A96A39521A4F4FB4/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "8323820e6e856a7b4e9bd26ca070a36e1836489ee25dbe952b3114df7092a23e",
+        "apnic/980652E0B77E11E7A96A39521A4F4FB4/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "c915eed734ff8972452d1ce6841ae6f214018310aefb0cb38be935f3d06552c6",
+        "apnic/B527EF581D6611E2BB468F7C72FD1FF2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "8f8edbca841cbeaf681ce259d7afb5f986fddc96dc7ca3f2c3a071e82e71db5e",
+        "apnic/B527EF581D6611E2BB468F7C72FD1FF2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "8feec1ab7d5d7a446e460f2cf591eb872dbb2c9ede7eedaf562a40809ca14a68",
+        "apnic/B527EF581D6611E2BB468F7C72FD1FF2/z3nGX0tVAQ-yXObEW4yRnbCToy0.cer": "afe8d3f9c567348677353f2e9c47242b127946ff51f2dbdff91097644280c15d",
+        "apnic/apnic-rpki-root-iana-origin.cer": "2014230ad49b2777ac2bde0948ddfa4b8f207114c549e26d755de88c3593e3af"
+      },
+      "boundary": "highest available source CA is the study boundary; original root validation not asserted"
+    }
+  ]
+}

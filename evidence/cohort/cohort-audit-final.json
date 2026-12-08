@@ -1,0 +1,192 @@
+{
+  "scope": "locked local cohort, not full corpus",
+  "validation_time_utc": "2026-12-04T12:00:00Z",
+  "locked_selection_sha256": "9f17b18ddbd72fbf5a8e71fcffc23c2520adea010a02931f970d00fbf0a8e753",
+  "rows": [
+    {
+      "case": "point-01",
+      "stratum": 1,
+      "registry_path": "ripe",
+      "original_publication_point_files": 4,
+      "chain_ca_count": 3,
+      "selected_source_object_count": 11,
+      "rsa": [
+        "rsa_exit=1"
+      ],
+      "mldsa": [
+        "not_measured=rsa_control_not_passed"
+      ],
+      "expected_distinct_vrps": 1,
+      "expected_distinct_aspas": 1,
+      "verified_matching": false
+    },
+    {
+      "case": "point-02",
+      "stratum": 1,
+      "registry_path": "apnic-member",
+      "original_publication_point_files": 4,
+      "chain_ca_count": 4,
+      "selected_source_object_count": 14,
+      "rsa": [
+        "rsa_exit=0"
+      ],
+      "mldsa": [
+        "pq_exit=0",
+        "pq_exit=0"
+      ],
+      "expected_distinct_vrps": 4,
+      "expected_distinct_aspas": 1,
+      "canonical_sha256": [
+        "f662409d60b7e95a67b27fa0b909f8c377154f266cf2e74622b4f0563f69a52b",
+        "0497b74af4526f2ebffb31819ad1f54d0247a1eb2313f74310a4d3305995b4e4"
+      ],
+      "verified_matching": true
+    },
+    {
+      "case": "point-03",
+      "stratum": 2,
+      "registry_path": "apnic-member",
+      "original_publication_point_files": 5,
+      "chain_ca_count": 4,
+      "selected_source_object_count": 15,
+      "rsa": [
+        "rsa_exit=0"
+      ],
+      "mldsa": [
+        "pq_exit=0",
+        "pq_exit=0"
+      ],
+      "expected_distinct_vrps": 3,
+      "expected_distinct_aspas": 1,
+      "canonical_sha256": [
+        "41d6f5373167d2bd8e200ba9a2471977c3f8073892cfaca75d24ab181a1a6881",
+        "27fa53d979a3371eaac6919e4ce94d81bac7fec88a2eac90b982b0eceb41e460"
+      ],
+      "verified_matching": true
+    },
+    {
+      "case": "point-04",
+      "stratum": 2,
+      "registry_path": "apnic-member",
+      "original_publication_point_files": 5,
+      "chain_ca_count": 4,
+      "selected_source_object_count": 15,
+      "rsa": [
+        "rsa_exit=0"
+      ],
+      "mldsa": [
+        "pq_exit=0",
+        "pq_exit=0"
+      ],
+      "expected_distinct_vrps": 3,
+      "expected_distinct_aspas": 1,
+      "canonical_sha256": [
+        "97c6dd49836c958218a7477310dc7627966960e6fdb6eb0aa0cf6ca2e53f5952",
+        "fbe309f380247cde69f19aca97ad32c91110f78fe83f1ca4db96fb246821d1c8"
+      ],
+      "verified_matching": true
+    },
+    {
+      "case": "point-05",
+      "stratum": 3,
+      "registry_path": "apnic-member",
+      "original_publication_point_files": 8,
+      "chain_ca_count": 4,
+      "selected_source_object_count": 18,
+      "rsa": [
+        "rsa_exit=0"
+      ],
+      "mldsa": [
+        "pq_exit=0",
+        "pq_exit=0"
+      ],
+      "expected_distinct_vrps": 31,
+      "expected_distinct_aspas": 1,
+      "canonical_sha256": [
+        "3a8bf57f3a75bd766491115fdb0cb63fcbc3775ce5a49308af318be2b22a06ba",
+        "7c36451b01952eb66ea1ff50018878cbfaacf4cf97241240d08f6e6f5feffa5f"
+      ],
+      "verified_matching": true
+    },
+    {
+      "case": "point-06",
+      "stratum": 3,
+      "registry_path": "apnic-member",
+      "original_publication_point_files": 11,
+      "chain_ca_count": 4,
+      "selected_source_object_count": 21,
+      "rsa": [
+        "rsa_exit=0"
+      ],
+      "mldsa": [
+        "pq_exit=0",
+        "pq_exit=0"
+      ],
+      "expected_distinct_vrps": 395,
+      "expected_distinct_aspas": 3,
+      "canonical_sha256": [
+        "af1c80b5f8091132dc9262d8b8030673aa939d4011ae22cde0df2de70b95f309",
+        "a953a862f1b0a608f869c063adb3b52515add3fb17796ff465f629aa10879295"
+      ],
+      "verified_matching": true
+    },
+    {
+      "case": "point-07",
+      "stratum": 4,
+      "registry_path": "apnic-member",
+      "original_publication_point_files": 2716,
+      "chain_ca_count": 4,
+      "selected_source_object_count": 2726,
+      "rsa": [
+        "rsa_exit=1"
+      ],
+      "mldsa": [
+        "not_measured=rsa_control_not_passed"
+      ],
+      "expected_distinct_vrps": 17324,
+      "expected_distinct_aspas": 84,
+      "rsa_as0_recheck": {
+        "rpki-client": 0,
+        "routinator": 0
+      },
+      "mldsa_as0": [
+        "pq_exit=0",
+        "pq_exit=0"
+      ],
+      "canonical_sha256": [
+        "282d660d507de03d58d5be277efe39b98288d0878a02b2a3a2d10cfd25ad1453",
+        "b75f1ac36d82e724906d5c2fe70020835ea3c672f689490de7e027a392113133"
+      ],
+      "verified_matching": true
+    },
+    {
+      "case": "point-08",
+      "stratum": 4,
+      "registry_path": "apnic-member",
+      "original_publication_point_files": 19,
+      "chain_ca_count": 4,
+      "selected_source_object_count": 29,
+      "rsa": [
+        "rsa_exit=1"
+      ],
+      "mldsa": [
+        "not_measured=rsa_control_not_passed"
+      ],
+      "expected_distinct_vrps": 264,
+      "expected_distinct_aspas": 3,
+      "rsa_as0_recheck": {
+        "rpki-client": 0,
+        "routinator": 0
+      },
+      "mldsa_as0": [
+        "pq_exit=0",
+        "pq_exit=0"
+      ],
+      "canonical_sha256": [
+        "eee5bf42b664549c3c7ab5198b102dc328374a7341896ffc02ac7b939c505e02",
+        "88be00d905f7390c058341cb795a72814ba121b473c0b073339306fa63f2e323"
+      ],
+      "verified_matching": true
+    }
+  ]
+}

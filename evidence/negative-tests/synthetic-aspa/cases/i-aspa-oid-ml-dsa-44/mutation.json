@@ -1,0 +1,49 @@
+{
+  "case": "i-aspa-oid-ml-dsa-44",
+  "algorithm": "ML-DSA-65",
+  "mutation": {
+    "field": "SignerInfo.signatureAlgorithm",
+    "from": "2.16.840.1.101.3.4.3.18",
+    "to": "2.16.840.1.101.3.4.3.17",
+    "resigned": false,
+    "target": "providers.asa",
+    "sha256_before": "b4858704a3b80410deb7207a0b7af90f85927b57f02fd8fc529e83fe38bff528",
+    "sha256_after": "93e7010af7c51f688a92940cbd8576e1f2f6dfc722423d2bde5f969e66f3858b",
+    "check_before": {
+      "signature_valid": true,
+      "digest_matches": true,
+      "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+      "params_absent": true,
+      "econtent_sha256": "303f7edf306ab7b6ddf70bf0d713b4b5d24199653095946a905ada56187e2388",
+      "signed_attrs_sha256": "e3938210cf4e1c4a1c1ee2ba9fb8378cc4b207450e90b13b8f104d82d028a194"
+    },
+    "check_after": {
+      "signature_valid": true,
+      "digest_matches": true,
+      "sig_alg_oid": "2.16.840.1.101.3.4.3.17",
+      "params_absent": true,
+      "econtent_sha256": "303f7edf306ab7b6ddf70bf0d713b4b5d24199653095946a905ada56187e2388",
+      "signed_attrs_sha256": "e3938210cf4e1c4a1c1ee2ba9fb8378cc4b207450e90b13b8f104d82d028a194"
+    }
+  },
+  "manifests": [
+    {
+      "manifest": "manifest.mft",
+      "ok": 3,
+      "bad": [],
+      "missing": []
+    }
+  ],
+  "target_roa": "route.roa",
+  "target_aspa": "providers.asa",
+  "ca_holding_roa": "ca.cer",
+  "input_tree": "/in",
+  "files": {
+    "repository/ca.cer": "558c871a288deddede4fb13596221cde1bc5f0bd849b76b49ff6186fec0591ec",
+    "repository/ca.crl": "c118251a86854a9ac3ecf5d85c1da09f28c95ef718b71bb8accac1ad21da3e96",
+    "repository/manifest.mft": "2d165bcd2e18aa8f1b1371e647d64a7affe92e24de5e1aff2250e41213be9774",
+    "repository/providers.asa": "93e7010af7c51f688a92940cbd8576e1f2f6dfc722423d2bde5f969e66f3858b",
+    "repository/route.roa": "a98fb0b349fce72cd1559d096b57a3a0146682f23324bdb459e3d5af67e39b64",
+    "test.tal": "d4f7f750ba5777e112c051de089cae0fe84de0de2abd78aeabe67aaa1b14e41c"
+  }
+}

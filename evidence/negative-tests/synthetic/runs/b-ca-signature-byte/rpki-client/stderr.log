@@ -1,0 +1,7 @@
+rpki-client: ta/test: using cache
+rpki-client: ta/test/ca.cer: pure ML-DSA-65 support is experimental
+rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: subject commonName is not PrintableString
+rpki-client: ta/test/ca.cer: RFC 6487 section 4.5: issuer commonName is not PrintableString
+rpki-client: ta/test/ca.cer: pure ML-DSA-65 support is experimental
+rpki-client: ta/test/ca.cer: failed to verify signature
+rpki-client: all files parsed: generating output

@@ -1,0 +1,222 @@
+﻿liboqs-python faulthandler is disabled
+[
+ {
+  "case": "positive",
+  "mutation": null,
+  "target": null,
+  "manifests": [
+   {
+    "manifest": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "a-roa-signature-byte",
+  "mutation": "SignerInfo.signature",
+  "target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+  "manifests": [
+   {
+    "manifest": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "b-ca-signature-byte",
+  "mutation": "Certificate.signatureValue",
+  "target": "l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer",
+  "manifests": [
+   {
+    "manifest": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "c-oid-ml-dsa-44",
+  "mutation": "SignerInfo.signatureAlgorithm",
+  "target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+  "manifests": [
+   {
+    "manifest": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "d-parameters-null",
+  "mutation": "SignerInfo.signatureAlgorithm.parameters",
+  "target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+  "manifests": [
+   {
+    "manifest": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "e-econtent-byte",
+  "mutation": "eContent (ROA payload)",
+  "target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+  "manifests": [
+   {
+    "manifest": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+    "ok": 3,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ },
+ {
+  "case": "f-manifest-hash-mismatch",
+  "mutation": "fileList entry 0EB7317299AA11F1BAD0E41A7111F970.roa",
+  "target": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+  "manifests": [
+   {
+    "manifest": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+    "ok": 2,
+    "bad": [
+     "0EB7317299AA11F1BAD0E41A7111F970.roa"
+    ],
+    "missing": []
+   },
+   {
+    "manifest": "l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   },
+   {
+    "manifest": "l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft",
+    "ok": 2,
+    "bad": [],
+    "missing": []
+   }
+  ]
+ }
+]

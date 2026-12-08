@@ -1,0 +1,27 @@
+{"archive_hash_ok": true, "manifest_entries": 176111, "archive_files": 176111, "hash_mismatches": 0, "missing_from_archive": 0, "extra_in_archive": 0, "total_bytes": 287037145, "verified": true}
+{
+ "pass": true,
+ "checks": [
+  {
+   "check": "archive SHA-256 equals the published value",
+   "pass": true,
+   "got": "5a939fddf681c9dbf4438e76a62699066cf11866e5688e6cf46ffc9b998ed7c6",
+   "want": "5a939fddf681c9dbf4438e76a62699066cf11866e5688e6cf46ffc9b998ed7c6"
+  },
+  {
+   "check": "dataset manifest SHA-256 equals the published value",
+   "pass": true,
+   "got": "ba1ed621f5df21022c0f0762ab98163acee8223d409f71bf82ccd55e58e25865",
+   "want": "ba1ed621f5df21022c0f0762ab98163acee8223d409f71bf82ccd55e58e25865"
+  },
+  {
+   "check": "every archive file matches the dataset manifest",
+   "pass": true,
+   "files": 176111,
+   "bytes": 287037145,
+   "mismatches": 0,
+   "missing": 0,
+   "extra": 0
+  }
+ ]
+}

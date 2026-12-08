@@ -1,0 +1,36 @@
+{
+ "note": "Recorded values of the study run (evidence/full-corpus/RESULTS.json). Fresh random keys change object bytes only through variable-length DER fields, so sizes are checked as ratios with a relative tolerance.",
+ "archive": {
+  "archive_sha256": "5a939fddf681c9dbf4438e76a62699066cf11866e5688e6cf46ffc9b998ed7c6",
+  "dataset_manifest_sha256": "ba1ed621f5df21022c0f0762ab98163acee8223d409f71bf82ccd55e58e25865",
+  "files": 176111,
+  "bytes": 287037145
+ },
+ "objects_written": 176112,
+ "payloads": {
+  "vrps": 505889,
+  "aspas": 3092,
+  "vrp_canonical_sha256": "52a02ad6dd65b83e4893a611989acfd97cc075ff48576c635cea5d36129eca69",
+  "aspa_canonical_sha256": "e4d0ef3a3f2cfab34d7ba09d620de91290069b81d3f99f65eb8f7b8c22f9a0a0"
+ },
+ "sizes": {
+  "relative_tolerance": 0.005,
+  "original": {
+   "object_bytes": 287037145,
+   "snapshot_xml_bytes": 406479986,
+   "snapshot_gzip6_bytes": 176059743
+  },
+  "ratios": {
+   "rsa": {
+    "object_bytes": 1.0008,
+    "snapshot_xml_bytes": 1.0008,
+    "snapshot_gzip6_bytes": 1.0068
+   },
+   "mldsa65": {
+    "object_bytes": 4.8726,
+    "snapshot_xml_bytes": 4.6464,
+    "snapshot_gzip6_bytes": 7.4988
+   }
+  }
+ }
+}

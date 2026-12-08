@@ -1,0 +1,5 @@
+{"input_sha256": "98fe2435cdf78e5b715df19a5522e3b8f1ba44d602c44226639654715cdd2143", "vrps": 2, "aspas": 1}
+{"input_sha256": "45bab2e919c3c351c99ba4fab12d5ca569fb828fbb0f8fca6c3fed3d88f990f6", "vrps": 2, "aspas": 1}
+{"input_sha256": "80a5a09337aa52990854118850bedd7819db0f644822266715383299a414e2c5", "vrps": 2, "aspas": 1}
+{"input_sha256": "3e2da2397cc3cbf14af46ddf538b7eaab49790296d9795ffb6f774bb80328383", "vrps": 2, "aspas": 1}
+{"errors": [], "scope": "exploratory with current clock, not the fixed-time study run"}

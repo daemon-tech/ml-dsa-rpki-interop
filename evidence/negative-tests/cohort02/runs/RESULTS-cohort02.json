@@ -1,0 +1,644 @@
+{
+  "label": "cohort02",
+  "validation_clock_utc": "2026-12-04 12:00:00",
+  "expected": {
+    "schema": 1,
+    "vrps": [
+      {
+        "asn": 38319,
+        "prefix": "103.240.52.0/24",
+        "max_length": 24
+      },
+      {
+        "asn": 38319,
+        "prefix": "103.240.53.0/24",
+        "max_length": 24
+      },
+      {
+        "asn": 38319,
+        "prefix": "103.240.54.0/24",
+        "max_length": 24
+      },
+      {
+        "asn": 38319,
+        "prefix": "103.240.55.0/24",
+        "max_length": 24
+      }
+    ],
+    "aspas": [
+      {
+        "customer_asn": 38319,
+        "providers": [
+          38022
+        ]
+      }
+    ]
+  },
+  "versions": {
+    "rpki-client": "rpki-client-portable 9.8",
+    "routinator": "Routinator 0.15.2"
+  },
+  "binary_sha256": {
+    "rpki-client": "ed3cddb55ed303312731b5869b33093c6797926f757513f2c13ba44db41761ef",
+    "routinator": "289008553f977755e22500873a643e398d313900aa6ef9473f4c344570bee80f"
+  },
+  "results": [
+    {
+      "case": "a-roa-signature-byte",
+      "mutation": {
+        "field": "SignerInfo.signature",
+        "byte_index": 1654,
+        "xor": "0x01",
+        "target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+        "sha256_before": "032cd13c58d17a82c3bf52cb540f6e2059edfa26a7d14cc5b968c207c7fb5953",
+        "sha256_after": "94bdbde5d61faf76cbcaad1c45e8968e276d786a8cf28a127b432516e7d25a01",
+        "check_before": {
+          "signature_valid": true,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "459f49a671020609cd3816b26f0e2cfaa9f909f0b79c21d38bffec660d9e09e1",
+          "signed_attrs_sha256": "90e94b5e1ce205810f51119db6b8d7a19eabedbdbcd81f1755c2a77b096dfe46"
+        },
+        "check_after": {
+          "signature_valid": false,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "459f49a671020609cd3816b26f0e2cfaa9f909f0b79c21d38bffec660d9e09e1",
+          "signed_attrs_sha256": "90e94b5e1ce205810f51119db6b8d7a19eabedbdbcd81f1755c2a77b096dfe46"
+        }
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "1b2671ae8d98730e179f4ee42c7a2b00f183d41447c038e00335c09a4c96e91e",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "0920d0d8d4d7793b6d4ce8df6e4f59b8a496c08a332d8de1ee7c34900c34a756",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "1e709cc5ff638e8d298e6a17db6a5012f7392d67d279770fa4ce89f5d08695c1",
+        "repository/l0/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "db75d415e1ddccb57bc7cfcdfb95191b23c5947a0e1e7cafe4534eae4e9c9a5d",
+        "repository/l1/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "e77c48f7966b8f9170a79e59a6fede871841bd6a635ebfde3e94c24afb84225a",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "4d73cf52a37859292e62530fa86def078ccd4ce3ce316f7b804596df380d36e7",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "3de3099c631a732870def3fff443bc76f28d039138d57db693f32024a751882c",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "64b9d93131e659b97227e22f2c411c7f919360d55bbfc6a40620be2f8a21019f",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "02e7f523d25452868f443b42e6e1027607b9da73d21bcb2d081090b5e230ad1b",
+        "repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer": "d7a90170f7b5a0650a85332cec952bee8e4f3fc8f9834454358dc0b29c0a67fd",
+        "repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa": "94bdbde5d61faf76cbcaad1c45e8968e276d786a8cf28a127b432516e7d25a01",
+        "repository/l3/QuZ9RYGCB3-yFC_l3eiq8enSqsc.asa": "41ee08bdafb338ac0a63a45186a777ff7a611bffeb4f933d3a78448516666145",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.crl": "d90f29d5bdcfba29e98fe143e7aba4c132b193d389e8f27cd7bb4ad41cb3de2e",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft": "eeda7adf04e36d8e434b11e8baf73f52227f8f0651de4070d484d9d8aa383466",
+        "test.tal": "eca668225d1e217c4f279325372fe9e4e5cb912ed623d312810588c568070485"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/a-roa-signature-byte/rpki-client/cache",
+          "-t",
+          "/cases/a-roa-signature-byte/test.tal",
+          "-j",
+          "-vv",
+          "/out/a-roa-signature-byte/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: CMS verification error"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[WARN] Using config file /out/a-roa-signature-byte/routinator/ml-dsa-65-experimental/routinator.conf.",
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/a-roa-signature-byte/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/a-roa-signature-byte/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/l3/: ROA rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: signature verification failed."
+        ]
+      }
+    },
+    {
+      "case": "b-ca-signature-byte",
+      "mutation": {
+        "target": "l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer",
+        "field": "Certificate.signatureValue",
+        "byte_index": 1654,
+        "xor": "0x01",
+        "sha256_before": "8bdb9ac4ca0cf4a01ef7fa0b25d2a2dcd4f13e8bc3ba5f656d6274398f651f93",
+        "sha256_after": "7e9bc2ce874f0bd64de914e8aa05edfcfa6512a9986dcda106b717d4d334dfab",
+        "signature_still_valid": false
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "9e08813ba0d0924abeecf5b8e190e6231b4e99e78ff467a67f5cff50edef5525",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "298b12050a75216c98456a30de3f731f8165b294b62ac2271671179671a0e7e3",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "29eae00a9877106e73127dabc46338a576e1855bff2b17e963e9b77e455faa85",
+        "repository/l0/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "f8ca55395b683bcb24a31c724ed13a04cebcf97dd2c0e0f4533196562bde2e4e",
+        "repository/l1/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "37c87725247e87a54b436682ce26ccefda9009e9fc566a4c45a5065851b450f5",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "5d589d281b6b2a532fd897c3153536cbef2fe6b8adf8016e2bf676ee13187da3",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "7b77b3d67a64a70291ef155295701b578d54ab5b9ffe9b8540e46859776a05c1",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "e63ed9f1d4017768d2025a3f0e4677d944cefa32b3e6d955eef058ef2d5d4671",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "69fc839a13192b662fd65b247c70d90465673be3e3214976ee5e9848aeb0bffb",
+        "repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer": "7e9bc2ce874f0bd64de914e8aa05edfcfa6512a9986dcda106b717d4d334dfab",
+        "repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa": "fa258d780722736ca9c4813a9d2ed204188417683462eeaef3f563b38be63249",
+        "repository/l3/QuZ9RYGCB3-yFC_l3eiq8enSqsc.asa": "b727973bfc04a38089d344af104140880a48651159c55e94ca70b5d3b72a6449",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.crl": "08b255525760a423c55f558eea053c13a9a2c95c4d3eece73b03c2394f374878",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft": "10ee232a4d1a8b3ee3be0fe8af18e0d4d95f1d54d72f6852d086fc2465d7c114",
+        "test.tal": "b9735c1dfbd456da55ad9e138c107530e211083e54fa4fe018b12c617e4f829e"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/b-ca-signature-byte/rpki-client/cache",
+          "-t",
+          "/cases/b-ca-signature-byte/test.tal",
+          "-j",
+          "-vv",
+          "/out/b-ca-signature-byte/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 0,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 0,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: example.invalid:8873/repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer: certificate signature failure"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 0,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 0,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[WARN] Using config file /out/b-ca-signature-byte/routinator/ml-dsa-65-experimental/routinator.conf.",
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/b-ca-signature-byte/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/b-ca-signature-byte/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/l2/: CA certificagte rsync://example.invalid:8873/repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer: signature verification failed."
+        ]
+      }
+    },
+    {
+      "case": "c-oid-ml-dsa-44",
+      "mutation": {
+        "field": "SignerInfo.signatureAlgorithm",
+        "from": "2.16.840.1.101.3.4.3.18",
+        "to": "2.16.840.1.101.3.4.3.17",
+        "resigned": false,
+        "target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+        "sha256_before": "48939aa07cba408fdfaf0168c7ed5b3957279648bddf50f76613aa4b8337db65",
+        "sha256_after": "fc143e009e1910cfe890738f7bf967a273e659c7e896042f1e9540cd352392ab",
+        "check_before": {
+          "signature_valid": true,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "459f49a671020609cd3816b26f0e2cfaa9f909f0b79c21d38bffec660d9e09e1",
+          "signed_attrs_sha256": "90e94b5e1ce205810f51119db6b8d7a19eabedbdbcd81f1755c2a77b096dfe46"
+        },
+        "check_after": {
+          "signature_valid": true,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.17",
+          "params_absent": true,
+          "econtent_sha256": "459f49a671020609cd3816b26f0e2cfaa9f909f0b79c21d38bffec660d9e09e1",
+          "signed_attrs_sha256": "90e94b5e1ce205810f51119db6b8d7a19eabedbdbcd81f1755c2a77b096dfe46"
+        }
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "7d81abcd530e9f766d2361c71a72d6f2b63ef777f7fd681aa8f97213f2fb0dd0",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "5a2fb292b4453036d48b73577635e685cd3abcd76a29d1727bce0655f3e9ed31",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "4f71a4328d52cc436908e3e7fc4373deaf3f8e4416f22be754b730f596a5a78e",
+        "repository/l0/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "a76cc3551de30d2372115d668683d706265b4614c5b89b9e9714c452d301ee12",
+        "repository/l1/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "cbb0c5e2ec8d36fc0040a970beed2c3f69b381fe39a768a26eb12dbbc5723d5f",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "a45bb4313ce967db1778554f29af03b2a21fa05b2bb255a484750a2f43b7c797",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "906c6be37496daf2836467a4f6f92e70be32c3571a90445853bcd3be58aee6f5",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "eea7a92d9fd831e18cab36a0261a8618ad0d283d98e094de04fb54b3f118db09",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "1ea595163687c55c9d00655dfdd8678d72fbf7a7b4f8599aadf98702c31e0df7",
+        "repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer": "8ffb5714b73436a30e6aac24b5dfcb9b22126b6c1c222da99bd0a9ab88cc0530",
+        "repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa": "fc143e009e1910cfe890738f7bf967a273e659c7e896042f1e9540cd352392ab",
+        "repository/l3/QuZ9RYGCB3-yFC_l3eiq8enSqsc.asa": "d89857af404d9c0e7b75c26292c6165c89004daa06b275aef74ae3082998ae91",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.crl": "7cc77cf59e27f10097971c44e2eae84649c7e2bd9659eed978a6a497fca74f82",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft": "c57d133f68f127107214c63bfa9fb44ae482be2702814506f50c36c6f7874dc8",
+        "test.tal": "fdda1d943e0d77af54dec78d2c90af681c1c016f18d693ae1dc267395caaf59b"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/c-oid-ml-dsa-44/rpki-client/cache",
+          "-t",
+          "/cases/c-oid-ml-dsa-44/test.tal",
+          "-j",
+          "-vv",
+          "/out/c-oid-ml-dsa-44/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: CMS verification error"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/c-oid-ml-dsa-44/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/c-oid-ml-dsa-44/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/l3/: ROA rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: failed to decode."
+        ]
+      }
+    },
+    {
+      "case": "d-parameters-null",
+      "mutation": {
+        "field": "SignerInfo.signatureAlgorithm.parameters",
+        "from": "absent",
+        "to": "NULL",
+        "resigned": false,
+        "target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+        "sha256_before": "eb7a95eeae37ed519885adcd3ad22e1629576bc39a441ad4c08d6db75dd449d0",
+        "sha256_after": "dd8bc665d8b5229bf4ce79f8642d486311ea32445c0c5dc2277bf96f4e75ece3",
+        "check_before": {
+          "signature_valid": true,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "459f49a671020609cd3816b26f0e2cfaa9f909f0b79c21d38bffec660d9e09e1",
+          "signed_attrs_sha256": "90e94b5e1ce205810f51119db6b8d7a19eabedbdbcd81f1755c2a77b096dfe46"
+        },
+        "check_after": {
+          "signature_valid": true,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": false,
+          "econtent_sha256": "459f49a671020609cd3816b26f0e2cfaa9f909f0b79c21d38bffec660d9e09e1",
+          "signed_attrs_sha256": "90e94b5e1ce205810f51119db6b8d7a19eabedbdbcd81f1755c2a77b096dfe46"
+        }
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "cddf603a1835761bf00bd3887eeac3d626cec02e0d03acc436a24f75856ffacd",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "738bd3b146bbb3be39516bc3557229c7051a89bdf01a4446af3b4c0ff4c99f9c",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "75f70bb6130eeded60819c87182e2f46c16050042b63590a60b7ca3aca417bc7",
+        "repository/l0/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "6630e70376b6b9db537b1786b10f64bb0a74b755852e56fd8af1909b0feec4f6",
+        "repository/l1/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "709dfb15a64366c389578baa6d66ea5d70b9730da1a466a8185f833339327675",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "d5b62c718122ddca208fd76e6a3a4d58771aa7c29d0a26ae18242037814abb37",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "800a95ac64caf462dc8bda935453ee8092ebf2861ec80e65a97d77b011b4fe85",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "39a8454026eeaec60c645684d633f0cf7f619e1d7607b83e0899637fc4a730d5",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "ce79403277131674943137aa099247e56c6726256af1d267fe1cdbf48f355e7d",
+        "repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer": "3d7eb7c6e9c704c7e57ae5a03dd62f6466e77bfc43d565a5cf9d8159729a4543",
+        "repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa": "dd8bc665d8b5229bf4ce79f8642d486311ea32445c0c5dc2277bf96f4e75ece3",
+        "repository/l3/QuZ9RYGCB3-yFC_l3eiq8enSqsc.asa": "99d98ef292f62bf8b3ec860e2659f3ef570c667f24ab22b79d12b5f09970891f",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.crl": "85cd762f74a1a0eac25829e186937002a99e5f47b92e9a376b1775d2315e8706",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft": "cc7fb65444616098e694aea5842a3cc1b292d0e3125df1a979b69d507165dcd6",
+        "test.tal": "b5c08a11bb8a28dd5af3512987bf5f591aeb2458e2a1108cd8ab7f456b64866c"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/d-parameters-null/rpki-client/cache",
+          "-t",
+          "/cases/d-parameters-null/test.tal",
+          "-j",
+          "-vv",
+          "/out/d-parameters-null/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: ML-DSA-65 CMS signature parameters MUST be absent"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[WARN] Using config file /out/d-parameters-null/routinator/ml-dsa-65-experimental/routinator.conf.",
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/d-parameters-null/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/d-parameters-null/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/l3/: ROA rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: failed to decode."
+        ]
+      }
+    },
+    {
+      "case": "e-econtent-byte",
+      "mutation": {
+        "field": "eContent (ROA payload)",
+        "byte_index": 48,
+        "xor": "0x01",
+        "resigned": false,
+        "target": "l3/0EB7317299AA11F1BAD0E41A7111F970.roa",
+        "sha256_before": "5ce5e7d1ac4368bdefc88a59f718f6dc408f0efaae62344300ef9c06cf401972",
+        "sha256_after": "94d1ed2bc9c0ad325908cfee880cc3c3f45e0501cb3768bee738980e219188f8",
+        "check_before": {
+          "signature_valid": true,
+          "digest_matches": true,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "459f49a671020609cd3816b26f0e2cfaa9f909f0b79c21d38bffec660d9e09e1",
+          "signed_attrs_sha256": "90e94b5e1ce205810f51119db6b8d7a19eabedbdbcd81f1755c2a77b096dfe46"
+        },
+        "check_after": {
+          "signature_valid": true,
+          "digest_matches": false,
+          "sig_alg_oid": "2.16.840.1.101.3.4.3.18",
+          "params_absent": true,
+          "econtent_sha256": "efcfd8ccf3dc97a5b9e95476dd3ade563f46b394a6ee2759a0bc4a31d2e6b452",
+          "signed_attrs_sha256": "90e94b5e1ce205810f51119db6b8d7a19eabedbdbcd81f1755c2a77b096dfe46"
+        }
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "231c627cf04a5ec6488201f0c6ba29f66a6ef079026033164edbc7a962ea98e3",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "75799fafc8dd146a89cc4e0a362080498d733335e320a88954d64fec7cc39cdc",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "517c7147b8c0a541a9af3bdfdbe3ff3583a30a11ae35aab3f2e0a0102ff7a3a6",
+        "repository/l0/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "800a4ab311d28a6be8de51ab19d81bb2c15f84f99d30db365b3bac3ff8936fab",
+        "repository/l1/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "9a0465c35687e8f6fa177e43918bf0c0a66d361e84ac1d9469727469eaea68e2",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "e4211a6233ec2fba04f3744da26fc0430791686ac0c9f64dbe80c3a6cf1420b6",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "7903e49354befae01160ce7ad05b5c1898a0f9cb138e39aaded9f9b785a56b21",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "e143d4cbebd3016e1586c35d0167fade08bed8699363e9f4cf78a6b686d9420b",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "41420e995f93f06d8f9f8b959850fdfb9ec339b7912bd8879933b8e02d8ae7b6",
+        "repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer": "2487ef9b6d01b7bf8cdaf4958f6eeca4d49e80e298b2abe411cfad9b19752190",
+        "repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa": "94d1ed2bc9c0ad325908cfee880cc3c3f45e0501cb3768bee738980e219188f8",
+        "repository/l3/QuZ9RYGCB3-yFC_l3eiq8enSqsc.asa": "67ca8acae2e293b11d0bba33c60ab2e11c156d37228014dc3eff86ce68a5ed1e",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.crl": "185335ea3535015ee438675220bc23dca0c93d63bb43347aed87fd02a1e79250",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft": "cc3bcebb2b248d55955fa768f2127c724132544c8d1be64c9a3c94f622bf7ffc",
+        "test.tal": "1129913891b99d5c81faf3d63476f24872301ee3e5e91d84cd00b86212e355e1"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/e-econtent-byte/rpki-client/cache",
+          "-t",
+          "/cases/e-econtent-byte/test.tal",
+          "-j",
+          "-vv",
+          "/out/e-econtent-byte/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: CMS verification error"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 1,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/e-econtent-byte/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/e-econtent-byte/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/l3/: ROA rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: message digest mismatch in signed object."
+        ]
+      }
+    },
+    {
+      "case": "f-manifest-hash-mismatch",
+      "mutation": {
+        "target": "l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft",
+        "field": "fileList entry 0EB7317299AA11F1BAD0E41A7111F970.roa",
+        "byte_index": 0,
+        "xor": "0x01",
+        "listed_hash": "ab64670e24437b225e004890cd96c71c14beed5e1eb0384b46e64915ac05453a",
+        "actual_hash": "aa64670e24437b225e004890cd96c71c14beed5e1eb0384b46e64915ac05453a",
+        "manifest_resigned_correctly": true
+      },
+      "fixture_files_sha256": {
+        "repository/ca.cer": "76ec8a8b2036ba501ccaa5505ff3f3060bacd9d9b7d35d92a23b6fe9c65f2671",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "4f96e29cc19322b1bef83657a23a03808716af4d73a555d569245e2f4a94c738",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "72e03bfefa3f7ba901921aa19e498708b136cac705a02c07a600ea7dbc157c96",
+        "repository/l0/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "c01ff35544a01f7bf4907d075270a25be353d1b79524ee268641023474729a29",
+        "repository/l1/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "dbcb3aa7a2ce8c027d20bccfd854eaf5c27dbbf5acfb6c0970d0a89d50032257",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "4e5fe60d237302d4e68f2423a249d3643bf49c2a46c086ba38694528e8c3c615",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "0fba1bec0129dacb8dfd5f8a4d4a6399dbeebe451b56247ea2f8bdcf41363405",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "e4090ee6a07b2e55eea41282dc289b5511a9b00c42ce159b5c15368e124af09b",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "e46d7944977e32c3c157177cb7d29728a25f02cf5b3c6cf30287ad22612207ac",
+        "repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer": "63b5c68c3a9b4b03c6bb62ea6059a338e036526ce87b1c4eaf13425e93467ba6",
+        "repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa": "aa64670e24437b225e004890cd96c71c14beed5e1eb0384b46e64915ac05453a",
+        "repository/l3/QuZ9RYGCB3-yFC_l3eiq8enSqsc.asa": "449ca857c00cef4f178c7aca93b7989c4146c9d1a19ab2d2a1ebf8066d688c43",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.crl": "537aa7be6794a9d80595794e75be771314012f3e648d886e503d97bf5e55f609",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft": "d355699ef43cecacabff5c096436f6f5d2efc8013b648795e0a1e85d793662e7",
+        "test.tal": "dd6e9b901f2b85627512f572c9c733d235f9051d7cdd3b316671a15c3aebd548"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/f-manifest-hash-mismatch/rpki-client/cache",
+          "-t",
+          "/cases/f-manifest-hash-mismatch/test.tal",
+          "-j",
+          "-vv",
+          "/out/f-manifest-hash-mismatch/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 0,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 0,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "rpki-client: example.invalid:8873/repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft#40: bad message digest for 0EB7317299AA11F1BAD0E41A7111F970.roa",
+          "rpki-client: example.invalid:8873/repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft: no valid manifest available"
+        ]
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 0,
+          "aspas_total": 0,
+          "expected_vrps_present": 0,
+          "expected_aspas_present": 0,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[WARN] Using config file /out/f-manifest-hash-mismatch/routinator/ml-dsa-65-experimental/routinator.conf.",
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/f-manifest-hash-mismatch/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/f-manifest-hash-mismatch/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing.",
+          "[INFO] rsync://example.invalid:8873/repository/l3/: rsync://example.invalid:8873/repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa: file has wrong manifest hash.",
+          "[INFO] rsync://example.invalid:8873/repository/l3/: no valid manifest rsync://example.invalid:8873/repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft found."
+        ]
+      }
+    },
+    {
+      "case": "positive",
+      "mutation": null,
+      "fixture_files_sha256": {
+        "repository/ca.cer": "7560dc00bff37fb70dc3b2c693120676692ab6339a4b4282dc012b2884cb2a75",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.crl": "2cbfc0c30bd40b4a3f820744cb944d80844ffcd21e01cba43f92f7e581828317",
+        "repository/l0/C5zKkN0Neoo3ZmsZIX_g2EA3t6I.mft": "1087e425dfa08bee145e11f8fc2ab1b940f807e788d45c5d583691bbfdbbe3d7",
+        "repository/l0/mBQsnQtBo7n7YD12mEgjb9HzGSQ.cer": "f999cf17c69bcdaf5da4306d51a26db6610b28da541110c8f9df6faed39947f3",
+        "repository/l1/DmWk9f02tb1o6zySNAiXjJB6p58.cer": "01df80f7001b5d48b9f67d541429d913c7834b16449b0e070b0bf14d7236616a",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.crl": "0857205a950c792d3467e60b6f0aa033404caebc7815210939a98b09780ff3cf",
+        "repository/l1/mBQsnQtBo7n7YD12mEgjb9HzGSQ.mft": "f7c185b5d394f0781deb07e3ec509be1e39f366bdc6c559c431f799fdb51af8d",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.crl": "138c48ec3b912e95c97537b9bd381b2ad586b023c26efff47b3a2054818eb471",
+        "repository/l2/DmWk9f02tb1o6zySNAiXjJB6p58.mft": "36f656109aa47b1ca43b617f4c61a5016d44ea49bc2969a68daf50ef27a6c3d4",
+        "repository/l2/sfYJnZYvySdk5xe4l9ERPLfnbSk.cer": "5f86e460b1bb945da2ef07ec0a6fe573410b6eb7191c77c967c328839363ac10",
+        "repository/l3/0EB7317299AA11F1BAD0E41A7111F970.roa": "8b05bbc94fbd66858c935b0808eeaf7d7e72eef50119d6ee841e757d8a37d119",
+        "repository/l3/QuZ9RYGCB3-yFC_l3eiq8enSqsc.asa": "19bedd35d34b0200a1d5df03640b93652ac5d02e548826ef0b9ef8b2d51f0a84",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.crl": "30fd2e42bcd76513a2fe74e5fd7d4567a6eb91200c19ea853f9417e7a1ecbe86",
+        "repository/l3/sfYJnZYvySdk5xe4l9ERPLfnbSk.mft": "f3d5c2bf558ff250642f9902877c5cc1695ecec061e8d57b998fe00fce0a9c19",
+        "test.tal": "b87d7ecd8c05c6a7415d8d3ead86de140ab01960f358f38b7bd2cd36accde661"
+      },
+      "rpki-client": {
+        "exit": 0,
+        "command": [
+          "/lab/runtime/rpki-client",
+          "-x",
+          "-n",
+          "-d",
+          "/out/positive/rpki-client/cache",
+          "-t",
+          "/cases/positive/test.tal",
+          "-j",
+          "-vv",
+          "/out/positive/rpki-client/out"
+        ],
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 4,
+          "aspas_total": 1,
+          "expected_vrps_present": 4,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": []
+      },
+      "routinator": {
+        "exit": 0,
+        "env": {
+          "PQC_RPKI_EXPERIMENTAL": "1"
+        },
+        "command": "routinator --config <case>/routinator.conf -vv --repository-dir <case>/cache --no-rir-tals --extra-tals-dir <case>/tals --disable-rrdp --allow-dubious-hosts --log-repository-issues --rsync-command <case>/rsync-wrapper.py vrps --complete --format json --output <case>/vrps.json (enable-aspa = true in config)",
+        "normalize_error": "",
+        "payload": {
+          "vrps_total": 4,
+          "aspas_total": 1,
+          "expected_vrps_present": 4,
+          "expected_aspas_present": 1,
+          "unexpected_vrps": [],
+          "unexpected_aspas": []
+        },
+        "log_lines": [
+          "[DEBUG] rsync rsync://example.invalid:8873/repository/: running command Command { std: \"/out/positive/routinator/ml-dsa-65-experimental/rsync-wrapper.py\" \"--no-motd\" \"-z\" \"--contimeout=10\" \"--max-size=20000000\" \"-rtO\" \"--delete\" \"rsync://example.invalid:8873/repository/\" \"/out/positive/routinator/ml-dsa-65-experimental/cache/rsync/example.invalid:8873/repository/\", kill_on_drop: false }",
+          "[DEBUG] Found valid trust anchor rsync://example.invalid:8873/repository/ca.cer. Processing."
+        ]
+      }
+    }
+  ]
+}

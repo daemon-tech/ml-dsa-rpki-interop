@@ -1,0 +1,62 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "339753D1ABA759D2F397068C1FB46AB0DD7AD756C73FC3E5FB89EA0B956DE1B4",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\ml-dsa-65\\test.tal"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "B07E43C04E4B7B669DF50D18C56058687591F715FBE4342A24B79A512A5EE260",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\ml-dsa-65\\repository\\ca.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "D2CC293C287EF235A5F07BF2234138A63258689F48C4A167BF80E772355A3329",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\ml-dsa-65\\repository\\ca.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "39F95823BC45F8D0E4E43004AF172E29E6FA1BFC29B5EC63179787A3A284249E",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\ml-dsa-65\\repository\\manifest.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "EBE1B65102C3A24EDD3453D9AAECC659A4558B1E1738FCC639080C4B889B1CDD",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\ml-dsa-65\\repository\\providers.asa"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "FDC52A38366423BF3908BD65625D89DAE218B030F5769289A439BB283C797D3E",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\ml-dsa-65\\repository\\route.roa"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "420EE9E72657DC0779BE0608E4938F7E08F173F13A02369AEDE7F0494FFF9CDF",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\rsa\\test.tal"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "8EF3379AB99E172E15F0D5A6146E7978EF09A208166E286E00FFA844EE6D6911",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\rsa\\repository\\ca.cer"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "A174ABFD8AB0D58BDCFB44D17711377B4BD2E7D0563BCAB27507BC0B003670D7",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\rsa\\repository\\ca.crl"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "EE708500BE0BA3BBB86FC825A74DE4DA3038ED26E4C785D7C85F8F5DDBD78CC0",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\rsa\\repository\\manifest.mft"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "1E9155B65511367CB5EB2215850F925A7104E0838DE735F62D5F4001E12A541B",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\rsa\\repository\\providers.asa"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "5699A83F7CF4A883341F2A522B573A8000EEA838EF79E1EE55A213EFB487DB7A",
+    "Path": "paper-2-ml-dsa-rpki\\stage1-exploratory\\fixtures\\rsa\\repository\\route.roa"
+  }
+]
